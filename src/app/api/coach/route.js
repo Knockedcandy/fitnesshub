@@ -111,7 +111,7 @@ export async function POST(request) {
         'Content-Type': 'application/json',
         Authorization: `Bearer ${apiKey}`,
         'HTTP-Referer': process.env.APP_URL || 'http://localhost:3000',
-        'X-OpenRouter-Title': process.env.APP_TITLE || 'FitLifeHub'
+        'X-OpenRouter-Title': process.env.APP_TITLE || 'MyFitLifeHub'
       },
       body: JSON.stringify({
         model,

@@ -1,6 +1,7 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { Suspense, useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { Search, SearchX, SlidersHorizontal, X } from 'lucide-react';
 import PageHeader from '@/components/PageHeader';
 import ExerciseCard from '@/components/ExerciseCard';
@@ -9,8 +10,8 @@ import { searchExercises } from '@/utils/exerciseSearch';
 
 const filters = ['Chest', 'Back', 'Legs', 'Core', 'Dumbbells', 'Bodyweight', 'Resistance Band', 'Beginner', 'Push', 'Pull'];
 
-export default function SearchPage() {
-  const [query, setQuery] = useState('');
+function SearchContent({ initialQuery }) {
+  const [query, setQuery] = useState(initialQuery);
   const [filter, setFilter] = useState('');
   const [visibleCount, setVisibleCount] = useState(24);
   const results = useMemo(() => searchExercises(exerciseCatalog, query, filter), [query, filter]);
@@ -23,7 +24,7 @@ export default function SearchPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-10 md:px-10">
-      <PageHeader eyebrow="Smart exercise search" title="Find exercises, tutorials, and swaps" description={`Explore ${exerciseCatalog.length} movements by muscle, equipment, difficulty, or goal. New catalog artwork is being added in batches; every entry has written steps.`} />
+      <PageHeader eyebrow="Learn / Movement library" title="Feel confident with every move" description={`Explore ${exerciseCatalog.length} movements by muscle, equipment, difficulty, or goal. New catalog artwork is being added in batches; every entry has written steps.`} />
       <div className="glass mb-6 p-4 md:p-5">
         <label className="relative block">
           <span className="sr-only">Search exercises</span>
@@ -58,4 +59,14 @@ export default function SearchPage() {
       )}
     </div>
   );
+}
+
+function SearchFromUrl() {
+  const searchParams = useSearchParams();
+  const initialQuery = (searchParams.get('q') || '').slice(0, 100);
+  return <SearchContent key={initialQuery} initialQuery={initialQuery} />;
+}
+
+export default function SearchPage() {
+  return <Suspense fallback={<div className="app-content px-6 py-10 text-slate-300">Loading exercises...</div>}><SearchFromUrl /></Suspense>;
 }

@@ -336,7 +336,7 @@ export default function ProgressTracker() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[.2em] text-cyan-300">Today • {weekday}</p>
             <h2 className="mt-2 text-3xl font-black">{todaysWorkout?.split || 'Ready when you are'}</h2>
-            <p className="mt-2 text-sm text-slate-400">Progress is saved in this browser on this device.</p>
+            <p className="mt-2 text-sm text-slate-400">Small steps add up. Your progress is saved in this browser.</p>
             {status && <p aria-live="polite" className="mt-3 text-sm text-cyan-100">{status}</p>}
           </div>
           <div className="flex flex-wrap gap-3 xl:justify-end">
@@ -353,9 +353,9 @@ export default function ProgressTracker() {
           </div>
         </div>
         <div className="mt-6 grid gap-3 sm:grid-cols-3">
-          <div className="rounded-2xl bg-white/5 p-4"><Flame className="text-orange-300" size={20} /><p className="mt-2 text-3xl font-black">{streak}</p><p className="text-sm text-slate-400">scheduled-workout streak</p></div>
-          <div className="rounded-2xl bg-white/5 p-4"><CalendarCheck2 className="text-cyan-300" size={20} /><p className="mt-2 text-3xl font-black">{workoutsThisWeek}</p><p className="text-sm text-slate-400">completed this week</p></div>
-          <div className="rounded-2xl bg-white/5 p-4"><Trophy className="text-violet-300" size={20} /><p className="mt-2 text-3xl font-black">{prLogs.length}</p><p className="text-sm text-slate-400">personal records logged</p></div>
+          <div className="rounded-2xl bg-white/5 p-4"><Flame className="text-orange-300" size={20} /><p className="mt-2 text-3xl font-black">{streak}</p><p className="text-sm text-slate-400">training days in a row</p></div>
+          <div className="rounded-2xl bg-white/5 p-4"><CalendarCheck2 className="text-cyan-300" size={20} /><p className="mt-2 text-3xl font-black">{workoutsThisWeek}</p><p className="text-sm text-slate-400">sessions completed this week</p></div>
+          <div className="rounded-2xl bg-white/5 p-4"><Trophy className="text-violet-300" size={20} /><p className="mt-2 text-3xl font-black">{prLogs.length}</p><p className="text-sm text-slate-400">personal records</p></div>
         </div>
       </GlassCard>
 
@@ -383,7 +383,7 @@ export default function ProgressTracker() {
           <button disabled={busy} className="btn-primary disabled:opacity-60">{action === 'weight' ? 'Saving...' : 'Save Weight'}</button>
         </form>
         <div className="mt-4 h-56 min-w-0">
-          {weightLogs.length ? <ResponsiveContainer width="100%" height="100%"><LineChart data={weightLogs}><CartesianGrid stroke="rgba(148,163,184,.12)" vertical={false} /><XAxis dataKey="date" tick={{ fill: '#94a3b8', fontSize: 11 }} /><YAxis width={42} domain={['dataMin - 5', 'dataMax + 5']} tick={{ fill: '#94a3b8', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#0f172a', border: '1px solid rgba(255,255,255,.12)', borderRadius: 12 }} /><Line type="monotone" dataKey="weight" stroke="#22d3ee" strokeWidth={3} dot={{ fill: '#22d3ee' }} /></LineChart></ResponsiveContainer> : <p className="rounded-2xl bg-white/5 p-4 text-sm text-slate-300">Add your first weigh-in to start a real trend line.</p>}
+          {weightLogs.length ? <ResponsiveContainer width="100%" height="100%"><LineChart data={weightLogs}><CartesianGrid stroke="#e1e9e0" vertical={false} /><XAxis dataKey="date" tick={{ fill: '#64776a', fontSize: 11 }} /><YAxis width={42} domain={['dataMin - 5', 'dataMax + 5']} tick={{ fill: '#64776a', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#ffffff', border: '1px solid #dce6da', borderRadius: 12 }} /><Line type="monotone" dataKey="weight" stroke="#527d65" strokeWidth={3} dot={{ fill: '#527d65' }} /></LineChart></ResponsiveContainer> : <p className="rounded-2xl bg-white/5 p-4 text-sm text-slate-300">Add your first weigh-in to start a real trend line.</p>}
         </div>
         <div className="space-y-2">{weightLogs.slice(-3).reverse().map((item) => <div key={item.id} className="flex justify-between gap-3 rounded-xl bg-white/5 p-3 text-sm"><span>{item.date}: <b>{item.weight} lb</b></span><button type="button" disabled={busy} onClick={() => removeWeight(item.id)} className="text-rose-200 disabled:opacity-50">Delete</button></div>)}</div>
       </GlassCard>
@@ -392,7 +392,7 @@ export default function ProgressTracker() {
         <h2 className="text-2xl font-bold">Workout consistency</h2>
         <p className="mt-1 text-sm text-slate-400">Workouts are grouped by Monday-starting week.</p>
         <div className="mt-4 h-72 min-w-0">
-          {workoutChart.length ? <ResponsiveContainer width="100%" height="100%"><BarChart data={workoutChart}><CartesianGrid stroke="rgba(148,163,184,.12)" vertical={false} /><XAxis dataKey="label" tick={{ fill: '#94a3b8', fontSize: 11 }} /><YAxis allowDecimals={false} width={28} tick={{ fill: '#94a3b8', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#0f172a', border: '1px solid rgba(255,255,255,.12)', borderRadius: 12 }} /><Bar dataKey="completed" name="Workouts" fill="#8b5cf6" radius={[8, 8, 0, 0]} /></BarChart></ResponsiveContainer> : <div className="grid h-full place-items-center rounded-2xl bg-white/5 p-5 text-center text-sm text-slate-300"><div><BarChart3 className="mx-auto mb-3 text-violet-300" /><p>Complete a workout to start your weekly chart.</p></div></div>}
+          {workoutChart.length ? <ResponsiveContainer width="100%" height="100%"><BarChart data={workoutChart}><CartesianGrid stroke="#e1e9e0" vertical={false} /><XAxis dataKey="label" tick={{ fill: '#64776a', fontSize: 11 }} /><YAxis allowDecimals={false} width={28} tick={{ fill: '#64776a', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#ffffff', border: '1px solid #dce6da', borderRadius: 12 }} /><Bar dataKey="completed" name="Workouts" fill="#b7a080" radius={[8, 8, 0, 0]} /></BarChart></ResponsiveContainer> : <div className="grid h-full place-items-center rounded-2xl bg-white/5 p-5 text-center text-sm text-slate-300"><div><BarChart3 className="mx-auto mb-3 text-violet-300" /><p>Complete a workout to start your weekly chart.</p></div></div>}
         </div>
       </GlassCard>
 
@@ -409,7 +409,7 @@ export default function ProgressTracker() {
           <input className="field" name="notes" maxLength="120" placeholder="Notes, optional" />
           <button disabled={busy} className="btn-primary disabled:opacity-60">{action === 'pr' ? 'Saving...' : 'Save PR'}</button>
         </form>
-        <div className="mt-4 h-56 min-w-0">{prChart.length ? <ResponsiveContainer width="100%" height="100%"><LineChart data={prChart}><CartesianGrid stroke="rgba(148,163,184,.12)" vertical={false} /><XAxis dataKey="date" tick={{ fill: '#94a3b8', fontSize: 11 }} /><YAxis width={42} domain={['dataMin - 5', 'dataMax + 5']} tick={{ fill: '#94a3b8', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#0f172a', border: '1px solid rgba(255,255,255,.12)', borderRadius: 12 }} /><Line type="monotone" dataKey="weight" stroke="#a78bfa" strokeWidth={3} dot={{ fill: '#a78bfa' }} /></LineChart></ResponsiveContainer> : <p className="rounded-2xl bg-white/5 p-4 text-sm text-slate-300">Log a lift to track that exercise over time.</p>}</div>
+        <div className="mt-4 h-56 min-w-0">{prChart.length ? <ResponsiveContainer width="100%" height="100%"><LineChart data={prChart}><CartesianGrid stroke="#e1e9e0" vertical={false} /><XAxis dataKey="date" tick={{ fill: '#64776a', fontSize: 11 }} /><YAxis width={42} domain={['dataMin - 5', 'dataMax + 5']} tick={{ fill: '#64776a', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#ffffff', border: '1px solid #dce6da', borderRadius: 12 }} /><Line type="monotone" dataKey="weight" stroke="#b7a080" strokeWidth={3} dot={{ fill: '#b7a080' }} /></LineChart></ResponsiveContainer> : <p className="rounded-2xl bg-white/5 p-4 text-sm text-slate-300">Log a lift to track that exercise over time.</p>}</div>
         {prLogs.slice(-4).reverse().map((item) => <div key={item.id} className="mt-2 flex justify-between gap-3 rounded-xl bg-white/5 p-3 text-sm"><span>{item.exercise}: <b>{item.weight} × {item.reps}</b></span><button type="button" disabled={busy} onClick={() => removePR(item.id)} className="text-rose-200 disabled:opacity-50">Delete</button></div>)}
       </GlassCard>
 
@@ -420,7 +420,7 @@ export default function ProgressTracker() {
         </div>
         <p className="mt-2 text-sm text-slate-400">Use Log weight beside an exercise tutorial to save each session. Compare weights at similar reps and form.</p>
         <div className="mt-4 h-56 min-w-0">
-          {loadChart.length ? <ResponsiveContainer width="100%" height="100%"><LineChart data={loadChart}><CartesianGrid stroke="rgba(148,163,184,.12)" vertical={false} /><XAxis dataKey="date" tick={{ fill: '#94a3b8', fontSize: 11 }} /><YAxis width={42} domain={[0, 'auto']} tick={{ fill: '#94a3b8', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#0f172a', border: '1px solid rgba(255,255,255,.12)', borderRadius: 12 }} formatter={(value, name, props) => [`${value} lb · ${props.payload.sets} × ${props.payload.reps}`, 'Weight']} /><Line type="monotone" dataKey="weight" stroke="#22d3ee" strokeWidth={3} dot={{ fill: '#22d3ee' }} /></LineChart></ResponsiveContainer> : <p className="rounded-2xl bg-white/5 p-4 text-sm text-slate-300">No exercise weights logged yet. Start from your workout plan or exercise search.</p>}
+          {loadChart.length ? <ResponsiveContainer width="100%" height="100%"><LineChart data={loadChart}><CartesianGrid stroke="#e1e9e0" vertical={false} /><XAxis dataKey="date" tick={{ fill: '#64776a', fontSize: 11 }} /><YAxis width={42} domain={[0, 'auto']} tick={{ fill: '#64776a', fontSize: 11 }} /><Tooltip contentStyle={{ background: '#ffffff', border: '1px solid #dce6da', borderRadius: 12 }} formatter={(value, name, props) => [`${value} lb · ${props.payload.sets} × ${props.payload.reps}`, 'Weight']} /><Line type="monotone" dataKey="weight" stroke="#527d65" strokeWidth={3} dot={{ fill: '#527d65' }} /></LineChart></ResponsiveContainer> : <p className="rounded-2xl bg-white/5 p-4 text-sm text-slate-300">No exercise weights logged yet. Start from your workout plan or exercise search.</p>}
         </div>
         {loadHistory.length > 0 && <p className="mt-3 text-sm text-cyan-100">Latest: <b>{loadHistory.at(-1).weight} lb</b> · {loadHistory.at(-1).sets} sets × {loadHistory.at(-1).reps} reps on {loadHistory.at(-1).date}</p>}
       </GlassCard>

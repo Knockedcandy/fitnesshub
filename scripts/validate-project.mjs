@@ -448,11 +448,11 @@ assert.doesNotMatch(workoutForm, /Time per workout|\['duration'/, 'The questionn
 assert.match(workoutForm, /Maximum exercises per workout/, 'The questionnaire must explain that the exercise count is a maximum.');
 assert.doesNotMatch(read('src/utils/workoutGenerator.js'), /profile\.duration/, 'Workout length must not affect generation.');
 assert.doesNotMatch(read('src/utils/aiSafety.js'), /profile\.duration/, 'The coach should not receive an obsolete time preference.');
-assert.match(coachChat, /What can I help you train\?/, 'The assistant needs the focused chat welcome state.');
+assert.match(coachChat, /What would help you today\?/, 'The assistant needs the focused chat welcome state.');
 assert.match(coachChat, /Message FitLife Coach/, 'The assistant needs the bottom chat composer.');
 assert.match(coachChat, /function CoachMark\(/, 'The coach needs a small consistent logo.');
 assert.match(read('src/app/assistant/page.jsx'), /className="coach-page"/, 'The assistant must use its full-page layout.');
-assert.match(read('src/app/globals.css'), /main > \.coach-page \+ footer \{ display:none; \}/, 'The assistant page must not render a footer below the chat.');
+assert.match(read('src/app/globals.css'), /\.app-main:has\(\.coach-page\) > footer[\s\S]*display:none;/, 'The assistant page must not render a footer below the chat.');
 assert.match(read('src/app/globals.css'), /\.coach-composer textarea:focus[\s\S]*outline:none!important/, 'The coach textbox must not show a focus highlight.');
 assert.match(coachChat, /lg:h-dvh/, 'The desktop assistant must fill the available viewport.');
 assert.doesNotMatch(coachChat, /focus-within:(?:ring|border-cyan)/, 'The typing area must not show a cyan focus box.');

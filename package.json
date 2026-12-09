@@ -2,11 +2,12 @@
   "name": "fitlifehub",
   "version": "2.1.0",
   "private": true,
+  "packageManager": "npm@11.21.3",
   "engines": {
     "node": ">=22.13.0"
   },
   "scripts": {
-    "dev": "next dev",
+    "dev": "node scripts/dev-local.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
@@ -15,6 +16,7 @@
     "check": "npm run lint && npm test && npm run build",
     "check:without-images": "npm run lint && npm run test:without-images && npm run build",
     "check:deploy": "node --env-file-if-exists=.env.local scripts/verify-production-env.mjs",
+    "check:cloudflare": "npm run lint && npm test && npm run build:vinext && cf deploy --prebuilt --dry-run",
     "test:storage": "node scripts/validate-storage.mjs && node scripts/validate-local-ui.mjs",
     "dev:vinext": "vite dev --port 3001",
     "build:vinext": "vite build",

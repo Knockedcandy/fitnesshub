@@ -40,8 +40,11 @@ try {
   const { render, screen, fireEvent, waitFor } = testing;cleanup = testing.cleanup;
   const mount = (Component) => render(React.createElement(app.StorageProvider, null, React.createElement(Component)));
   const enabled = (name) => waitFor(() => assert.equal(screen.getByRole('button', { name, exact: true }).disabled, false));
-  mount(app.WorkoutGenerator);await enabled('Generate My Plan');
+  mount(app.WorkoutGenerator);await enabled('Continue');
+  for (let step = 0; step < 2; step += 1) fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
   fireEvent.change(screen.getByLabelText(/^Training days per week/), { target: { value: '4' } });
+  for (let step = 0; step < 2; step += 1) fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+  await enabled('Generate My Plan');
   fireEvent.submit(screen.getByRole('button', { name: 'Generate My Plan' }).closest('form'));
   await waitFor(() => assert.deepEqual(globalThis.__testRouter.paths, ['/results']));
   const saved = await app.loadPlannerData();assert.equal(saved.profile.days, 4);assert.deepEqual(saved.plan.weekly[0].exercises, saved.plan.weekly[3].exercises);
@@ -49,14 +52,23 @@ try {
   // A failed write must keep the saved plan/profile and must not navigate.
   const originalPut = IDBObjectStore.prototype.put;
   IDBObjectStore.prototype.put = function(value, key) { if (key === 'fitnessPlannerPlan') throw new Error('Simulated storage full');return originalPut.call(this, value, key); };
+  for (let step = 0; step < 2; step += 1) fireEvent.click(screen.getByRole('button', { name: 'Back' }));
   fireEvent.change(screen.getByLabelText(/^Training days per week/), { target: { value: '6' } });
+  for (let step = 0; step < 2; step += 1) fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
   fireEvent.submit(screen.getByRole('button', { name: 'Generate My Plan' }).closest('form'));
   await screen.findByText('Simulated storage full');IDBObjectStore.prototype.put = originalPut;
   assert.equal((await app.loadPlannerData()).profile.days, 4);assert.equal(globalThis.__testRouter.paths.length, 1);
   cleanup();app.closeDatabase();
   mount(app.Results);await screen.findByRole('button', { name: 'Show next workout' });
   assert.ok(screen.getAllByText(/Upper A/).length);
-  assert.ok(screen.getAllByRole('button', { name: /^Log weight for / }).length, 'Workout plan exercises must expose weight logging.');cleanup();
+  assert.ok(screen.getAllByRole('button', { name: /^Log weight for / }).length, 'Workout plan exercises must expose weight logging.');
+  const focused = screen.getByRole('region', { name: 'Focused training session' });
+  assert.ok(focused.textContent.includes('Your last recorded weight'));
+  while (focused.querySelector('button') && screen.queryByRole('button', { name: 'Next move' })) fireEvent.click(screen.getByRole('button', { name: 'Next move' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Mark workout complete' }));
+  await screen.findByText(/Workout logged. Nice work/);
+  assert.equal((await app.getWorkoutLogs()).length, 1);
+  cleanup();
 
   const exercise = { name: 'Goblet Squat', muscle: 'Legs', equipment: 'Dumbbell', difficulty: 'Beginner', description: 'Squat with a dumbbell.', alternatives: [] };
   mount(() => React.createElement(app.ExerciseCard, { exercise }));await enabled('Log weight for Goblet Squat');

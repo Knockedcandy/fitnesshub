@@ -11,7 +11,7 @@ import { events, trackEvent } from '@/utils/analytics';
 import { todayISO } from '@/utils/localStore';
 
 const emptyTotals = { calories: 0, protein: 0, carbs: 0, fats: 0 };
-const macroColors = ['#22d3ee', '#8b5cf6', '#f59e0b'];
+const macroColors = ['#527d65', '#b7a080', '#d5b58c'];
 const subscribe = () => () => {};
 const getClientSnapshot = () => true;
 const getServerSnapshot = () => false;
@@ -143,7 +143,7 @@ export default function NutritionCalculator() {
         </div>
         <div className="mt-4 grid grid-cols-2 gap-3">{targetCards.map(([label, value, unit]) => <div key={label} className="rounded-2xl bg-white/5 p-4"><p className="text-sm text-slate-400">{label}</p><p className="mt-1 text-2xl font-black">{value}<span className="ml-1 text-sm font-medium text-slate-500">{unit}</span></p></div>)}</div>
         <div className="mt-3 flex items-center justify-between rounded-2xl bg-white/5 p-4"><div><p className="text-sm text-slate-400">Estimated maintenance</p><p className="text-xl font-bold">{targets.maintenance} cal</p></div><div className="text-right"><Droplets className="ml-auto text-cyan-300" size={20} /><p className="mt-1 text-sm text-slate-300">About {targets.water} oz water</p></div></div>
-        <div className="mt-5 h-72 min-w-0">{isClient ? <ResponsiveContainer width="100%" height="100%"><PieChart><Pie data={macroData} dataKey="value" nameKey="name" innerRadius="52%" outerRadius="78%" paddingAngle={3}>{macroData.map((item, index) => <Cell key={item.name} fill={macroColors[index]} />)}</Pie><Tooltip formatter={(value) => `${Math.round(value)} cal`} contentStyle={{ background: '#0f172a', border: '1px solid rgba(255,255,255,.12)', borderRadius: 12 }} /><Legend /></PieChart></ResponsiveContainer> : <div className="h-full animate-pulse rounded-2xl bg-white/5" />}</div>
+        <div className="mt-5 h-72 min-w-0">{isClient ? <ResponsiveContainer width="100%" height="100%"><PieChart><Pie data={macroData} dataKey="value" nameKey="name" innerRadius="52%" outerRadius="78%" paddingAngle={3}>{macroData.map((item, index) => <Cell key={item.name} fill={macroColors[index]} />)}</Pie><Tooltip formatter={(value) => `${Math.round(value)} cal`} contentStyle={{ background: '#ffffff', border: '1px solid #dce6da', borderRadius: 12 }} /><Legend /></PieChart></ResponsiveContainer> : <div className="h-full animate-pulse rounded-2xl bg-white/5" />}</div>
       </GlassCard>
 
       <GlassCard>

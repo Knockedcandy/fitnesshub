@@ -1,2 +1,2 @@
 import GlassCard from './GlassCard';
-export default function FeatureCard({ icon:Icon, title, text }){return <GlassCard className="transition hover:-translate-y-1"><Icon className="mb-4 text-cyan-300"/><h3 className="text-xl font-bold">{title}</h3><p className="mt-2 text-slate-300">{text}</p></GlassCard>}
+export default function FeatureCard({ icon:Icon, title, text }){return <GlassCard className="transition hover:-translate-y-1"><span className="mb-5 grid h-11 w-11 place-items-center rounded-xl bg-cyan-300/10 text-cyan-300"><Icon size={21}/></span><h3 className="text-xl font-bold">{title}</h3><p className="mt-2 text-sm leading-relaxed text-slate-300">{text}</p></GlassCard>}

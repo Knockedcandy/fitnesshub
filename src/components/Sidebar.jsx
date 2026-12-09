@@ -3,67 +3,49 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import {
-  Apple,
-  Bot,
-  ClipboardList,
-  Dumbbell,
-  Home,
-  Menu,
-  Search,
-  Shield,
-  TrendingUp,
-  User,
-  X
-} from 'lucide-react';
+import { Apple, BookOpen, ChartNoAxesCombined, ClipboardList, Dumbbell, House, Menu, Settings2, Sparkles, X } from 'lucide-react';
 import BrandLogo from './BrandLogo';
 
-const links = [
-  ['/', 'Home', Home],
-  ['/planner', 'Planner', ClipboardList],
-  ['/results', 'My Plan', Dumbbell],
-  ['/nutrition', 'Nutrition', Apple],
-  ['/progress', 'Progress', TrendingUp],
-  ['/search', 'Exercise Search', Search],
-  ['/assistant', 'AI Coach', Bot]
+const journey = [
+  ['/search', 'Learn', BookOpen],
+  ['/planner', 'Plan', ClipboardList],
+  ['/results', 'Train', Dumbbell],
+  ['/progress', 'Track', ChartNoAxesCombined],
+  ['/assistant', 'Improve', Sparkles]
 ];
 
 export default function Sidebar() {
   const path = usePathname();
   const [open, setOpen] = useState(false);
-
-  function isActive(href) {
-    return href === '/' ? path === '/' : path === href;
-  }
-
-  const accountHref = '/account';
-  const accountLabel = 'My Data';
-
-  return (
-    <aside className="sticky top-0 z-40 border-b border-white/10 bg-slate-950/95 px-4 py-3 backdrop-blur-xl lg:fixed lg:left-0 lg:h-screen lg:w-72 lg:overflow-y-auto lg:border-b-0 lg:border-r lg:p-5">
-      <div className="flex items-center justify-between gap-3">
-        <Link href="/" onClick={() => setOpen(false)} className="flex min-w-0 items-center gap-3" aria-label="FitLifeHub home">
-          <BrandLogo size={58} priority />
-          <div className="min-w-0"><p className="truncate text-sm font-black tracking-[.06em] text-white">FITLIFEHUB</p><p className="truncate text-xs text-slate-400">Fitness planner</p></div>
+  const active = (href) => path === href;
+  const link = ([href, label, Icon]) => <Link key={href} href={href} onClick={() => setOpen(false)} aria-current={active(href) ? 'page' : undefined} className="app-nav-link">
+    <Icon size={19} strokeWidth={1.8} /><span className="flex-1">{label}</span>
+  </Link>;
+  return <>
+    <aside className="app-sidebar" aria-label="App sidebar">
+      <div className="flex items-center justify-between gap-2">
+        <Link href="/" onClick={() => setOpen(false)} className="sidebar-brand" aria-label="MyFitLifeHub home">
+          <BrandLogo size={56} priority />
+          <span className="min-w-0"><span className="block truncate text-[15px] font-extrabold tracking-tight">MyFitLifeHub</span><span className="block truncate text-[11px] text-[#677a69]">Fitness, made simple</span></span>
         </Link>
-        <button type="button" aria-expanded={open} aria-controls="primary-navigation" aria-label={open ? 'Close navigation' : 'Open navigation'} onClick={() => setOpen((current) => !current)} className="rounded-xl border border-white/10 bg-white/5 p-2.5 text-slate-200 lg:hidden">{open ? <X size={21} /> : <Menu size={21} />}</button>
+        <button type="button" aria-expanded={open} aria-controls="primary-navigation" aria-label={open ? 'Close navigation' : 'Open navigation'} onClick={() => setOpen((value) => !value)} className="rounded-xl border border-[#dce6da] p-2 lg:hidden">{open ? <X size={20} /> : <Menu size={20} />}</button>
       </div>
-
-      <div id="primary-navigation" className={`${open ? 'block' : 'hidden'} max-h-[calc(100vh-5rem)] overflow-y-auto pt-4 lg:block lg:max-h-none lg:overflow-visible`}>
-        <nav aria-label="Primary navigation" className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:flex lg:flex-col">
-          {links.map(([href, label, Icon]) => <Link key={href} href={href} onClick={() => setOpen(false)} aria-current={isActive(href) ? 'page' : undefined} className={`flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold transition ${isActive(href) ? 'bg-white/15 text-white ring-1 ring-white/10' : 'text-slate-400 hover:bg-white/10 hover:text-white'}`}><Icon size={18} />{label}</Link>)}
-          <Link href={accountHref} onClick={() => setOpen(false)} aria-current={isActive(accountHref) ? 'page' : undefined} className={`flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold transition ${isActive(accountHref) ? 'bg-white/15 text-white ring-1 ring-white/10' : 'text-slate-400 hover:bg-white/10 hover:text-white'}`}><User size={18} />{accountLabel}</Link>
+      <div id="primary-navigation" className={`${open ? 'block' : 'hidden'} mt-5 lg:mt-9 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col`}>
+        <nav aria-label="Primary navigation" className="grid gap-1">
+          {link(['/', 'Today', House])}
+          <p className="mt-6 px-3 text-[10px] font-bold uppercase tracking-[.18em] text-[#718474]">Your journey</p>
+          <div className="mt-2 grid gap-1">{journey.map(link)}</div>
         </nav>
-
-        <p className="mt-4 text-xs text-emerald-200">Saved on this device · No account needed</p>
-
-        <div className="mt-4 rounded-3xl border border-white/10 bg-white/5 p-4 text-sm text-slate-300 lg:mt-6">
-          <Shield className="mb-2 text-cyan-300" size={20} />
-          <b className="text-white">Built for sustainable progress</b>
-          <p className="mt-2">Build a balanced week, track what you actually do, and adjust without starting over.</p>
-          <Link href="/progress" onClick={() => setOpen(false)} className="mt-3 inline-block text-cyan-200 hover:text-cyan-100">Open progress dashboard →</Link>
+        <div className="mt-6 border-t border-[#e2e9e1] pt-4 lg:mt-auto">
+          <p className="px-3 text-[10px] font-bold uppercase tracking-[.18em] text-[#718474]">Your space</p>
+          {link(['/nutrition', 'Nutrition', Apple])}
+          {link(['/account', 'My data', Settings2])}
+          <p className="sidebar-note">Private to this browser <span aria-hidden="true">·</span> Back up your data anytime</p>
         </div>
       </div>
     </aside>
-  );
+    <nav className="mobile-bottom-nav lg:hidden" aria-label="Journey shortcuts">
+      {journey.map(([href, label, Icon]) => <Link key={href} href={href} aria-current={active(href) ? 'page' : undefined}><Icon size={19} strokeWidth={1.9} /><span>{label}</span></Link>)}
+    </nav>
+  </>;
 }

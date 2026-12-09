@@ -1,72 +1,109 @@
-# Cloudflare Workers deployment through GitHub
+# Deploy MyFitLifeHub from GitHub to Cloudflare Workers
 
-This Next.js application has a server route at `/api/coach`. Deploy it as a
-Cloudflare **Worker** with the included vinext configuration. A Cloudflare Pages
-static export cannot serve that route. Workers can connect to the same GitHub
-repository and automatically build on pushes.
+This app uses a Next.js server route at `/api/coach`. Deploy it as a Cloudflare
+**Worker** with the included vinext configuration. A static Cloudflare Pages
+export cannot serve that route. Workers Builds connects directly to GitHub and
+deploys new commits automatically.
 
-## Before the first push
+## 1. Put the project in your GitHub repository
 
-Use Node.js 24.22.1. From the project root, run:
+Unzip the bundle. Add the **contents** of `myfitlifehub-local/` to your
+repository, keeping `package.json`, `package-lock.json`, `.nvmrc`,
+`cloudflare.config.ts`, `vite.config.ts`, `src/`, and `public/` together in the
+project root. If you put the whole folder in the repository instead, set the
+Cloudflare root directory to `myfitlifehub-local`. Commit and push to the
+production branch, usually `main`.
+
+The included `.gitignore` excludes `.env.local`, `.dev.vars`, `node_modules`,
+and generated build output. Do not upload any API key or local environment
+file. Keep `public/exercises/` in the repository: the included artwork is used
+by the app.
+
+## 2. Connect GitHub to a Worker
+
+In the Cloudflare dashboard, go to **Workers & Pages → Create application →
+Connect to Git**, authorize GitHub, and select your repository and production
+branch. Choose a **Worker**, not a Pages static-site project. Use the directory
+containing `package.json` as the root directory.
+
+Set these Workers Builds commands explicitly:
+
+| Field | Value |
+| --- | --- |
+| Build command | `npm run build:vinext` |
+| Deploy command | `npm run deploy:vinext -- --skip-build` |
+| Preview command (optional) | `npx vinext-cloudflare previews deploy` |
+
+The preview command makes its own Preview build, so leave previews disabled
+until you need them. Do not use the automatic Next.js preset, `npm run build`,
+or the default `npx wrangler deploy` command for this Worker.
+
+The configured Worker name is `fitnesshub`. If you connect an existing Worker
+with another name, update `worker.name` in `cloudflare.config.ts` to match that
+Worker before connecting the repo. The included `.nvmrc` selects Node.js
+24.22.1; `package.json` pins npm 11.21.3. You do **not** need to add Node.js as
+a secret.
+
+## 3. Set production values
+
+In **Worker → Settings → Build → Build variables and secrets**, add these
+non-secret build variables before the final production build:
+
+| Variable | Value |
+| --- | --- |
+| `APP_URL` | Your live HTTPS origin, e.g. `https://fitnesshub.<your-subdomain>.workers.dev` |
+| `NEXT_PUBLIC_SITE_URL` | Exactly the same origin as `APP_URL` |
+| `NEXT_PUBLIC_SUPPORT_EMAIL` | Your real support email address |
+| `NEXT_PUBLIC_LEGAL_NAME` | Your real site operator or business name |
+| `NEXT_PUBLIC_LEGAL_EFFECTIVE_DATE` | Your chosen legal-policy effective date in `YYYY-MM-DD` format |
+
+Use the address that will actually serve the site. If the Workers URL is not
+known yet, make the first deploy **without** an AI provider key, copy the URL
+from Cloudflare, add these variables, and trigger another production deploy.
+When you add a custom domain later, change both URL variables to that HTTPS
+origin and redeploy. These build variables also become runtime text bindings
+through `cloudflare.config.ts`. Do not put literal secret values in that file.
+
+Optional non-secret build variables: `APP_TITLE` (defaults to `MyFitLifeHub`),
+`OPENROUTER_MODEL` (defaults to `openai/gpt-5.6-luna`), and
+`OPENROUTER_BASE_URL` (defaults to `https://openrouter.ai/api/v1`). Add
+`NEXT_PUBLIC_GA_ID` and `NEXT_PUBLIC_CLARITY_ID` here only if you use those
+analytics services.
+
+For **live AI coaching**, add these at **Worker → Settings → Variables and
+Secrets** as runtime **secrets**, not build variables:
+
+| Secret | Value |
+| --- | --- |
+| `OPENROUTER_API_KEY` | Your private provider API key |
+| `AI_RATE_LIMIT_SALT` | At least 32 random characters, generated locally with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` |
+
+The app works without either secret: the coach then gives built-in guidance.
+Never prefix secrets with `NEXT_PUBLIC_`, and do not put them in GitHub. The
+live-coach limit uses in-memory counters per Worker instance (20 requests per
+minute and 10 per rolling 24 hours per IP), so it is not a shared global
+quota. Set a provider-side spending limit if you enable a paid API key.
+
+## 4. Verify the deployment
+
+On a computer with Node.js 24 and npm 11, you can verify the bundle before
+pushing:
 
 ```bash
 npm ci
-npm run check
-npm run build:vinext
-npx vinext-cloudflare deploy --dry-run
+npm run check:cloudflare
 ```
 
-Commit the project root, including `package.json`, `package-lock.json`,
-`vite.config.ts`, `cloudflare.config.ts`, `src/`, and `public/`. Keep the
-exercise artwork in `public/exercises/` so its URLs work. The `.gitignore`
-excludes `.env.local`, `.dev.vars`, dependencies, and generated build output.
+This runs the project tests and lint checks, builds the Worker, and validates
+the prebuilt Cloudflare output without publishing it. To check your chosen
+production values locally, set the non-secret values in your shell and run
+`npm run check:deploy`.
 
-## Connect Cloudflare to GitHub
+After deploying, open the live URL and check `/`, `/planner`, `/progress`,
+and `/ai-fitness-coach`. Send a message to the coach to verify either built-in
+guidance or your configured AI provider. Check that an exercise image loads.
 
-In Cloudflare, open Workers & Pages, select **Create application**, choose
-**GitHub**, and select your repository. Use the directory that
-contains `package.json` as the root directory. Set the production branch to
-your main branch, leave the build command empty, and set the deploy command to
-`npm run deploy:vinext`. That command builds and deploys the app. If you enable
-preview builds, set the preview command to
-`npx vinext-cloudflare previews deploy`. The included config names the Worker
-`fitnesshub`; keep the dashboard Worker name consistent. If your existing
-Cloudflare Worker has a different name, change `worker.name` in
-`cloudflare.config.ts` to match it before pushing.
-
-Set `NODE_VERSION` to `24.22.1` in Build Variables and Secrets if Cloudflare
-selects an older Node version. The default `npx wrangler deploy` command
-tries to configure this project with OpenNext instead of using its vinext
-configuration.
-
-The live site will use a `*.workers.dev` URL until you attach a custom domain.
-After you know the final HTTPS origin, configure the following variables for
-the Worker and its GitHub build, then rebuild/deploy so generated metadata and
-public values use the right URL:
-
-- `NEXT_PUBLIC_SITE_URL` and `APP_URL`: the same final HTTPS origin, without a
-  trailing path.
-- `NEXT_PUBLIC_SUPPORT_EMAIL`: your actual support email.
-- `NEXT_PUBLIC_LEGAL_NAME`: the site operator's name or business name.
-- `NEXT_PUBLIC_LEGAL_EFFECTIVE_DATE`: the effective date in `YYYY-MM-DD` format.
-
-The optional live coach needs `OPENROUTER_API_KEY` as a Worker secret and
-`AI_RATE_LIMIT_SALT` as a secret with at least 32 random characters. The
-defaults for `OPENROUTER_MODEL`, `OPENROUTER_BASE_URL`, and `APP_TITLE` are in
-`.env.example`. Never put API keys in `NEXT_PUBLIC_` variables or commit a
-local environment file. Without a provider key, the coach serves built-in
-guidance. Run `npm run check:deploy` with production variables available to
-verify the URL and legal settings before launch.
-
-Workout data, exercise weight history, and photos remain in each browser's IndexedDB. The site does not
-sync records between devices. Moving from one hostname to another changes the
-storage origin; export a backup from My Data and restore it on the new URL.
-Live-coach quotas use memory in each Worker instance and reset when instances
-restart. For a public paid provider key, set a spending limit with the provider.
-
-## If you specifically need Cloudflare Pages
-
-Pages can host a static Next.js export, but this app's `/api/coach` route would
-have to be replaced with a separate Worker or Pages Function and the Next.js
-build changed to static export. The included GitHub deployment uses Workers to
-preserve the current coach behavior.
+Exercise weights, workouts, and photos live in the browser's IndexedDB and do
+not sync across devices. If you move from `workers.dev` to a custom domain,
+export a backup from **My Data** on the old URL and restore it on the new URL;
+browser storage is scoped to the website origin.

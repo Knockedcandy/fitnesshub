@@ -12,7 +12,7 @@ export default function ExerciseCard({ exercise }) {
   const visual = getExerciseVisual(exercise);
   return (
     <article className="glass flex h-full flex-col overflow-hidden">
-      <div className="relative border-b border-white/10 bg-slate-950/70">
+      <div className="relative border-b border-[#e1e9e0] bg-[#eaf3e8]">
         {visual.src ? <Image
           src={visual.src}
           alt={exerciseVisualAlt(exercise)}
@@ -20,8 +20,8 @@ export default function ExerciseCard({ exercise }) {
           height={1024}
           sizes="(min-width: 1280px) 30vw, (min-width: 768px) 46vw, 92vw"
           className="aspect-[3/2] h-auto w-full object-cover"
-        /> : <div className="flex aspect-[3/2] flex-col items-center justify-center gap-3 bg-gradient-to-br from-violet-400/10 via-slate-900 to-cyan-400/10 text-cyan-100"><BookOpen size={40} strokeWidth={1.5} /><span className="text-xs font-semibold uppercase tracking-widest">Written movement guide</span></div>}
-        <span className="absolute bottom-3 left-3 rounded-full border border-cyan-200/20 bg-slate-950/80 px-3 py-1 text-xs font-bold text-cyan-100 backdrop-blur">{visual.label}</span>
+        /> : <div className="flex aspect-[3/2] flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#eaf3e8] via-[#f5f7f3] to-[#f2e7d8] text-[#315940]"><BookOpen size={40} strokeWidth={1.5} /><span className="text-xs font-semibold uppercase tracking-widest">Written movement guide</span></div>}
+        <span className="absolute bottom-3 left-3 rounded-full border border-[#dce9dd] bg-white/90 px-3 py-1 text-xs font-bold text-[#315940] backdrop-blur">{visual.label}</span>
       </div>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex flex-col gap-3">
