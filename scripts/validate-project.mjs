@@ -1,9 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-// Source-only debug bundles intentionally omit the exercise artwork.
-// Default validation still requires every original asset.
-const skipArtwork = process.argv.includes('--skip-artwork');
+// Source-only debug bundles may omit photos, but no bundle includes generated exercise artwork.
+const skipPhotos = process.argv.includes('--skip-photos');
 
 function read(path) {
   return fs.readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
@@ -19,16 +18,23 @@ const exerciseSource = read('src/data/exercises.js');
 const starterPdf = fs.readFileSync(new URL('../public/downloads/fitlifehub-7-day-gym-starter.pdf', import.meta.url));
 assert.equal(starterPdf.subarray(0, 5).toString(), '%PDF-', 'The starter download must be a valid PDF asset.');
 assert.ok(starterPdf.length < 5_000_000, 'The starter PDF should be practical to download on a phone.');
+assert.ok(!starterPdf.includes(Buffer.from('/Subtype /Image')), 'The starter PDF must not embed exercise illustrations.');
 assert.ok(read('src/components/StarterPlanDownload.jsx').includes('/downloads/fitlifehub-7-day-gym-starter.pdf'), 'The main download must link to the finished PDF.');
 assert.ok(read('src/app/digital-products/page.jsx').includes('/downloads/fitlifehub-7-day-gym-starter.pdf'), 'The resource page must link to the finished PDF.');
 const exercises = JSON.parse(exerciseSource.slice(exerciseSource.indexOf('['), exerciseSource.lastIndexOf(']') + 1));
 const openExercises = JSON.parse(read('src/data/openExercises.json'));
-const openExerciseArt = JSON.parse(read('src/data/openExerciseArt.json'));
-const exerciseCatalog = [...exercises, ...openExercises];
+const uploadedExercises = JSON.parse(read('src/data/uploadedExercises.json'));
+const uploadedExerciseMedia = JSON.parse(read('src/data/uploadedExerciseMedia.json'));
+const wgerPhotos = JSON.parse(read('src/data/wgerPhotos.json'));
+const { getUploadedExercisePhotos, getExerciseGuide } = await importSource('src/data/exerciseMedia.js', (source) => source
+  .replace("import uploadedExerciseMedia from './uploadedExerciseMedia.json';", `const uploadedExerciseMedia=${JSON.stringify(uploadedExerciseMedia)};`));
 const { getExerciseVisual } = await importSource('src/data/exerciseVisuals.js', (source) => source
-  .replace("import openExerciseArt from './openExerciseArt.json';", `const openExerciseArt=${JSON.stringify(openExerciseArt)};`));
-const { generatePlan, replacementOptions, searchReplacementExercises, replacePlanExercise, exerciseMuscleGroups, MUSCLE_GROUPS, WORKOUT_GENERATOR_VERSION } = await importSource('src/utils/workoutGenerator.js', (source) => source
-  .replace("import { exercises } from '@/data/exercises';", `const exercises=${JSON.stringify(exercises)};`)
+  .replace("import wgerPhotos from './wgerPhotos.json';", `const wgerPhotos=${JSON.stringify(wgerPhotos)};`)
+  .replace("import { getUploadedExercisePhotos } from './exerciseMedia';", `const getUploadedExercisePhotos=${getUploadedExercisePhotos.toString()};`)
+  .replace('export function getExerciseVisual', `const uploadedExerciseMedia=${JSON.stringify(uploadedExerciseMedia)};\nexport function getExerciseVisual`));
+const allExercises = [...exercises, ...openExercises, ...uploadedExercises];
+const exerciseCatalog = allExercises.filter((exercise) => Boolean(getExerciseVisual(exercise).src));
+const { generatePlan, replacementOptions, searchReplacementExercises, replacePlanExercise, needsPhotoPlanRefresh, exerciseMuscleGroups, MUSCLE_GROUPS, WORKOUT_GENERATOR_VERSION } = await importSource('src/utils/workoutGenerator.js', (source) => source
   .replace("import { exerciseCatalog } from '@/data/exerciseCatalog';", `const exerciseCatalog=${JSON.stringify(exerciseCatalog)};`));
 const { searchExercises } = await importSource('src/utils/exerciseSearch.js');
 const { moderateMessage, normalizeCoachText, validateAnswer } = await importSource('src/utils/aiSafety.js');
@@ -46,28 +52,63 @@ function sourceFiles(directory) {
 
 assert.ok(exercises.length >= 75, 'Exercise library unexpectedly shrank.');
 assert.ok(openExercises.length >= 800, 'The text-only exercise catalog is unexpectedly small.');
-assert.ok(!exerciseCatalog.some((exercise) => exercise.name === 'Air Bike'), 'Air Bike must remain removed from search and substitution.');
-for (const name of ['Around The Worlds', 'Barbell Hack Squat', 'Barbell Seated Calf Raise', 'Barbell Walking Lunge', 'Bench Sprint', 'Bicycling', 'Crossover Reverse Lunge', 'Dumbbell Lying Pronation', 'Elliptical Trainer', "Farmer's Walk", 'Fast Skipping', 'Flutter Kicks', 'Hanging Leg Raise', 'Hip Flexion with Band', 'Intermediate Hip Flexor and Quad Stretch', 'Iron Crosses (stretch)', 'Jefferson Squats', 'Jogging, Treadmill', 'Kneeling Forearm Stretch', 'Landmine Linear Jammer', 'Leverage Decline Chest Press']) {
-  assert.ok(!exerciseCatalog.some((exercise) => exercise.name === name), `${name} failed artwork review and must remain excluded.`);
+assert.equal(uploadedExercises.length, 30, 'The archive should add all 30 missing unique movements.');
+assert.ok(exerciseCatalog.some((exercise) => exercise.name === 'Air Bike'), 'Air Bike must be searchable with its own photos.');
+assert.equal(exerciseCatalog.length, 873, 'The library should contain exactly the 873 photographed exercises.');
+assert.equal(allExercises.length - exerciseCatalog.length, 73, 'All 73 entries without a photo must be removed from search and plans.');
+assert.ok(exerciseCatalog.every((exercise) => getExerciseVisual(exercise).src), 'Every visible exercise needs at least one photo.');
+assert.ok(!exerciseCatalog.some((exercise) => exercise.name === 'Burpees'), 'No-photo curated exercises must not remain visible.');
+assert.match(read('src/data/exerciseCatalog.js'), /\.filter\(\(exercise\) => Boolean\(getExerciseVisual\(exercise\)\.src\)\)/,
+  'The real search and replacement catalog must apply the photo-only filter.');
+assert.equal(Object.keys(uploadedExerciseMedia.byId).length, 880, 'Every exercise in the local archive needs a source-ID mapping.');
+assert.equal(Object.keys(uploadedExerciseMedia.curatedIds).length, 12, 'Curated photos must use only reviewed exact-name and equipment matches.');
+assert.equal(new Set([...openExercises, ...uploadedExercises].map((exercise) => exercise.sourceId)).size, 868,
+  'Imported source IDs must be unique and cover every non-curated archive record.');
+assert.equal(Object.values(uploadedExerciseMedia.byId).reduce((count, photos) => count + photos.length, 0), 1746,
+  'The archive contains 1,746 ordered exercise photos.');
+for (const [sourceId, photos] of Object.entries(uploadedExerciseMedia.byId)) {
+  assert.ok(photos.length === 0 || photos.length === 2, `${sourceId} must have zero or two source photos.`);
+  for (const [index, path] of photos.entries()) {
+    assert.equal(path, `/exercises/imported/${sourceId}/${index}.jpg`, `${sourceId} images must retain their source ordering.`);
+    if (!skipPhotos) {
+      const bytes = fs.readFileSync(new URL(`../public${path}`, import.meta.url));
+      assert.ok(bytes.subarray(0, 2).equals(Buffer.from([0xff, 0xd8])) && bytes.subarray(-2).equals(Buffer.from([0xff, 0xd9])),
+        `${sourceId} photo ${index + 1} is missing or invalid.`);
+    }
+  }
 }
+assert.equal(getExerciseGuide(exercises.find((exercise) => exercise.name === 'Incline Dumbbell Press')).instructions.length, 7,
+  'Curated tutorials should use detailed source steps where matched.');
+assert.deepEqual(getExerciseGuide(exercises.find((exercise) => exercise.name === 'Incline Dumbbell Press')).photoSteps, [2, 3],
+  'Setup and movement photos should follow their matching written steps.');
+assert.deepEqual(getExerciseGuide(uploadedExercises.find((exercise) => exercise.name === 'Air Bike')).photoSteps, [1, 2]);
+assert.equal(getExerciseGuide(uploadedExercises.find((exercise) => exercise.name === 'Side Bridge')).instructions.length, 0,
+  'Records without source instructions must not fabricate steps.');
 assert.deepEqual(openExercises.find((exercise) => exercise.name === 'Cable Hip Adduction')?.muscles, ['Adductors'], 'Hip adduction must target the inner thigh.');
 assert.equal(openExercises.find((exercise) => exercise.name === 'Incline Bench Pull')?.equipment, 'Dumbbell', 'Incline Bench Pull instructions use two dumbbells.');
-assert.equal(new Set(openExerciseArt).size, openExerciseArt.length, 'Illustrated imported names must be unique.');
-const illustratedOpenNames = new Set(openExerciseArt);
+assert.ok(!fs.existsSync(new URL('../public/exercises/movements-v2/', import.meta.url)), 'Generated exercise illustrations must be absent.');
+assert.ok(!fs.existsSync(new URL('../public/exercises/fitlifehub-muscle-map.webp', import.meta.url)), 'Generated muscle map must be absent.');
+assert.ok(!fs.existsSync(new URL('../src/data/openExerciseArt.json', import.meta.url)), 'Old illustration mappings must be absent.');
 assert.equal(new Set(exerciseCatalog.map((exercise) => exercise.name.toLowerCase())).size, exerciseCatalog.length, 'The combined catalog has duplicate names.');
-for (const exercise of openExercises) {
+for (const exercise of [...openExercises, ...uploadedExercises]) {
   assert.equal(exercise.source, 'free-exercise-db', 'Imported records must retain their source.');
-  assert.ok(exercise.instructions.length && exercise.muscle && exercise.equipment, 'Imported records need text instructions and searchable metadata.');
+  assert.ok(exercise.muscle && exercise.equipment, 'Imported records need searchable metadata.');
+  assert.ok(exercise.instructions.length || uploadedExercises.includes(exercise), 'Existing imported entries retain written instructions.');
   const visual = getExerciseVisual(exercise);
-  if (illustratedOpenNames.has(exercise.name)) {
-    assert.ok(visual.src?.endsWith('.webp'), `${exercise.name} needs its own image path.`);
-    if (!skipArtwork) assert.ok(fs.existsSync(new URL(`../public${visual.src}`, import.meta.url)), `${exercise.name} is missing its two-panel illustration.`);
+  if (getUploadedExercisePhotos(exercise).length) {
+    assert.deepEqual(visual.uploadedPhotos, getUploadedExercisePhotos(exercise));
+    assert.equal(visual.src, getUploadedExercisePhotos(exercise)[0]);
+  } else if (visual.photo) {
+    assert.equal(visual.photo.equipment.toLowerCase(), exercise.equipment.toLowerCase(), `${exercise.name} has a photo for different equipment.`);
+    if (!skipPhotos) assert.ok(fs.existsSync(new URL(`../public${visual.src}`, import.meta.url)), `${exercise.name} references a missing wger photo.`);
   } else {
-    assert.equal(visual.src, null, 'Unillustrated entries must not point to nonexistent images.');
+    assert.equal(visual.src, null, 'Entries without a real photo must use the text guide.');
+    assert.equal(visual.label, 'Text guide');
   }
   assert.ok(!('images' in exercise), 'Imported image paths must be excluded.');
 }
-assert.ok(openExerciseArt.every((name) => openExercises.some((exercise) => exercise.name === name)), 'Every imported art entry must exist in the catalog.');
+assert.equal(uploadedExercises.filter((exercise) => !exercise.instructions.length).length, 5,
+  'Five source records have photos but no written steps.');
 assert.equal(new Set(exercises.map((exercise) => exercise.name)).size, exercises.length, 'Exercise names must be unique.');
 for (const exercise of exercises) {
   for (const field of ['name', 'muscle', 'equipment', 'difficulty', 'split', 'description']) {
@@ -76,28 +117,28 @@ for (const exercise of exercises) {
   assert.ok(exercise.instructions?.length >= 3, `${exercise.name} needs at least three instructions.`);
   assert.ok(exercise.mistakes?.length >= 3, `${exercise.name} needs at least three common mistakes.`);
   const visual = getExerciseVisual(exercise);
-  assert.equal(visual.label, 'Movement guide', `${exercise.name} is missing a movement-guide label.`);
-  assert.match(visual.src, /^\/exercises\/movements-v2\/[a-z0-9-]+\.webp$/, `${exercise.name} is not mapped to an exercise-specific movement asset.`);
-  if (!skipArtwork) assert.ok(fs.existsSync(new URL(`../public${visual.src}`, import.meta.url)), `${exercise.name} references a missing movement illustration.`);
+  if (visual.uploadedPhotos) {
+    assert.equal(visual.src, getUploadedExercisePhotos(exercise)[0], `${exercise.name} must show its exact source photo.`);
+  } else if (visual.photo) {
+    assert.equal(visual.photo.equipment.toLowerCase(), exercise.equipment.toLowerCase(), `${exercise.name} has a photo for different equipment.`);
+    assert.equal(visual.label, 'Exercise photo');
+  } else {
+    assert.equal(visual.label, 'Text guide', `${exercise.name} should have a text guide when no real photo exists.`);
+    assert.equal(visual.src, null, `${exercise.name} must not reference generated art.`);
+  }
+  if (!skipPhotos && visual.src) assert.ok(fs.existsSync(new URL(`../public${visual.src}`, import.meta.url)), `${exercise.name} references a missing photo.`);
 }
 
-const exerciseVisuals = new Set(exercises.map((exercise) => getExerciseVisual(exercise).src));
-assert.equal(exerciseVisuals.size, exercises.length, 'Every exercise should resolve to its own movement illustration.');
-const movementFiles = skipArtwork ? [] : fs.readdirSync(new URL('../public/exercises/movements-v2/', import.meta.url)).filter((name) => name.endsWith('.webp'));
-if (!skipArtwork) assert.ok(movementFiles.length >= exercises.length + openExerciseArt.length, 'Movement-asset directory should contain all mapped exercise images.');
-for (const file of movementFiles) {
-  const bytes = fs.readFileSync(new URL(`../public/exercises/movements-v2/${file}`, import.meta.url));
-  assert.equal(bytes.subarray(0, 4).toString(), 'RIFF', `${file} is empty or has an invalid container.`);
-  assert.equal(bytes.subarray(8, 12).toString(), 'WEBP', `${file} must contain a WebP image.`);
-  assert.equal(bytes.readUInt32LE(4) + 8, bytes.length, `${file} is truncated.`);
-}
-for (const path of skipArtwork ? [] : exerciseVisuals) {
-  const bytes = fs.statSync(new URL(`../public${path}`, import.meta.url)).size;
-  assert.ok(bytes < 200_000, `${path} is too large for a workout card asset.`);
+const exerciseVisuals = new Set(exerciseCatalog.map((exercise) => getExerciseVisual(exercise).src).filter(Boolean));
+for (const visualPath of skipPhotos ? [] : exerciseVisuals) {
+  const bytes = fs.statSync(new URL(`../public${visualPath}`, import.meta.url)).size;
+  assert.ok(bytes < 5_000_000, `${visualPath} is too large for a workout card asset.`);
+  assert.match(visualPath, /^\/exercises\/(?:imported|wger)\//, 'Only real exercise photos may be shown.');
 }
 
 const equipmentModes = ['full gym', 'dumbbells only', 'home/bodyweight', 'resistance bands'];
 function assertMatchingDays(plan) {
+  assert.equal(needsPhotoPlanRefresh(plan), false, 'New plans must contain only photographed exercises.');
   for (const a of plan.weekly.filter((day) => day.split.endsWith(' A'))) {
     const b = plan.weekly.find((day) => day.split === a.split.replace(/ A$/, ' B'));
     assert.ok(b, `${a.split} needs its matching B day.`);
@@ -111,6 +152,9 @@ function assertMatchingDays(plan) {
   for (const rest of plan.weekly.filter((day) => !day.isTrainingDay)) {
     assert.deepEqual(rest.exercises, [], 'Rest days must stay empty.');
     assert.equal(rest.workoutNumber, null, 'Rest days must not consume a workout number.');
+  }
+  for (const day of plan.weekly.filter((day) => day.isTrainingDay)) {
+    assert.ok(day.exercises.every((exercise) => getExerciseVisual(exercise).src), `${day.split} includes an exercise without a photo.`);
   }
   assert.deepEqual(plan.weekly.filter((day) => day.isTrainingDay).map((day) => day.workoutNumber),
     Array.from({ length: plan.trainingDays }, (_, index) => index + 1), 'Workout numbering must remain chronological.');
@@ -251,17 +295,23 @@ for (const equipment of equipmentModes) {
   assert.throws(() => replacePlanExercise(plan, profile, 0, 0, 'Not an exercise'), /catalog/, 'Unknown movements must be rejected.');
 }
 const pullPlan = generatePlan({ days: 6, equipment: 'full gym', experience: 'beginner', exercisesPerWorkout: 10 });
+assert.equal(needsPhotoPlanRefresh({ ...pullPlan, generatorVersion: 8 }), true, 'Older saved plans need a photo-only refresh.');
+assert.equal(needsPhotoPlanRefresh({ ...pullPlan, weekly: pullPlan.weekly.map((day, index) => index === 0
+  ? { ...day, exercises: [{ ...day.exercises[0], name: 'Bench Press' }, ...day.exercises.slice(1)] }
+  : day) }), true, 'A plan with a removed exercise must be refreshed even when its version matches.');
 const pullIndex = pullPlan.weekly.findIndex((day) => day.trainingType === 'Pull');
 const legSearch = searchReplacementExercises(pullPlan, { days: 6, equipment: 'full gym', experience: 'beginner', exercisesPerWorkout: 10 }, pullIndex, 0, 'leg press');
 assert.ok(legSearch.some(({ exercise, advisory }) => exercise.name === 'Leg Press' && /Different day focus/.test(advisory)), 'Search should advise when a choice changes the day focus.');
 assert.equal(replacePlanExercise(pullPlan, { days: 6, equipment: 'full gym', experience: 'beginner', exercisesPerWorkout: 10 }, pullIndex, 0, 'Leg Press').weekly[pullIndex].exercises[0].name, 'Leg Press', 'A user may manually override the generated split.');
 const importedSwap = replacePlanExercise(pullPlan, { days: 6, equipment: 'full gym', experience: 'beginner', exercisesPerWorkout: 10 }, pullIndex, 0, openExercises[0].name);
 assert.equal(importedSwap.weekly[pullIndex].exercises[0].source, 'free-exercise-db', 'Imported text-only movements must be selectable.');
+assert.throws(() => replacePlanExercise(pullPlan, { days: 6, equipment: 'full gym' }, pullIndex, 0, 'Bench Press'), /catalog/,
+  'A removed no-photo exercise cannot be selected as a replacement.');
 
 const restrictedProfile = { days: 4, equipment: 'home/bodyweight', experience: 'beginner', exercisesPerWorkout: 8, limitations: 'No overhead pressing.' };
 const restrictedPlan = generatePlan(restrictedProfile);
-const overheadResults = searchReplacementExercises(restrictedPlan, restrictedProfile, 0, 0, 'pike push-up');
-assert.ok(overheadResults.some(({ exercise, advisory }) => exercise.name === 'Pike Push-Up' && /movement restrictions/.test(advisory)), 'Search should advise about a stated restriction without locking the choice.');
+const overheadResults = searchReplacementExercises(restrictedPlan, restrictedProfile, 0, 0, 'overhead triceps');
+assert.ok(overheadResults.some(({ exercise, advisory }) => exercise.name === 'Overhead Triceps' && /movement restrictions/.test(advisory)), 'Search should advise about a stated restriction without locking a photographed choice.');
 
 for (const days of [3, 4, 5, 6]) {
   for (const equipment of equipmentModes) {
@@ -470,4 +520,4 @@ for (const publicCopyFile of [
   assert.doesNotMatch(read(publicCopyFile), /Supabase|OpenRouter|Stripe/, `${publicCopyFile} exposes an integration brand in public copy.`);
 }
 
-console.log(`Validated ${exerciseCatalog.length} searchable exercises (${skipArtwork ? 'artwork files intentionally excluded from checks' : 'artwork files checked'}), matching A/B days across 192 generated-plan combinations, equipment and split filters, two-movement muscle caps, accurate weekly coverage notes, manual replacements, starter PDF, compact plan navigation, public copy, search relevance, safety, nutrition, local dates, local data controls.`);
+console.log(`Validated ${exerciseCatalog.length} searchable exercises (${skipPhotos ? 'photo files intentionally excluded from checks' : 'real photo files checked'}), no generated exercise artwork, matching A/B days across 192 generated-plan combinations, equipment and split filters, two-movement muscle caps, accurate weekly coverage notes, manual replacements, starter PDF, compact plan navigation, public copy, search relevance, safety, nutrition, local dates, local data controls.`);

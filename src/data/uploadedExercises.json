@@ -1,0 +1,779 @@
+[
+  {
+    "name": "Air Bike",
+    "muscle": "Abdominals",
+    "muscles": [
+      "Abdominals"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Full Body",
+    "description": "Strength movement targeting Abdominals.",
+    "instructions": [
+      "Lie flat on the floor with your lower back pressed to the ground. For this exercise, you will need to put your hands beside your head. Be careful however to not strain with the neck as you perform it. Now lift your shoulders into the crunch position.",
+      "Bring knees up to where they are perpendicular to the floor, with your lower legs parallel to the floor. This will be your starting position.",
+      "Now simultaneously, slowly go through a cycle pedal motion kicking forward with the right leg and bringing in the knee of the left leg. Bring your right elbow close to your left knee by crunching to the side, as you breathe out.",
+      "Go back to the initial position as you breathe in.",
+      "Crunch to the opposite side as you cycle your legs and bring closer your left elbow to your right knee and exhale.",
+      "Continue alternating in this manner until all of the recommended repetitions for each side have been completed."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Air_Bike"
+  },
+  {
+    "name": "Around The Worlds",
+    "muscle": "Chest",
+    "muscles": [
+      "Chest"
+    ],
+    "secondaryMuscles": [
+      "Shoulders"
+    ],
+    "equipment": "Dumbbell",
+    "difficulty": "intermediate",
+    "split": "Push",
+    "description": "Strength movement targeting Chest.",
+    "instructions": [
+      "Lay down on a flat bench holding a dumbbell in each hand with the palms of the hands facing towards the ceiling. Tip: Your arms should be parallel to the floor and next to your thighs. To avoid injury, make sure that you keep your elbows slightly bent. This will be your starting position.",
+      "Now move the dumbbells by creating a semi-circle as you displace them from the initial position to over the head. All of the movement should happen with the arms parallel to the floor at all times. Breathe in as you perform this portion of the movement.",
+      "Reverse the movement to return the weight to the starting position as you exhale."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Around_The_Worlds"
+  },
+  {
+    "name": "Barbell Hack Squat",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Forearms",
+      "Hamstrings"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "intermediate",
+    "split": "Legs",
+    "description": "Strength movement targeting Quadriceps.",
+    "instructions": [
+      "Stand up straight while holding a barbell behind you at arms length and your feet at shoulder width. Tip: A shoulder width grip is best with the palms of your hands facing back. You can use wrist wraps for this exercise for a better grip. This will be your starting position.",
+      "While keeping your head and eyes up and back straight, squat until your upper thighs are parallel to the floor. Breathe in as you slowly go down.",
+      "Pressing mainly with the heel of the foot and squeezing the thighs, go back up as you breathe out.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Barbell_Hack_Squat"
+  },
+  {
+    "name": "Barbell Seated Calf Raise",
+    "muscle": "Calves",
+    "muscles": [
+      "Calves"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Barbell",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Strength movement targeting Calves.",
+    "instructions": [
+      "Place a block about 12 inches in front of a flat bench.",
+      "Sit on the bench and place the ball of your feet on the block.",
+      "Have someone place a barbell over your upper thighs about 3 inches above your knees and hold it there. This will be your starting position.",
+      "Raise up on your toes as high as possible as you squeeze the calves and as you breathe out.",
+      "After a second contraction, slowly go back to the starting position. Tip: To get maximum benefit stretch your calves as far as you can.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Barbell_Seated_Calf_Raise"
+  },
+  {
+    "name": "Barbell Walking Lunge",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Strength movement targeting Quadriceps.",
+    "instructions": [
+      "Begin standing with your feet shoulder width apart and a barbell across your upper back.",
+      "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
+      "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
+      "Step forward with your rear foot, repeating the lunge on the opposite leg."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Barbell_Walking_Lunge"
+  },
+  {
+    "name": "Bench Sprint",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Other",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Plyometrics movement targeting Quadriceps.",
+    "instructions": [
+      "Stand on the ground with one foot resting on a bench or box with your heel close to the edge.",
+      "Push off with your foot on top of the bench, extending through the hip and knee.",
+      "Land with the opposite foot on top of the box, returning your other foot back to the start position.",
+      "Continue alternating from one foot to another to complete the set."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Bench_Sprint"
+  },
+  {
+    "name": "Bicycling",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Other",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Cardio movement targeting Quadriceps.",
+    "instructions": [
+      "To begin, seat yourself on the bike and adjust the seat to your height."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Bicycling"
+  },
+  {
+    "name": "Crossover Reverse Lunge",
+    "muscle": "Lower Back",
+    "muscles": [
+      "Lower Back"
+    ],
+    "secondaryMuscles": [
+      "Abdominals",
+      "Abductors",
+      "Glutes",
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": "None",
+    "difficulty": "intermediate",
+    "split": "Pull",
+    "description": "Stretching movement targeting Lower Back.",
+    "instructions": [
+      "Stand with your feet shoulder width apart. This will be your starting position.",
+      "Perform a rear lunge by stepping back with one foot and flexing the hips and front knee. As you do so, rotate your torso across the front leg.",
+      "After a brief pause, return to the starting position and repeat on the other side, continuing in an alternating fashion."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Crossover_Reverse_Lunge"
+  },
+  {
+    "name": "Dumbbell Lying Pronation",
+    "muscle": "Forearms",
+    "muscles": [
+      "Forearms"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Dumbbell",
+    "difficulty": "intermediate",
+    "split": "Pull",
+    "description": "Strength movement targeting Forearms.",
+    "instructions": [
+      "Lie on a flat bench face down with one arm holding a dumbbell and the other hand on top of the bench folded so that you can rest your head on it.",
+      "Bend the elbows of the arm holding the dumbbell so that it creates a 90-degree angle between the upper arm and the forearm.",
+      "Now raise the upper arm so that the forearm is perpendicular to the floor and the upper arm is perpendicular to your torso. Tip: The upper arm should be parallel to the floor and also creating a 90-degree angle with your torso. This will be your starting position.",
+      "As you breathe out, externally rotate your forearm so that the dumbbell is lifted forward as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is parallel to the floor. At this point you will hold the contraction for a second.",
+      "As you breathe in, slowly go back to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Dumbbell_Lying_Pronation"
+  },
+  {
+    "name": "Elliptical Trainer",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Machine",
+    "difficulty": "intermediate",
+    "split": "Legs",
+    "description": "Cardio movement targeting Quadriceps.",
+    "instructions": [
+      "To begin, step onto the elliptical and select the desired option from the menu. Most ellipticals have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+      "The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Elliptical_Trainer"
+  },
+  {
+    "name": "Fan Bike",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Calves",
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": "Machine",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Cardio movement targeting Quadriceps.",
+    "instructions": [
+      "Sit on the fan bike and adjust the seat so your knees have a slight bend at full pedal extension. Grip the moving handles firmly.",
+      "Push and pull the handles with your arms while pedaling with your legs at the same time, driving the fan blade to generate air resistance. The harder and faster you work, the more resistance the fan provides.",
+      "Because resistance scales with effort, fan bikes are popular for high-intensity interval training. A 150 lb person can burn over 400 calories in 30 minutes of steady effort, more with intervals."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Fan_Bike"
+  },
+  {
+    "name": "Farmer's Walk",
+    "muscle": "Forearms",
+    "muscles": [
+      "Forearms"
+    ],
+    "secondaryMuscles": [
+      "Abdominals",
+      "Glutes",
+      "Hamstrings",
+      "Lower Back",
+      "Quadriceps",
+      "Traps"
+    ],
+    "equipment": "Other",
+    "difficulty": "intermediate",
+    "split": "Pull",
+    "description": "Strongman movement targeting Forearms.",
+    "instructions": [
+      "There are various implements that can be used for the farmers walk. These can also be performed with heavy dumbbells or short bars if these implements aren't available. Begin by standing between the implements.",
+      "After gripping the handles, lift them up by driving through your heels, keeping your back straight and your head up.",
+      "Walk taking short, quick steps, and don't forget to breathe. Move for a given distance, typically 50-100 feet, as fast as possible."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Farmers_Walk"
+  },
+  {
+    "name": "Fast Skipping",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Abductors",
+      "Adductors",
+      "Calves",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Plyometrics movement targeting Quadriceps.",
+    "instructions": [
+      "Start in a relaxed position with one leg slightly forward. This will be your starting position.",
+      "Skip by executing a step-hop pattern of right-right-step to left-left-step, and so on, alternating back and forth.",
+      "Perform fast skips by maintaining close contact with the ground and reduce air time, moving as quickly as possible."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Fast_Skipping"
+  },
+  {
+    "name": "Flutter Kicks",
+    "muscle": "Glutes",
+    "muscles": [
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Strength movement targeting Glutes.",
+    "instructions": [
+      "On a flat bench lie facedown with the hips on the edge of the bench, the legs straight with toes high off the floor and with the arms on top of the bench holding on to the front edge.",
+      "Squeeze your glutes and hamstrings and straighten the legs until they are level with the hips. This will be your starting position.",
+      "Start the movement by lifting the left leg higher than the right leg.",
+      "Then lower the left leg as you lift the right leg.",
+      "Continue alternating in this manner (as though you are doing a flutter kick in water) until you have done the recommended amount of repetitions for each leg. Make sure that you keep a controlled movement at all times. Tip: You will breathe normally as you perform this movement."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Flutter_Kicks"
+  },
+  {
+    "name": "Hanging Leg Raise",
+    "muscle": "Abdominals",
+    "muscles": [
+      "Abdominals"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Bodyweight",
+    "difficulty": "advanced",
+    "split": "Full Body",
+    "description": "Strength movement targeting Abdominals.",
+    "instructions": [
+      "Hang from a chin-up bar with both arms extended at arms length in top of you using either a wide grip or a medium grip. The legs should be straight down with the pelvis rolled slightly backwards. This will be your starting position.",
+      "Raise your legs until the torso makes a 90-degree angle with the legs. Exhale as you perform this movement and hold the contraction for a second or so.",
+      "Go back slowly to the starting position as you breathe in.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Hanging_Leg_Raise"
+  },
+  {
+    "name": "Hip Flexion with Band",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Resistance Band",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Strength movement targeting Quadriceps.",
+    "instructions": [
+      "Secure one end of the band to the lower portion of a post and attach the other to one ankle.",
+      "Face away from the attachment point of the band.",
+      "Keeping your head and your chest up, raise your knee up to 90 degrees and pause.",
+      "Return the leg to the starting position."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Hip_Flexion_with_Band"
+  },
+  {
+    "name": "Intermediate Hip Flexor and Quad Stretch",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Other",
+    "difficulty": "intermediate",
+    "split": "Legs",
+    "description": "Stretching movement targeting Quadriceps.",
+    "instructions": [
+      "Lie face down on the floor, with a rope, belt, or band looped around one foot.",
+      "Flex the knee and extend the hip of the leg to be stretched, using both hands to pull on the belt. Your knee and your hip should come off of the floor, creating tension in the hip flexors and quadriceps. Hold the stretch for 10-20 seconds, and repeat on the other leg."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Intermediate_Hip_Flexor_and_Quad_Stretch"
+  },
+  {
+    "name": "Iron Cross",
+    "muscle": "Shoulders",
+    "muscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Chest",
+      "Glutes",
+      "Hamstrings",
+      "Lower Back",
+      "Quadriceps",
+      "Traps"
+    ],
+    "equipment": "Dumbbell",
+    "difficulty": "intermediate",
+    "split": "Push",
+    "description": "Strength movement targeting Shoulders.",
+    "instructions": [],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Iron_Cross"
+  },
+  {
+    "name": "Iron Crosses (stretch)",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "None",
+    "difficulty": "intermediate",
+    "split": "Legs",
+    "description": "Stretching movement targeting Quadriceps.",
+    "instructions": [
+      "Lie face down on the floor, with your arms extended out to your side, palms pressed to the floor. This will be your starting position.",
+      "To begin, flex one knee and bring that leg across the back of your body, attempting to touch it to the ground near the opposite hand.",
+      "Promptly return the leg to the starting position, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Iron_Crosses_stretch"
+  },
+  {
+    "name": "Jefferson Squats",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Glutes",
+      "Hamstrings",
+      "Lower Back",
+      "Traps"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "intermediate",
+    "split": "Legs",
+    "description": "Strength movement targeting Quadriceps.",
+    "instructions": [
+      "Place a barbell on the floor.",
+      "Stand in the middle of the bar length wise.",
+      "Bend down by bending at the knees and keeping your back straight and grasp the front of the bar with your right hand. Your palm should be in (neutral grip) facing the left side.",
+      "Grasp the rear of the bar with your left hand. The palm of your hand should be in neutral grip alignment (palms facing the right side). Tip: Ensure that your grip is even on the bar. Your torso should be positioned right in the middle of the bar and the distance between your torso and your right hand (which should be at the front) should be the same as the distance between your torso and your left hand (which should be to your back).",
+      "Now stand straight up with the weight. Tip: Your feet should be shoulder width apart and your toes slightly pointed out.",
+      "Squat down by bending at the knees and keeping your back straight until your upper thighs are parallel with the floor. Tip: Keep your back as vertical as possible with the floor and your head up. Also remember to not let your knees go past your toes. Inhale during this portion of the movement.",
+      "Now drive yourself back up to the starting position by pushing with the feet . Tip: Keep the bar hanging at arm's length and your elbows locked with a slight bend. The arms only serve as hooks. Avoid doing any lifting with them. Do the lifting with your thighs; not your arms."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Jefferson_Squats"
+  },
+  {
+    "name": "Jogging, Treadmill",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Machine",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Cardio movement targeting Quadriceps.",
+    "instructions": [
+      "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+      "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than jogging outside. A 150 lb person will burn almost 250 calories jogging for 30 minutes, compared to more than 450 calories running. Maintain proper posture as you jog, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Jogging_Treadmill"
+  },
+  {
+    "name": "Jumping Jacks",
+    "muscle": "Quadriceps",
+    "muscles": [
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Shoulders"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Legs",
+    "description": "Cardio movement targeting Quadriceps.",
+    "instructions": [
+      "Stand upright with your feet together and arms at your sides. Jump your feet out to the sides while simultaneously raising your arms overhead.",
+      "Jump again to bring your feet back together and your arms back down to your sides, landing softly on the balls of your feet. Repeat at a steady, rhythmic pace.",
+      "Jumping jacks are a simple, equipment-free way to raise your heart rate. A 150 lb person will burn about 300 calories doing jumping jacks continuously for 30 minutes."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Jumping_Jacks"
+  },
+  {
+    "name": "Kneeling Forearm Stretch",
+    "muscle": "Forearms",
+    "muscles": [
+      "Forearms"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "None",
+    "difficulty": "beginner",
+    "split": "Pull",
+    "description": "Stretching movement targeting Forearms.",
+    "instructions": [
+      "Start by kneeling on a mat with your palms flat and your fingers pointing back toward your knees.",
+      "Slowly lean back keeping your palms flat on the floor until you feel a stretch in your wrists and forearms. Hold for 20-30 seconds."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Kneeling_Forearm_Stretch"
+  },
+  {
+    "name": "Landmine Linear Jammer",
+    "muscle": "Shoulders",
+    "muscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Abdominals",
+      "Calves",
+      "Chest",
+      "Hamstrings",
+      "Quadriceps",
+      "Triceps"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "intermediate",
+    "split": "Push",
+    "description": "Strength movement targeting Shoulders.",
+    "instructions": [
+      "Position a bar into landmine or, lacking one, securely anchor it in a corner. Load the bar to an appropriate weight and position the handle attachment on the bar.",
+      "Raise the bar from the floor, taking the handles to your shoulders. This will be your starting position.",
+      "In an athletic stance, squat by flexing your hips and setting your hips back, keeping your arms flexed.",
+      "Reverse the motion by powerfully extending through the hips, knees, and ankles, while also extending the elbows to straighten the arms. This movement should be done explosively, coming out of the squat to full extension as powerfully as possible.",
+      "Return to the starting position."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Landmine_Linear_Jammer"
+  },
+  {
+    "name": "Leverage Decline Chest Press",
+    "muscle": "Chest",
+    "muscles": [
+      "Chest"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": "Machine",
+    "difficulty": "beginner",
+    "split": "Push",
+    "description": "Strength movement targeting Chest.",
+    "instructions": [
+      "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
+      "Press the handles forward by extending through the elbow.",
+      "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Leverage_Decline_Chest_Press"
+  },
+  {
+    "name": "One-Arm Kettlebell Swings",
+    "muscle": "Hamstrings",
+    "muscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Glutes",
+      "Lower Back",
+      "Shoulders"
+    ],
+    "equipment": "Kettlebell",
+    "difficulty": "intermediate",
+    "split": "Legs",
+    "description": "Strength movement targeting Hamstrings.",
+    "instructions": [],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "One-Arm_Kettlebell_Swings"
+  },
+  {
+    "name": "Push Press",
+    "muscle": "Shoulders",
+    "muscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Triceps"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "advanced",
+    "split": "Push",
+    "description": "Olympic Weightlifting movement targeting Shoulders.",
+    "instructions": [],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Push_Press"
+  },
+  {
+    "name": "Shadow Boxing",
+    "muscle": "Shoulders",
+    "muscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Triceps",
+      "Abdominals",
+      "Calves"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Push",
+    "description": "Cardio movement targeting Shoulders.",
+    "instructions": [
+      "Stand in a boxing stance with your hands guarding your face and knees slightly bent. Throw combinations of punches into the open air, such as jabs, crosses, hooks, and uppercuts.",
+      "Incorporate head movement and footwork between combinations, pivoting and stepping as if evading and closing distance on an imaginary opponent.",
+      "Shadow boxing builds punching technique, coordination, and cardiovascular endurance without any equipment. A 150 lb person will burn around 300 calories shadow boxing for 30 minutes."
+    ],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Shadow_Boxing"
+  },
+  {
+    "name": "Side Bridge",
+    "muscle": "Abdominals",
+    "muscles": [
+      "Abdominals"
+    ],
+    "secondaryMuscles": [
+      "Shoulders"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Full Body",
+    "description": "Strength movement targeting Abdominals.",
+    "instructions": [],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Side_Bridge"
+  },
+  {
+    "name": "Side Jackknife",
+    "muscle": "Abdominals",
+    "muscles": [
+      "Abdominals"
+    ],
+    "secondaryMuscles": [],
+    "equipment": "Bodyweight",
+    "difficulty": "beginner",
+    "split": "Full Body",
+    "description": "Strength movement targeting Abdominals.",
+    "instructions": [],
+    "mistakes": [],
+    "beginnerModification": "",
+    "progression": "",
+    "alternatives": [],
+    "source": "free-exercise-db",
+    "sourceId": "Side_Jackknife"
+  }
+]

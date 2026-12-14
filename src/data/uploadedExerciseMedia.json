@@ -1,0 +1,3595 @@
+{
+  "byId": {
+    "3_4_Sit-Up": [
+      "/exercises/imported/3_4_Sit-Up/0.jpg",
+      "/exercises/imported/3_4_Sit-Up/1.jpg"
+    ],
+    "90_90_Hamstring": [
+      "/exercises/imported/90_90_Hamstring/0.jpg",
+      "/exercises/imported/90_90_Hamstring/1.jpg"
+    ],
+    "Ab_Crunch_Machine": [
+      "/exercises/imported/Ab_Crunch_Machine/0.jpg",
+      "/exercises/imported/Ab_Crunch_Machine/1.jpg"
+    ],
+    "Ab_Roller": [
+      "/exercises/imported/Ab_Roller/0.jpg",
+      "/exercises/imported/Ab_Roller/1.jpg"
+    ],
+    "Adductor": [
+      "/exercises/imported/Adductor/0.jpg",
+      "/exercises/imported/Adductor/1.jpg"
+    ],
+    "Adductor_Groin": [
+      "/exercises/imported/Adductor_Groin/0.jpg",
+      "/exercises/imported/Adductor_Groin/1.jpg"
+    ],
+    "Advanced_Kettlebell_Windmill": [
+      "/exercises/imported/Advanced_Kettlebell_Windmill/0.jpg",
+      "/exercises/imported/Advanced_Kettlebell_Windmill/1.jpg"
+    ],
+    "Air_Bike": [
+      "/exercises/imported/Air_Bike/0.jpg",
+      "/exercises/imported/Air_Bike/1.jpg"
+    ],
+    "All_Fours_Quad_Stretch": [
+      "/exercises/imported/All_Fours_Quad_Stretch/0.jpg",
+      "/exercises/imported/All_Fours_Quad_Stretch/1.jpg"
+    ],
+    "Alternate_Hammer_Curl": [
+      "/exercises/imported/Alternate_Hammer_Curl/0.jpg",
+      "/exercises/imported/Alternate_Hammer_Curl/1.jpg"
+    ],
+    "Alternate_Heel_Touchers": [
+      "/exercises/imported/Alternate_Heel_Touchers/0.jpg",
+      "/exercises/imported/Alternate_Heel_Touchers/1.jpg"
+    ],
+    "Alternate_Incline_Dumbbell_Curl": [
+      "/exercises/imported/Alternate_Incline_Dumbbell_Curl/0.jpg",
+      "/exercises/imported/Alternate_Incline_Dumbbell_Curl/1.jpg"
+    ],
+    "Alternate_Leg_Diagonal_Bound": [
+      "/exercises/imported/Alternate_Leg_Diagonal_Bound/0.jpg",
+      "/exercises/imported/Alternate_Leg_Diagonal_Bound/1.jpg"
+    ],
+    "Alternating_Cable_Shoulder_Press": [
+      "/exercises/imported/Alternating_Cable_Shoulder_Press/0.jpg",
+      "/exercises/imported/Alternating_Cable_Shoulder_Press/1.jpg"
+    ],
+    "Alternating_Deltoid_Raise": [
+      "/exercises/imported/Alternating_Deltoid_Raise/0.jpg",
+      "/exercises/imported/Alternating_Deltoid_Raise/1.jpg"
+    ],
+    "Alternating_Floor_Press": [
+      "/exercises/imported/Alternating_Floor_Press/0.jpg",
+      "/exercises/imported/Alternating_Floor_Press/1.jpg"
+    ],
+    "Alternating_Hang_Clean": [
+      "/exercises/imported/Alternating_Hang_Clean/0.jpg",
+      "/exercises/imported/Alternating_Hang_Clean/1.jpg"
+    ],
+    "Alternating_Kettlebell_Press": [
+      "/exercises/imported/Alternating_Kettlebell_Press/0.jpg",
+      "/exercises/imported/Alternating_Kettlebell_Press/1.jpg"
+    ],
+    "Alternating_Kettlebell_Row": [
+      "/exercises/imported/Alternating_Kettlebell_Row/0.jpg",
+      "/exercises/imported/Alternating_Kettlebell_Row/1.jpg"
+    ],
+    "Alternating_Renegade_Row": [
+      "/exercises/imported/Alternating_Renegade_Row/0.jpg",
+      "/exercises/imported/Alternating_Renegade_Row/1.jpg"
+    ],
+    "Ankle_Circles": [
+      "/exercises/imported/Ankle_Circles/0.jpg",
+      "/exercises/imported/Ankle_Circles/1.jpg"
+    ],
+    "Ankle_On_The_Knee": [
+      "/exercises/imported/Ankle_On_The_Knee/0.jpg",
+      "/exercises/imported/Ankle_On_The_Knee/1.jpg"
+    ],
+    "Anterior_Tibialis-SMR": [
+      "/exercises/imported/Anterior_Tibialis-SMR/0.jpg",
+      "/exercises/imported/Anterior_Tibialis-SMR/1.jpg"
+    ],
+    "Anti-Gravity_Press": [
+      "/exercises/imported/Anti-Gravity_Press/0.jpg",
+      "/exercises/imported/Anti-Gravity_Press/1.jpg"
+    ],
+    "Arm_Circles": [
+      "/exercises/imported/Arm_Circles/0.jpg",
+      "/exercises/imported/Arm_Circles/1.jpg"
+    ],
+    "Arnold_Dumbbell_Press": [
+      "/exercises/imported/Arnold_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Arnold_Dumbbell_Press/1.jpg"
+    ],
+    "Around_The_Worlds": [
+      "/exercises/imported/Around_The_Worlds/0.jpg",
+      "/exercises/imported/Around_The_Worlds/1.jpg"
+    ],
+    "Atlas_Stone_Trainer": [
+      "/exercises/imported/Atlas_Stone_Trainer/0.jpg",
+      "/exercises/imported/Atlas_Stone_Trainer/1.jpg"
+    ],
+    "Atlas_Stones": [
+      "/exercises/imported/Atlas_Stones/0.jpg",
+      "/exercises/imported/Atlas_Stones/1.jpg"
+    ],
+    "Axle_Deadlift": [
+      "/exercises/imported/Axle_Deadlift/0.jpg",
+      "/exercises/imported/Axle_Deadlift/1.jpg"
+    ],
+    "Back_Flyes_-_With_Bands": [
+      "/exercises/imported/Back_Flyes_-_With_Bands/0.jpg",
+      "/exercises/imported/Back_Flyes_-_With_Bands/1.jpg"
+    ],
+    "Backward_Drag": [
+      "/exercises/imported/Backward_Drag/0.jpg",
+      "/exercises/imported/Backward_Drag/1.jpg"
+    ],
+    "Backward_Medicine_Ball_Throw": [
+      "/exercises/imported/Backward_Medicine_Ball_Throw/0.jpg",
+      "/exercises/imported/Backward_Medicine_Ball_Throw/1.jpg"
+    ],
+    "Balance_Board": [
+      "/exercises/imported/Balance_Board/0.jpg",
+      "/exercises/imported/Balance_Board/1.jpg"
+    ],
+    "Ball_Leg_Curl": [
+      "/exercises/imported/Ball_Leg_Curl/0.jpg",
+      "/exercises/imported/Ball_Leg_Curl/1.jpg"
+    ],
+    "Band_Assisted_Pull-Up": [
+      "/exercises/imported/Band_Assisted_Pull-Up/0.jpg",
+      "/exercises/imported/Band_Assisted_Pull-Up/1.jpg"
+    ],
+    "Band_Good_Morning": [
+      "/exercises/imported/Band_Good_Morning/0.jpg",
+      "/exercises/imported/Band_Good_Morning/1.jpg"
+    ],
+    "Band_Good_Morning_Pull_Through": [
+      "/exercises/imported/Band_Good_Morning_Pull_Through/0.jpg",
+      "/exercises/imported/Band_Good_Morning_Pull_Through/1.jpg"
+    ],
+    "Band_Hip_Adductions": [
+      "/exercises/imported/Band_Hip_Adductions/0.jpg",
+      "/exercises/imported/Band_Hip_Adductions/1.jpg"
+    ],
+    "Band_Pull_Apart": [
+      "/exercises/imported/Band_Pull_Apart/0.jpg",
+      "/exercises/imported/Band_Pull_Apart/1.jpg"
+    ],
+    "Band_Skull_Crusher": [
+      "/exercises/imported/Band_Skull_Crusher/0.jpg",
+      "/exercises/imported/Band_Skull_Crusher/1.jpg"
+    ],
+    "Barbell_Ab_Rollout": [
+      "/exercises/imported/Barbell_Ab_Rollout/0.jpg",
+      "/exercises/imported/Barbell_Ab_Rollout/1.jpg"
+    ],
+    "Barbell_Ab_Rollout_-_On_Knees": [
+      "/exercises/imported/Barbell_Ab_Rollout_-_On_Knees/0.jpg",
+      "/exercises/imported/Barbell_Ab_Rollout_-_On_Knees/1.jpg"
+    ],
+    "Barbell_Bench_Press_-_Medium_Grip": [
+      "/exercises/imported/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+      "/exercises/imported/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+    ],
+    "Barbell_Curl": [
+      "/exercises/imported/Barbell_Curl/0.jpg",
+      "/exercises/imported/Barbell_Curl/1.jpg"
+    ],
+    "Barbell_Curls_Lying_Against_An_Incline": [
+      "/exercises/imported/Barbell_Curls_Lying_Against_An_Incline/0.jpg",
+      "/exercises/imported/Barbell_Curls_Lying_Against_An_Incline/1.jpg"
+    ],
+    "Barbell_Deadlift": [
+      "/exercises/imported/Barbell_Deadlift/0.jpg",
+      "/exercises/imported/Barbell_Deadlift/1.jpg"
+    ],
+    "Barbell_Full_Squat": [
+      "/exercises/imported/Barbell_Full_Squat/0.jpg",
+      "/exercises/imported/Barbell_Full_Squat/1.jpg"
+    ],
+    "Barbell_Glute_Bridge": [
+      "/exercises/imported/Barbell_Glute_Bridge/0.jpg",
+      "/exercises/imported/Barbell_Glute_Bridge/1.jpg"
+    ],
+    "Barbell_Guillotine_Bench_Press": [
+      "/exercises/imported/Barbell_Guillotine_Bench_Press/0.jpg",
+      "/exercises/imported/Barbell_Guillotine_Bench_Press/1.jpg"
+    ],
+    "Barbell_Hack_Squat": [
+      "/exercises/imported/Barbell_Hack_Squat/0.jpg",
+      "/exercises/imported/Barbell_Hack_Squat/1.jpg"
+    ],
+    "Barbell_Hip_Thrust": [
+      "/exercises/imported/Barbell_Hip_Thrust/0.jpg",
+      "/exercises/imported/Barbell_Hip_Thrust/1.jpg"
+    ],
+    "Barbell_Incline_Bench_Press_-_Medium_Grip": [
+      "/exercises/imported/Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
+      "/exercises/imported/Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
+    ],
+    "Barbell_Incline_Shoulder_Raise": [
+      "/exercises/imported/Barbell_Incline_Shoulder_Raise/0.jpg",
+      "/exercises/imported/Barbell_Incline_Shoulder_Raise/1.jpg"
+    ],
+    "Barbell_Lunge": [
+      "/exercises/imported/Barbell_Lunge/0.jpg",
+      "/exercises/imported/Barbell_Lunge/1.jpg"
+    ],
+    "Barbell_Rear_Delt_Row": [
+      "/exercises/imported/Barbell_Rear_Delt_Row/0.jpg",
+      "/exercises/imported/Barbell_Rear_Delt_Row/1.jpg"
+    ],
+    "Barbell_Rollout_from_Bench": [
+      "/exercises/imported/Barbell_Rollout_from_Bench/0.jpg",
+      "/exercises/imported/Barbell_Rollout_from_Bench/1.jpg"
+    ],
+    "Barbell_Seated_Calf_Raise": [
+      "/exercises/imported/Barbell_Seated_Calf_Raise/0.jpg",
+      "/exercises/imported/Barbell_Seated_Calf_Raise/1.jpg"
+    ],
+    "Barbell_Shoulder_Press": [
+      "/exercises/imported/Barbell_Shoulder_Press/0.jpg",
+      "/exercises/imported/Barbell_Shoulder_Press/1.jpg"
+    ],
+    "Barbell_Shrug": [
+      "/exercises/imported/Barbell_Shrug/0.jpg",
+      "/exercises/imported/Barbell_Shrug/1.jpg"
+    ],
+    "Barbell_Shrug_Behind_The_Back": [
+      "/exercises/imported/Barbell_Shrug_Behind_The_Back/0.jpg",
+      "/exercises/imported/Barbell_Shrug_Behind_The_Back/1.jpg"
+    ],
+    "Barbell_Side_Bend": [
+      "/exercises/imported/Barbell_Side_Bend/0.jpg",
+      "/exercises/imported/Barbell_Side_Bend/1.jpg"
+    ],
+    "Barbell_Side_Split_Squat": [
+      "/exercises/imported/Barbell_Side_Split_Squat/0.jpg",
+      "/exercises/imported/Barbell_Side_Split_Squat/1.jpg"
+    ],
+    "Barbell_Squat": [
+      "/exercises/imported/Barbell_Squat/0.jpg",
+      "/exercises/imported/Barbell_Squat/1.jpg"
+    ],
+    "Barbell_Squat_To_A_Bench": [
+      "/exercises/imported/Barbell_Squat_To_A_Bench/0.jpg",
+      "/exercises/imported/Barbell_Squat_To_A_Bench/1.jpg"
+    ],
+    "Barbell_Step_Ups": [
+      "/exercises/imported/Barbell_Step_Ups/0.jpg",
+      "/exercises/imported/Barbell_Step_Ups/1.jpg"
+    ],
+    "Barbell_Walking_Lunge": [
+      "/exercises/imported/Barbell_Walking_Lunge/0.jpg",
+      "/exercises/imported/Barbell_Walking_Lunge/1.jpg"
+    ],
+    "Battling_Ropes": [
+      "/exercises/imported/Battling_Ropes/0.jpg",
+      "/exercises/imported/Battling_Ropes/1.jpg"
+    ],
+    "Bear_Crawl_Sled_Drags": [
+      "/exercises/imported/Bear_Crawl_Sled_Drags/0.jpg",
+      "/exercises/imported/Bear_Crawl_Sled_Drags/1.jpg"
+    ],
+    "Behind_Head_Chest_Stretch": [
+      "/exercises/imported/Behind_Head_Chest_Stretch/0.jpg",
+      "/exercises/imported/Behind_Head_Chest_Stretch/1.jpg"
+    ],
+    "Bench_Dips": [
+      "/exercises/imported/Bench_Dips/0.jpg",
+      "/exercises/imported/Bench_Dips/1.jpg"
+    ],
+    "Bench_Jump": [
+      "/exercises/imported/Bench_Jump/0.jpg",
+      "/exercises/imported/Bench_Jump/1.jpg"
+    ],
+    "Bench_Press_-_Powerlifting": [
+      "/exercises/imported/Bench_Press_-_Powerlifting/0.jpg",
+      "/exercises/imported/Bench_Press_-_Powerlifting/1.jpg"
+    ],
+    "Bench_Press_-_With_Bands": [
+      "/exercises/imported/Bench_Press_-_With_Bands/0.jpg",
+      "/exercises/imported/Bench_Press_-_With_Bands/1.jpg"
+    ],
+    "Bench_Press_with_Chains": [
+      "/exercises/imported/Bench_Press_with_Chains/0.jpg",
+      "/exercises/imported/Bench_Press_with_Chains/1.jpg"
+    ],
+    "Bench_Sprint": [
+      "/exercises/imported/Bench_Sprint/0.jpg",
+      "/exercises/imported/Bench_Sprint/1.jpg"
+    ],
+    "Bent-Arm_Barbell_Pullover": [
+      "/exercises/imported/Bent-Arm_Barbell_Pullover/0.jpg",
+      "/exercises/imported/Bent-Arm_Barbell_Pullover/1.jpg"
+    ],
+    "Bent-Arm_Dumbbell_Pullover": [
+      "/exercises/imported/Bent-Arm_Dumbbell_Pullover/0.jpg",
+      "/exercises/imported/Bent-Arm_Dumbbell_Pullover/1.jpg"
+    ],
+    "Bent-Knee_Hip_Raise": [
+      "/exercises/imported/Bent-Knee_Hip_Raise/0.jpg",
+      "/exercises/imported/Bent-Knee_Hip_Raise/1.jpg"
+    ],
+    "Bent_Over_Barbell_Row": [
+      "/exercises/imported/Bent_Over_Barbell_Row/0.jpg",
+      "/exercises/imported/Bent_Over_Barbell_Row/1.jpg"
+    ],
+    "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench": [
+      "/exercises/imported/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/0.jpg",
+      "/exercises/imported/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/1.jpg"
+    ],
+    "Bent_Over_Low-Pulley_Side_Lateral": [
+      "/exercises/imported/Bent_Over_Low-Pulley_Side_Lateral/0.jpg",
+      "/exercises/imported/Bent_Over_Low-Pulley_Side_Lateral/1.jpg"
+    ],
+    "Bent_Over_One-Arm_Long_Bar_Row": [
+      "/exercises/imported/Bent_Over_One-Arm_Long_Bar_Row/0.jpg",
+      "/exercises/imported/Bent_Over_One-Arm_Long_Bar_Row/1.jpg"
+    ],
+    "Bent_Over_Two-Arm_Long_Bar_Row": [
+      "/exercises/imported/Bent_Over_Two-Arm_Long_Bar_Row/0.jpg",
+      "/exercises/imported/Bent_Over_Two-Arm_Long_Bar_Row/1.jpg"
+    ],
+    "Bent_Over_Two-Dumbbell_Row": [
+      "/exercises/imported/Bent_Over_Two-Dumbbell_Row/0.jpg",
+      "/exercises/imported/Bent_Over_Two-Dumbbell_Row/1.jpg"
+    ],
+    "Bent_Over_Two-Dumbbell_Row_With_Palms_In": [
+      "/exercises/imported/Bent_Over_Two-Dumbbell_Row_With_Palms_In/0.jpg",
+      "/exercises/imported/Bent_Over_Two-Dumbbell_Row_With_Palms_In/1.jpg"
+    ],
+    "Bent_Press": [
+      "/exercises/imported/Bent_Press/0.jpg",
+      "/exercises/imported/Bent_Press/1.jpg"
+    ],
+    "Bicycling": [
+      "/exercises/imported/Bicycling/0.jpg",
+      "/exercises/imported/Bicycling/1.jpg"
+    ],
+    "Bicycling_Stationary": [
+      "/exercises/imported/Bicycling_Stationary/0.jpg",
+      "/exercises/imported/Bicycling_Stationary/1.jpg"
+    ],
+    "Board_Press": [
+      "/exercises/imported/Board_Press/0.jpg",
+      "/exercises/imported/Board_Press/1.jpg"
+    ],
+    "Body-Up": [
+      "/exercises/imported/Body-Up/0.jpg",
+      "/exercises/imported/Body-Up/1.jpg"
+    ],
+    "Body_Tricep_Press": [
+      "/exercises/imported/Body_Tricep_Press/0.jpg",
+      "/exercises/imported/Body_Tricep_Press/1.jpg"
+    ],
+    "Bodyweight_Flyes": [
+      "/exercises/imported/Bodyweight_Flyes/0.jpg",
+      "/exercises/imported/Bodyweight_Flyes/1.jpg"
+    ],
+    "Bodyweight_Mid_Row": [
+      "/exercises/imported/Bodyweight_Mid_Row/0.jpg",
+      "/exercises/imported/Bodyweight_Mid_Row/1.jpg"
+    ],
+    "Bodyweight_Squat": [
+      "/exercises/imported/Bodyweight_Squat/0.jpg",
+      "/exercises/imported/Bodyweight_Squat/1.jpg"
+    ],
+    "Bodyweight_Walking_Lunge": [
+      "/exercises/imported/Bodyweight_Walking_Lunge/0.jpg",
+      "/exercises/imported/Bodyweight_Walking_Lunge/1.jpg"
+    ],
+    "Bosu_Ball_Cable_Crunch_With_Side_Bends": [
+      "/exercises/imported/Bosu_Ball_Cable_Crunch_With_Side_Bends/0.jpg",
+      "/exercises/imported/Bosu_Ball_Cable_Crunch_With_Side_Bends/1.jpg"
+    ],
+    "Bottoms-Up_Clean_From_The_Hang_Position": [
+      "/exercises/imported/Bottoms-Up_Clean_From_The_Hang_Position/0.jpg",
+      "/exercises/imported/Bottoms-Up_Clean_From_The_Hang_Position/1.jpg"
+    ],
+    "Bottoms_Up": [
+      "/exercises/imported/Bottoms_Up/0.jpg",
+      "/exercises/imported/Bottoms_Up/1.jpg"
+    ],
+    "Box_Jump_Multiple_Response": [
+      "/exercises/imported/Box_Jump_Multiple_Response/0.jpg",
+      "/exercises/imported/Box_Jump_Multiple_Response/1.jpg"
+    ],
+    "Box_Skip": [
+      "/exercises/imported/Box_Skip/0.jpg",
+      "/exercises/imported/Box_Skip/1.jpg"
+    ],
+    "Box_Squat": [
+      "/exercises/imported/Box_Squat/0.jpg",
+      "/exercises/imported/Box_Squat/1.jpg"
+    ],
+    "Box_Squat_with_Bands": [
+      "/exercises/imported/Box_Squat_with_Bands/0.jpg",
+      "/exercises/imported/Box_Squat_with_Bands/1.jpg"
+    ],
+    "Box_Squat_with_Chains": [
+      "/exercises/imported/Box_Squat_with_Chains/0.jpg",
+      "/exercises/imported/Box_Squat_with_Chains/1.jpg"
+    ],
+    "Brachialis-SMR": [
+      "/exercises/imported/Brachialis-SMR/0.jpg",
+      "/exercises/imported/Brachialis-SMR/1.jpg"
+    ],
+    "Bradford_Rocky_Presses": [
+      "/exercises/imported/Bradford_Rocky_Presses/0.jpg",
+      "/exercises/imported/Bradford_Rocky_Presses/1.jpg"
+    ],
+    "Burpees": [],
+    "Butt-Ups": [
+      "/exercises/imported/Butt-Ups/0.jpg",
+      "/exercises/imported/Butt-Ups/1.jpg"
+    ],
+    "Butt_Lift_Bridge": [
+      "/exercises/imported/Butt_Lift_Bridge/0.jpg",
+      "/exercises/imported/Butt_Lift_Bridge/1.jpg"
+    ],
+    "Butterfly": [
+      "/exercises/imported/Butterfly/0.jpg",
+      "/exercises/imported/Butterfly/1.jpg"
+    ],
+    "Cable_Chest_Press": [
+      "/exercises/imported/Cable_Chest_Press/0.jpg",
+      "/exercises/imported/Cable_Chest_Press/1.jpg"
+    ],
+    "Cable_Crossover": [
+      "/exercises/imported/Cable_Crossover/0.jpg",
+      "/exercises/imported/Cable_Crossover/1.jpg"
+    ],
+    "Cable_Crunch": [
+      "/exercises/imported/Cable_Crunch/0.jpg",
+      "/exercises/imported/Cable_Crunch/1.jpg"
+    ],
+    "Cable_Deadlifts": [
+      "/exercises/imported/Cable_Deadlifts/0.jpg",
+      "/exercises/imported/Cable_Deadlifts/1.jpg"
+    ],
+    "Cable_Hammer_Curls_-_Rope_Attachment": [
+      "/exercises/imported/Cable_Hammer_Curls_-_Rope_Attachment/0.jpg",
+      "/exercises/imported/Cable_Hammer_Curls_-_Rope_Attachment/1.jpg"
+    ],
+    "Cable_Hip_Adduction": [
+      "/exercises/imported/Cable_Hip_Adduction/0.jpg",
+      "/exercises/imported/Cable_Hip_Adduction/1.jpg"
+    ],
+    "Cable_Incline_Pushdown": [
+      "/exercises/imported/Cable_Incline_Pushdown/0.jpg",
+      "/exercises/imported/Cable_Incline_Pushdown/1.jpg"
+    ],
+    "Cable_Incline_Triceps_Extension": [
+      "/exercises/imported/Cable_Incline_Triceps_Extension/0.jpg",
+      "/exercises/imported/Cable_Incline_Triceps_Extension/1.jpg"
+    ],
+    "Cable_Internal_Rotation": [
+      "/exercises/imported/Cable_Internal_Rotation/0.jpg",
+      "/exercises/imported/Cable_Internal_Rotation/1.jpg"
+    ],
+    "Cable_Iron_Cross": [
+      "/exercises/imported/Cable_Iron_Cross/0.jpg",
+      "/exercises/imported/Cable_Iron_Cross/1.jpg"
+    ],
+    "Cable_Judo_Flip": [
+      "/exercises/imported/Cable_Judo_Flip/0.jpg",
+      "/exercises/imported/Cable_Judo_Flip/1.jpg"
+    ],
+    "Cable_Lying_Triceps_Extension": [
+      "/exercises/imported/Cable_Lying_Triceps_Extension/0.jpg",
+      "/exercises/imported/Cable_Lying_Triceps_Extension/1.jpg"
+    ],
+    "Cable_One_Arm_Tricep_Extension": [
+      "/exercises/imported/Cable_One_Arm_Tricep_Extension/0.jpg",
+      "/exercises/imported/Cable_One_Arm_Tricep_Extension/1.jpg"
+    ],
+    "Cable_Preacher_Curl": [
+      "/exercises/imported/Cable_Preacher_Curl/0.jpg",
+      "/exercises/imported/Cable_Preacher_Curl/1.jpg"
+    ],
+    "Cable_Rear_Delt_Fly": [
+      "/exercises/imported/Cable_Rear_Delt_Fly/0.jpg",
+      "/exercises/imported/Cable_Rear_Delt_Fly/1.jpg"
+    ],
+    "Cable_Reverse_Crunch": [
+      "/exercises/imported/Cable_Reverse_Crunch/0.jpg",
+      "/exercises/imported/Cable_Reverse_Crunch/1.jpg"
+    ],
+    "Cable_Rope_Overhead_Triceps_Extension": [
+      "/exercises/imported/Cable_Rope_Overhead_Triceps_Extension/0.jpg",
+      "/exercises/imported/Cable_Rope_Overhead_Triceps_Extension/1.jpg"
+    ],
+    "Cable_Rope_Rear-Delt_Rows": [
+      "/exercises/imported/Cable_Rope_Rear-Delt_Rows/0.jpg",
+      "/exercises/imported/Cable_Rope_Rear-Delt_Rows/1.jpg"
+    ],
+    "Cable_Russian_Twists": [
+      "/exercises/imported/Cable_Russian_Twists/0.jpg",
+      "/exercises/imported/Cable_Russian_Twists/1.jpg"
+    ],
+    "Cable_Seated_Crunch": [
+      "/exercises/imported/Cable_Seated_Crunch/0.jpg",
+      "/exercises/imported/Cable_Seated_Crunch/1.jpg"
+    ],
+    "Cable_Seated_Lateral_Raise": [
+      "/exercises/imported/Cable_Seated_Lateral_Raise/0.jpg",
+      "/exercises/imported/Cable_Seated_Lateral_Raise/1.jpg"
+    ],
+    "Cable_Shoulder_Press": [
+      "/exercises/imported/Cable_Shoulder_Press/0.jpg",
+      "/exercises/imported/Cable_Shoulder_Press/1.jpg"
+    ],
+    "Cable_Shrugs": [
+      "/exercises/imported/Cable_Shrugs/0.jpg",
+      "/exercises/imported/Cable_Shrugs/1.jpg"
+    ],
+    "Cable_Wrist_Curl": [
+      "/exercises/imported/Cable_Wrist_Curl/0.jpg",
+      "/exercises/imported/Cable_Wrist_Curl/1.jpg"
+    ],
+    "Calf-Machine_Shoulder_Shrug": [
+      "/exercises/imported/Calf-Machine_Shoulder_Shrug/0.jpg",
+      "/exercises/imported/Calf-Machine_Shoulder_Shrug/1.jpg"
+    ],
+    "Calf_Press": [
+      "/exercises/imported/Calf_Press/0.jpg",
+      "/exercises/imported/Calf_Press/1.jpg"
+    ],
+    "Calf_Press_On_The_Leg_Press_Machine": [
+      "/exercises/imported/Calf_Press_On_The_Leg_Press_Machine/0.jpg",
+      "/exercises/imported/Calf_Press_On_The_Leg_Press_Machine/1.jpg"
+    ],
+    "Calf_Raise_On_A_Dumbbell": [
+      "/exercises/imported/Calf_Raise_On_A_Dumbbell/0.jpg",
+      "/exercises/imported/Calf_Raise_On_A_Dumbbell/1.jpg"
+    ],
+    "Calf_Raises_-_With_Bands": [
+      "/exercises/imported/Calf_Raises_-_With_Bands/0.jpg",
+      "/exercises/imported/Calf_Raises_-_With_Bands/1.jpg"
+    ],
+    "Calf_Stretch_Elbows_Against_Wall": [
+      "/exercises/imported/Calf_Stretch_Elbows_Against_Wall/0.jpg",
+      "/exercises/imported/Calf_Stretch_Elbows_Against_Wall/1.jpg"
+    ],
+    "Calf_Stretch_Hands_Against_Wall": [
+      "/exercises/imported/Calf_Stretch_Hands_Against_Wall/0.jpg",
+      "/exercises/imported/Calf_Stretch_Hands_Against_Wall/1.jpg"
+    ],
+    "Calves-SMR": [
+      "/exercises/imported/Calves-SMR/0.jpg",
+      "/exercises/imported/Calves-SMR/1.jpg"
+    ],
+    "Car_Deadlift": [
+      "/exercises/imported/Car_Deadlift/0.jpg",
+      "/exercises/imported/Car_Deadlift/1.jpg"
+    ],
+    "Car_Drivers": [
+      "/exercises/imported/Car_Drivers/0.jpg",
+      "/exercises/imported/Car_Drivers/1.jpg"
+    ],
+    "Carioca_Quick_Step": [
+      "/exercises/imported/Carioca_Quick_Step/0.jpg",
+      "/exercises/imported/Carioca_Quick_Step/1.jpg"
+    ],
+    "Cat_Stretch": [
+      "/exercises/imported/Cat_Stretch/0.jpg",
+      "/exercises/imported/Cat_Stretch/1.jpg"
+    ],
+    "Catch_and_Overhead_Throw": [
+      "/exercises/imported/Catch_and_Overhead_Throw/0.jpg",
+      "/exercises/imported/Catch_and_Overhead_Throw/1.jpg"
+    ],
+    "Chain_Handle_Extension": [
+      "/exercises/imported/Chain_Handle_Extension/0.jpg",
+      "/exercises/imported/Chain_Handle_Extension/1.jpg"
+    ],
+    "Chain_Press": [
+      "/exercises/imported/Chain_Press/0.jpg",
+      "/exercises/imported/Chain_Press/1.jpg"
+    ],
+    "Chair_Leg_Extended_Stretch": [
+      "/exercises/imported/Chair_Leg_Extended_Stretch/0.jpg",
+      "/exercises/imported/Chair_Leg_Extended_Stretch/1.jpg"
+    ],
+    "Chair_Lower_Back_Stretch": [
+      "/exercises/imported/Chair_Lower_Back_Stretch/0.jpg",
+      "/exercises/imported/Chair_Lower_Back_Stretch/1.jpg"
+    ],
+    "Chair_Squat": [
+      "/exercises/imported/Chair_Squat/0.jpg",
+      "/exercises/imported/Chair_Squat/1.jpg"
+    ],
+    "Chair_Upper_Body_Stretch": [
+      "/exercises/imported/Chair_Upper_Body_Stretch/0.jpg",
+      "/exercises/imported/Chair_Upper_Body_Stretch/1.jpg"
+    ],
+    "Chest_And_Front_Of_Shoulder_Stretch": [
+      "/exercises/imported/Chest_And_Front_Of_Shoulder_Stretch/0.jpg",
+      "/exercises/imported/Chest_And_Front_Of_Shoulder_Stretch/1.jpg"
+    ],
+    "Chest_Push_from_3_point_stance": [
+      "/exercises/imported/Chest_Push_from_3_point_stance/0.jpg",
+      "/exercises/imported/Chest_Push_from_3_point_stance/1.jpg"
+    ],
+    "Chest_Push_multiple_response": [
+      "/exercises/imported/Chest_Push_multiple_response/0.jpg",
+      "/exercises/imported/Chest_Push_multiple_response/1.jpg"
+    ],
+    "Chest_Push_single_response": [
+      "/exercises/imported/Chest_Push_single_response/0.jpg",
+      "/exercises/imported/Chest_Push_single_response/1.jpg"
+    ],
+    "Chest_Push_with_Run_Release": [
+      "/exercises/imported/Chest_Push_with_Run_Release/0.jpg",
+      "/exercises/imported/Chest_Push_with_Run_Release/1.jpg"
+    ],
+    "Chest_Stretch_on_Stability_Ball": [
+      "/exercises/imported/Chest_Stretch_on_Stability_Ball/0.jpg",
+      "/exercises/imported/Chest_Stretch_on_Stability_Ball/1.jpg"
+    ],
+    "Childs_Pose": [
+      "/exercises/imported/Childs_Pose/0.jpg",
+      "/exercises/imported/Childs_Pose/1.jpg"
+    ],
+    "Chin-Up": [
+      "/exercises/imported/Chin-Up/0.jpg",
+      "/exercises/imported/Chin-Up/1.jpg"
+    ],
+    "Chin_To_Chest_Stretch": [
+      "/exercises/imported/Chin_To_Chest_Stretch/0.jpg",
+      "/exercises/imported/Chin_To_Chest_Stretch/1.jpg"
+    ],
+    "Circus_Bell": [
+      "/exercises/imported/Circus_Bell/0.jpg",
+      "/exercises/imported/Circus_Bell/1.jpg"
+    ],
+    "Clean": [
+      "/exercises/imported/Clean/0.jpg",
+      "/exercises/imported/Clean/1.jpg"
+    ],
+    "Clean_Deadlift": [
+      "/exercises/imported/Clean_Deadlift/0.jpg",
+      "/exercises/imported/Clean_Deadlift/1.jpg"
+    ],
+    "Clean_Pull": [
+      "/exercises/imported/Clean_Pull/0.jpg",
+      "/exercises/imported/Clean_Pull/1.jpg"
+    ],
+    "Clean_Shrug": [
+      "/exercises/imported/Clean_Shrug/0.jpg",
+      "/exercises/imported/Clean_Shrug/1.jpg"
+    ],
+    "Clean_and_Jerk": [
+      "/exercises/imported/Clean_and_Jerk/0.jpg",
+      "/exercises/imported/Clean_and_Jerk/1.jpg"
+    ],
+    "Clean_and_Press": [
+      "/exercises/imported/Clean_and_Press/0.jpg",
+      "/exercises/imported/Clean_and_Press/1.jpg"
+    ],
+    "Clean_from_Blocks": [
+      "/exercises/imported/Clean_from_Blocks/0.jpg",
+      "/exercises/imported/Clean_from_Blocks/1.jpg"
+    ],
+    "Clock_Push-Up": [
+      "/exercises/imported/Clock_Push-Up/0.jpg",
+      "/exercises/imported/Clock_Push-Up/1.jpg"
+    ],
+    "Close-Grip_Barbell_Bench_Press": [
+      "/exercises/imported/Close-Grip_Barbell_Bench_Press/0.jpg",
+      "/exercises/imported/Close-Grip_Barbell_Bench_Press/1.jpg"
+    ],
+    "Close-Grip_Dumbbell_Press": [
+      "/exercises/imported/Close-Grip_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Close-Grip_Dumbbell_Press/1.jpg"
+    ],
+    "Close-Grip_EZ-Bar_Curl_with_Band": [
+      "/exercises/imported/Close-Grip_EZ-Bar_Curl_with_Band/0.jpg",
+      "/exercises/imported/Close-Grip_EZ-Bar_Curl_with_Band/1.jpg"
+    ],
+    "Close-Grip_EZ-Bar_Press": [
+      "/exercises/imported/Close-Grip_EZ-Bar_Press/0.jpg",
+      "/exercises/imported/Close-Grip_EZ-Bar_Press/1.jpg"
+    ],
+    "Close-Grip_EZ_Bar_Curl": [
+      "/exercises/imported/Close-Grip_EZ_Bar_Curl/0.jpg",
+      "/exercises/imported/Close-Grip_EZ_Bar_Curl/1.jpg"
+    ],
+    "Close-Grip_Front_Lat_Pulldown": [
+      "/exercises/imported/Close-Grip_Front_Lat_Pulldown/0.jpg",
+      "/exercises/imported/Close-Grip_Front_Lat_Pulldown/1.jpg"
+    ],
+    "Close-Grip_Push-Up_off_of_a_Dumbbell": [
+      "/exercises/imported/Close-Grip_Push-Up_off_of_a_Dumbbell/0.jpg",
+      "/exercises/imported/Close-Grip_Push-Up_off_of_a_Dumbbell/1.jpg"
+    ],
+    "Close-Grip_Standing_Barbell_Curl": [
+      "/exercises/imported/Close-Grip_Standing_Barbell_Curl/0.jpg",
+      "/exercises/imported/Close-Grip_Standing_Barbell_Curl/1.jpg"
+    ],
+    "Cocoons": [
+      "/exercises/imported/Cocoons/0.jpg",
+      "/exercises/imported/Cocoons/1.jpg"
+    ],
+    "Conans_Wheel": [
+      "/exercises/imported/Conans_Wheel/0.jpg",
+      "/exercises/imported/Conans_Wheel/1.jpg"
+    ],
+    "Concentration_Curls": [
+      "/exercises/imported/Concentration_Curls/0.jpg",
+      "/exercises/imported/Concentration_Curls/1.jpg"
+    ],
+    "Cross-Body_Crunch": [
+      "/exercises/imported/Cross-Body_Crunch/0.jpg",
+      "/exercises/imported/Cross-Body_Crunch/1.jpg"
+    ],
+    "Cross_Body_Hammer_Curl": [
+      "/exercises/imported/Cross_Body_Hammer_Curl/0.jpg",
+      "/exercises/imported/Cross_Body_Hammer_Curl/1.jpg"
+    ],
+    "Cross_Over_-_With_Bands": [
+      "/exercises/imported/Cross_Over_-_With_Bands/0.jpg",
+      "/exercises/imported/Cross_Over_-_With_Bands/1.jpg"
+    ],
+    "Crossover_Reverse_Lunge": [
+      "/exercises/imported/Crossover_Reverse_Lunge/0.jpg",
+      "/exercises/imported/Crossover_Reverse_Lunge/1.jpg"
+    ],
+    "Crucifix": [
+      "/exercises/imported/Crucifix/0.jpg",
+      "/exercises/imported/Crucifix/1.jpg"
+    ],
+    "Crunch_-_Hands_Overhead": [
+      "/exercises/imported/Crunch_-_Hands_Overhead/0.jpg",
+      "/exercises/imported/Crunch_-_Hands_Overhead/1.jpg"
+    ],
+    "Crunch_-_Legs_On_Exercise_Ball": [
+      "/exercises/imported/Crunch_-_Legs_On_Exercise_Ball/0.jpg",
+      "/exercises/imported/Crunch_-_Legs_On_Exercise_Ball/1.jpg"
+    ],
+    "Crunches": [
+      "/exercises/imported/Crunches/0.jpg",
+      "/exercises/imported/Crunches/1.jpg"
+    ],
+    "Cuban_Press": [
+      "/exercises/imported/Cuban_Press/0.jpg",
+      "/exercises/imported/Cuban_Press/1.jpg"
+    ],
+    "Dancers_Stretch": [
+      "/exercises/imported/Dancers_Stretch/0.jpg",
+      "/exercises/imported/Dancers_Stretch/1.jpg"
+    ],
+    "Dead_Bug": [
+      "/exercises/imported/Dead_Bug/0.jpg",
+      "/exercises/imported/Dead_Bug/1.jpg"
+    ],
+    "Deadlift_with_Bands": [
+      "/exercises/imported/Deadlift_with_Bands/0.jpg",
+      "/exercises/imported/Deadlift_with_Bands/1.jpg"
+    ],
+    "Deadlift_with_Chains": [
+      "/exercises/imported/Deadlift_with_Chains/0.jpg",
+      "/exercises/imported/Deadlift_with_Chains/1.jpg"
+    ],
+    "Decline_Barbell_Bench_Press": [
+      "/exercises/imported/Decline_Barbell_Bench_Press/0.jpg",
+      "/exercises/imported/Decline_Barbell_Bench_Press/1.jpg"
+    ],
+    "Decline_Close-Grip_Bench_To_Skull_Crusher": [
+      "/exercises/imported/Decline_Close-Grip_Bench_To_Skull_Crusher/0.jpg",
+      "/exercises/imported/Decline_Close-Grip_Bench_To_Skull_Crusher/1.jpg"
+    ],
+    "Decline_Crunch": [
+      "/exercises/imported/Decline_Crunch/0.jpg",
+      "/exercises/imported/Decline_Crunch/1.jpg"
+    ],
+    "Decline_Dumbbell_Bench_Press": [
+      "/exercises/imported/Decline_Dumbbell_Bench_Press/0.jpg",
+      "/exercises/imported/Decline_Dumbbell_Bench_Press/1.jpg"
+    ],
+    "Decline_Dumbbell_Flyes": [
+      "/exercises/imported/Decline_Dumbbell_Flyes/0.jpg",
+      "/exercises/imported/Decline_Dumbbell_Flyes/1.jpg"
+    ],
+    "Decline_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Decline_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Decline_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Decline_EZ_Bar_Triceps_Extension": [
+      "/exercises/imported/Decline_EZ_Bar_Triceps_Extension/0.jpg",
+      "/exercises/imported/Decline_EZ_Bar_Triceps_Extension/1.jpg"
+    ],
+    "Decline_Oblique_Crunch": [
+      "/exercises/imported/Decline_Oblique_Crunch/0.jpg",
+      "/exercises/imported/Decline_Oblique_Crunch/1.jpg"
+    ],
+    "Decline_Push-Up": [
+      "/exercises/imported/Decline_Push-Up/0.jpg",
+      "/exercises/imported/Decline_Push-Up/1.jpg"
+    ],
+    "Decline_Reverse_Crunch": [
+      "/exercises/imported/Decline_Reverse_Crunch/0.jpg",
+      "/exercises/imported/Decline_Reverse_Crunch/1.jpg"
+    ],
+    "Decline_Smith_Press": [
+      "/exercises/imported/Decline_Smith_Press/0.jpg",
+      "/exercises/imported/Decline_Smith_Press/1.jpg"
+    ],
+    "Deficit_Deadlift": [
+      "/exercises/imported/Deficit_Deadlift/0.jpg",
+      "/exercises/imported/Deficit_Deadlift/1.jpg"
+    ],
+    "Depth_Jump_Leap": [
+      "/exercises/imported/Depth_Jump_Leap/0.jpg",
+      "/exercises/imported/Depth_Jump_Leap/1.jpg"
+    ],
+    "Dip_Machine": [
+      "/exercises/imported/Dip_Machine/0.jpg",
+      "/exercises/imported/Dip_Machine/1.jpg"
+    ],
+    "Dips_-_Chest_Version": [
+      "/exercises/imported/Dips_-_Chest_Version/0.jpg",
+      "/exercises/imported/Dips_-_Chest_Version/1.jpg"
+    ],
+    "Dips_-_Triceps_Version": [
+      "/exercises/imported/Dips_-_Triceps_Version/0.jpg",
+      "/exercises/imported/Dips_-_Triceps_Version/1.jpg"
+    ],
+    "Donkey_Calf_Raises": [
+      "/exercises/imported/Donkey_Calf_Raises/0.jpg",
+      "/exercises/imported/Donkey_Calf_Raises/1.jpg"
+    ],
+    "Double_Kettlebell_Alternating_Hang_Clean": [
+      "/exercises/imported/Double_Kettlebell_Alternating_Hang_Clean/0.jpg",
+      "/exercises/imported/Double_Kettlebell_Alternating_Hang_Clean/1.jpg"
+    ],
+    "Double_Kettlebell_Jerk": [
+      "/exercises/imported/Double_Kettlebell_Jerk/0.jpg",
+      "/exercises/imported/Double_Kettlebell_Jerk/1.jpg"
+    ],
+    "Double_Kettlebell_Push_Press": [
+      "/exercises/imported/Double_Kettlebell_Push_Press/0.jpg",
+      "/exercises/imported/Double_Kettlebell_Push_Press/1.jpg"
+    ],
+    "Double_Kettlebell_Snatch": [
+      "/exercises/imported/Double_Kettlebell_Snatch/0.jpg",
+      "/exercises/imported/Double_Kettlebell_Snatch/1.jpg"
+    ],
+    "Double_Kettlebell_Windmill": [
+      "/exercises/imported/Double_Kettlebell_Windmill/0.jpg",
+      "/exercises/imported/Double_Kettlebell_Windmill/1.jpg"
+    ],
+    "Double_Leg_Butt_Kick": [
+      "/exercises/imported/Double_Leg_Butt_Kick/0.jpg",
+      "/exercises/imported/Double_Leg_Butt_Kick/1.jpg"
+    ],
+    "Downward_Facing_Balance": [
+      "/exercises/imported/Downward_Facing_Balance/0.jpg",
+      "/exercises/imported/Downward_Facing_Balance/1.jpg"
+    ],
+    "Drag_Curl": [
+      "/exercises/imported/Drag_Curl/0.jpg",
+      "/exercises/imported/Drag_Curl/1.jpg"
+    ],
+    "Drop_Push": [
+      "/exercises/imported/Drop_Push/0.jpg",
+      "/exercises/imported/Drop_Push/1.jpg"
+    ],
+    "Dumbbell_Alternate_Bicep_Curl": [
+      "/exercises/imported/Dumbbell_Alternate_Bicep_Curl/0.jpg",
+      "/exercises/imported/Dumbbell_Alternate_Bicep_Curl/1.jpg"
+    ],
+    "Dumbbell_Bench_Press": [
+      "/exercises/imported/Dumbbell_Bench_Press/0.jpg",
+      "/exercises/imported/Dumbbell_Bench_Press/1.jpg"
+    ],
+    "Dumbbell_Bench_Press_with_Neutral_Grip": [
+      "/exercises/imported/Dumbbell_Bench_Press_with_Neutral_Grip/0.jpg",
+      "/exercises/imported/Dumbbell_Bench_Press_with_Neutral_Grip/1.jpg"
+    ],
+    "Dumbbell_Bicep_Curl": [
+      "/exercises/imported/Dumbbell_Bicep_Curl/0.jpg",
+      "/exercises/imported/Dumbbell_Bicep_Curl/1.jpg"
+    ],
+    "Dumbbell_Clean": [
+      "/exercises/imported/Dumbbell_Clean/0.jpg",
+      "/exercises/imported/Dumbbell_Clean/1.jpg"
+    ],
+    "Dumbbell_Floor_Press": [
+      "/exercises/imported/Dumbbell_Floor_Press/0.jpg",
+      "/exercises/imported/Dumbbell_Floor_Press/1.jpg"
+    ],
+    "Dumbbell_Flyes": [
+      "/exercises/imported/Dumbbell_Flyes/0.jpg",
+      "/exercises/imported/Dumbbell_Flyes/1.jpg"
+    ],
+    "Dumbbell_Incline_Row": [
+      "/exercises/imported/Dumbbell_Incline_Row/0.jpg",
+      "/exercises/imported/Dumbbell_Incline_Row/1.jpg"
+    ],
+    "Dumbbell_Incline_Shoulder_Raise": [
+      "/exercises/imported/Dumbbell_Incline_Shoulder_Raise/0.jpg",
+      "/exercises/imported/Dumbbell_Incline_Shoulder_Raise/1.jpg"
+    ],
+    "Dumbbell_Lunges": [
+      "/exercises/imported/Dumbbell_Lunges/0.jpg",
+      "/exercises/imported/Dumbbell_Lunges/1.jpg"
+    ],
+    "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise": [
+      "/exercises/imported/Dumbbell_Lying_One-Arm_Rear_Lateral_Raise/0.jpg",
+      "/exercises/imported/Dumbbell_Lying_One-Arm_Rear_Lateral_Raise/1.jpg"
+    ],
+    "Dumbbell_Lying_Pronation": [
+      "/exercises/imported/Dumbbell_Lying_Pronation/0.jpg",
+      "/exercises/imported/Dumbbell_Lying_Pronation/1.jpg"
+    ],
+    "Dumbbell_Lying_Rear_Lateral_Raise": [
+      "/exercises/imported/Dumbbell_Lying_Rear_Lateral_Raise/0.jpg",
+      "/exercises/imported/Dumbbell_Lying_Rear_Lateral_Raise/1.jpg"
+    ],
+    "Dumbbell_Lying_Supination": [
+      "/exercises/imported/Dumbbell_Lying_Supination/0.jpg",
+      "/exercises/imported/Dumbbell_Lying_Supination/1.jpg"
+    ],
+    "Dumbbell_One-Arm_Shoulder_Press": [
+      "/exercises/imported/Dumbbell_One-Arm_Shoulder_Press/0.jpg",
+      "/exercises/imported/Dumbbell_One-Arm_Shoulder_Press/1.jpg"
+    ],
+    "Dumbbell_One-Arm_Triceps_Extension": [
+      "/exercises/imported/Dumbbell_One-Arm_Triceps_Extension/0.jpg",
+      "/exercises/imported/Dumbbell_One-Arm_Triceps_Extension/1.jpg"
+    ],
+    "Dumbbell_One-Arm_Upright_Row": [
+      "/exercises/imported/Dumbbell_One-Arm_Upright_Row/0.jpg",
+      "/exercises/imported/Dumbbell_One-Arm_Upright_Row/1.jpg"
+    ],
+    "Dumbbell_Prone_Incline_Curl": [
+      "/exercises/imported/Dumbbell_Prone_Incline_Curl/0.jpg",
+      "/exercises/imported/Dumbbell_Prone_Incline_Curl/1.jpg"
+    ],
+    "Dumbbell_Raise": [
+      "/exercises/imported/Dumbbell_Raise/0.jpg",
+      "/exercises/imported/Dumbbell_Raise/1.jpg"
+    ],
+    "Dumbbell_Rear_Lunge": [
+      "/exercises/imported/Dumbbell_Rear_Lunge/0.jpg",
+      "/exercises/imported/Dumbbell_Rear_Lunge/1.jpg"
+    ],
+    "Dumbbell_Scaption": [
+      "/exercises/imported/Dumbbell_Scaption/0.jpg",
+      "/exercises/imported/Dumbbell_Scaption/1.jpg"
+    ],
+    "Dumbbell_Seated_Box_Jump": [
+      "/exercises/imported/Dumbbell_Seated_Box_Jump/0.jpg",
+      "/exercises/imported/Dumbbell_Seated_Box_Jump/1.jpg"
+    ],
+    "Dumbbell_Seated_One-Leg_Calf_Raise": [
+      "/exercises/imported/Dumbbell_Seated_One-Leg_Calf_Raise/0.jpg",
+      "/exercises/imported/Dumbbell_Seated_One-Leg_Calf_Raise/1.jpg"
+    ],
+    "Dumbbell_Shoulder_Press": [
+      "/exercises/imported/Dumbbell_Shoulder_Press/0.jpg",
+      "/exercises/imported/Dumbbell_Shoulder_Press/1.jpg"
+    ],
+    "Dumbbell_Shrug": [
+      "/exercises/imported/Dumbbell_Shrug/0.jpg",
+      "/exercises/imported/Dumbbell_Shrug/1.jpg"
+    ],
+    "Dumbbell_Side_Bend": [
+      "/exercises/imported/Dumbbell_Side_Bend/0.jpg",
+      "/exercises/imported/Dumbbell_Side_Bend/1.jpg"
+    ],
+    "Dumbbell_Squat": [
+      "/exercises/imported/Dumbbell_Squat/0.jpg",
+      "/exercises/imported/Dumbbell_Squat/1.jpg"
+    ],
+    "Dumbbell_Squat_To_A_Bench": [
+      "/exercises/imported/Dumbbell_Squat_To_A_Bench/0.jpg",
+      "/exercises/imported/Dumbbell_Squat_To_A_Bench/1.jpg"
+    ],
+    "Dumbbell_Step_Ups": [
+      "/exercises/imported/Dumbbell_Step_Ups/0.jpg",
+      "/exercises/imported/Dumbbell_Step_Ups/1.jpg"
+    ],
+    "Dumbbell_Tricep_Extension_-Pronated_Grip": [
+      "/exercises/imported/Dumbbell_Tricep_Extension_-Pronated_Grip/0.jpg",
+      "/exercises/imported/Dumbbell_Tricep_Extension_-Pronated_Grip/1.jpg"
+    ],
+    "Dynamic_Back_Stretch": [
+      "/exercises/imported/Dynamic_Back_Stretch/0.jpg",
+      "/exercises/imported/Dynamic_Back_Stretch/1.jpg"
+    ],
+    "Dynamic_Chest_Stretch": [
+      "/exercises/imported/Dynamic_Chest_Stretch/0.jpg",
+      "/exercises/imported/Dynamic_Chest_Stretch/1.jpg"
+    ],
+    "EZ-Bar_Curl": [
+      "/exercises/imported/EZ-Bar_Curl/0.jpg",
+      "/exercises/imported/EZ-Bar_Curl/1.jpg"
+    ],
+    "EZ-Bar_Skullcrusher": [
+      "/exercises/imported/EZ-Bar_Skullcrusher/0.jpg",
+      "/exercises/imported/EZ-Bar_Skullcrusher/1.jpg"
+    ],
+    "Elbow_Circles": [
+      "/exercises/imported/Elbow_Circles/0.jpg",
+      "/exercises/imported/Elbow_Circles/1.jpg"
+    ],
+    "Elbow_to_Knee": [
+      "/exercises/imported/Elbow_to_Knee/0.jpg",
+      "/exercises/imported/Elbow_to_Knee/1.jpg"
+    ],
+    "Elbows_Back": [
+      "/exercises/imported/Elbows_Back/0.jpg",
+      "/exercises/imported/Elbows_Back/1.jpg"
+    ],
+    "Elevated_Back_Lunge": [
+      "/exercises/imported/Elevated_Back_Lunge/0.jpg",
+      "/exercises/imported/Elevated_Back_Lunge/1.jpg"
+    ],
+    "Elevated_Cable_Rows": [
+      "/exercises/imported/Elevated_Cable_Rows/0.jpg",
+      "/exercises/imported/Elevated_Cable_Rows/1.jpg"
+    ],
+    "Elliptical_Trainer": [
+      "/exercises/imported/Elliptical_Trainer/0.jpg",
+      "/exercises/imported/Elliptical_Trainer/1.jpg"
+    ],
+    "Exercise_Ball_Crunch": [
+      "/exercises/imported/Exercise_Ball_Crunch/0.jpg",
+      "/exercises/imported/Exercise_Ball_Crunch/1.jpg"
+    ],
+    "Exercise_Ball_Pull-In": [
+      "/exercises/imported/Exercise_Ball_Pull-In/0.jpg",
+      "/exercises/imported/Exercise_Ball_Pull-In/1.jpg"
+    ],
+    "Extended_Range_One-Arm_Kettlebell_Floor_Press": [
+      "/exercises/imported/Extended_Range_One-Arm_Kettlebell_Floor_Press/0.jpg",
+      "/exercises/imported/Extended_Range_One-Arm_Kettlebell_Floor_Press/1.jpg"
+    ],
+    "External_Rotation": [
+      "/exercises/imported/External_Rotation/0.jpg",
+      "/exercises/imported/External_Rotation/1.jpg"
+    ],
+    "External_Rotation_with_Band": [
+      "/exercises/imported/External_Rotation_with_Band/0.jpg",
+      "/exercises/imported/External_Rotation_with_Band/1.jpg"
+    ],
+    "External_Rotation_with_Cable": [
+      "/exercises/imported/External_Rotation_with_Cable/0.jpg",
+      "/exercises/imported/External_Rotation_with_Cable/1.jpg"
+    ],
+    "Face_Pull": [
+      "/exercises/imported/Face_Pull/0.jpg",
+      "/exercises/imported/Face_Pull/1.jpg"
+    ],
+    "Fan_Bike": [],
+    "Farmers_Walk": [
+      "/exercises/imported/Farmers_Walk/0.jpg",
+      "/exercises/imported/Farmers_Walk/1.jpg"
+    ],
+    "Fast_Skipping": [
+      "/exercises/imported/Fast_Skipping/0.jpg",
+      "/exercises/imported/Fast_Skipping/1.jpg"
+    ],
+    "Finger_Curls": [
+      "/exercises/imported/Finger_Curls/0.jpg",
+      "/exercises/imported/Finger_Curls/1.jpg"
+    ],
+    "Flat_Bench_Cable_Flyes": [
+      "/exercises/imported/Flat_Bench_Cable_Flyes/0.jpg",
+      "/exercises/imported/Flat_Bench_Cable_Flyes/1.jpg"
+    ],
+    "Flat_Bench_Leg_Pull-In": [
+      "/exercises/imported/Flat_Bench_Leg_Pull-In/0.jpg",
+      "/exercises/imported/Flat_Bench_Leg_Pull-In/1.jpg"
+    ],
+    "Flat_Bench_Lying_Leg_Raise": [
+      "/exercises/imported/Flat_Bench_Lying_Leg_Raise/0.jpg",
+      "/exercises/imported/Flat_Bench_Lying_Leg_Raise/1.jpg"
+    ],
+    "Flexor_Incline_Dumbbell_Curls": [
+      "/exercises/imported/Flexor_Incline_Dumbbell_Curls/0.jpg",
+      "/exercises/imported/Flexor_Incline_Dumbbell_Curls/1.jpg"
+    ],
+    "Floor_Glute-Ham_Raise": [
+      "/exercises/imported/Floor_Glute-Ham_Raise/0.jpg",
+      "/exercises/imported/Floor_Glute-Ham_Raise/1.jpg"
+    ],
+    "Floor_Press": [
+      "/exercises/imported/Floor_Press/0.jpg",
+      "/exercises/imported/Floor_Press/1.jpg"
+    ],
+    "Floor_Press_with_Chains": [
+      "/exercises/imported/Floor_Press_with_Chains/0.jpg",
+      "/exercises/imported/Floor_Press_with_Chains/1.jpg"
+    ],
+    "Flutter_Kicks": [
+      "/exercises/imported/Flutter_Kicks/0.jpg",
+      "/exercises/imported/Flutter_Kicks/1.jpg"
+    ],
+    "Foot-SMR": [
+      "/exercises/imported/Foot-SMR/0.jpg",
+      "/exercises/imported/Foot-SMR/1.jpg"
+    ],
+    "Forward_Drag_with_Press": [
+      "/exercises/imported/Forward_Drag_with_Press/0.jpg",
+      "/exercises/imported/Forward_Drag_with_Press/1.jpg"
+    ],
+    "Frankenstein_Squat": [
+      "/exercises/imported/Frankenstein_Squat/0.jpg",
+      "/exercises/imported/Frankenstein_Squat/1.jpg"
+    ],
+    "Freehand_Jump_Squat": [
+      "/exercises/imported/Freehand_Jump_Squat/0.jpg",
+      "/exercises/imported/Freehand_Jump_Squat/1.jpg"
+    ],
+    "Frog_Hops": [
+      "/exercises/imported/Frog_Hops/0.jpg",
+      "/exercises/imported/Frog_Hops/1.jpg"
+    ],
+    "Frog_Sit-Ups": [
+      "/exercises/imported/Frog_Sit-Ups/0.jpg",
+      "/exercises/imported/Frog_Sit-Ups/1.jpg"
+    ],
+    "Front_Barbell_Squat": [
+      "/exercises/imported/Front_Barbell_Squat/0.jpg",
+      "/exercises/imported/Front_Barbell_Squat/1.jpg"
+    ],
+    "Front_Barbell_Squat_To_A_Bench": [
+      "/exercises/imported/Front_Barbell_Squat_To_A_Bench/0.jpg",
+      "/exercises/imported/Front_Barbell_Squat_To_A_Bench/1.jpg"
+    ],
+    "Front_Box_Jump": [
+      "/exercises/imported/Front_Box_Jump/0.jpg",
+      "/exercises/imported/Front_Box_Jump/1.jpg"
+    ],
+    "Front_Cable_Raise": [
+      "/exercises/imported/Front_Cable_Raise/0.jpg",
+      "/exercises/imported/Front_Cable_Raise/1.jpg"
+    ],
+    "Front_Cone_Hops_or_hurdle_hops": [
+      "/exercises/imported/Front_Cone_Hops_or_hurdle_hops/0.jpg",
+      "/exercises/imported/Front_Cone_Hops_or_hurdle_hops/1.jpg"
+    ],
+    "Front_Dumbbell_Raise": [
+      "/exercises/imported/Front_Dumbbell_Raise/0.jpg",
+      "/exercises/imported/Front_Dumbbell_Raise/1.jpg"
+    ],
+    "Front_Incline_Dumbbell_Raise": [
+      "/exercises/imported/Front_Incline_Dumbbell_Raise/0.jpg",
+      "/exercises/imported/Front_Incline_Dumbbell_Raise/1.jpg"
+    ],
+    "Front_Leg_Raises": [
+      "/exercises/imported/Front_Leg_Raises/0.jpg",
+      "/exercises/imported/Front_Leg_Raises/1.jpg"
+    ],
+    "Front_Plate_Raise": [
+      "/exercises/imported/Front_Plate_Raise/0.jpg",
+      "/exercises/imported/Front_Plate_Raise/1.jpg"
+    ],
+    "Front_Raise_And_Pullover": [
+      "/exercises/imported/Front_Raise_And_Pullover/0.jpg",
+      "/exercises/imported/Front_Raise_And_Pullover/1.jpg"
+    ],
+    "Front_Squat_Clean_Grip": [
+      "/exercises/imported/Front_Squat_Clean_Grip/0.jpg",
+      "/exercises/imported/Front_Squat_Clean_Grip/1.jpg"
+    ],
+    "Front_Squats_With_Two_Kettlebells": [
+      "/exercises/imported/Front_Squats_With_Two_Kettlebells/0.jpg",
+      "/exercises/imported/Front_Squats_With_Two_Kettlebells/1.jpg"
+    ],
+    "Front_Two-Dumbbell_Raise": [
+      "/exercises/imported/Front_Two-Dumbbell_Raise/0.jpg",
+      "/exercises/imported/Front_Two-Dumbbell_Raise/1.jpg"
+    ],
+    "Full_Range-Of-Motion_Lat_Pulldown": [
+      "/exercises/imported/Full_Range-Of-Motion_Lat_Pulldown/0.jpg",
+      "/exercises/imported/Full_Range-Of-Motion_Lat_Pulldown/1.jpg"
+    ],
+    "Gironda_Sternum_Chins": [
+      "/exercises/imported/Gironda_Sternum_Chins/0.jpg",
+      "/exercises/imported/Gironda_Sternum_Chins/1.jpg"
+    ],
+    "Glute_Ham_Raise": [
+      "/exercises/imported/Glute_Ham_Raise/0.jpg",
+      "/exercises/imported/Glute_Ham_Raise/1.jpg"
+    ],
+    "Glute_Kickback": [
+      "/exercises/imported/Glute_Kickback/0.jpg",
+      "/exercises/imported/Glute_Kickback/1.jpg"
+    ],
+    "Goblet_Squat": [
+      "/exercises/imported/Goblet_Squat/0.jpg",
+      "/exercises/imported/Goblet_Squat/1.jpg"
+    ],
+    "Good_Morning": [
+      "/exercises/imported/Good_Morning/0.jpg",
+      "/exercises/imported/Good_Morning/1.jpg"
+    ],
+    "Good_Morning_off_Pins": [
+      "/exercises/imported/Good_Morning_off_Pins/0.jpg",
+      "/exercises/imported/Good_Morning_off_Pins/1.jpg"
+    ],
+    "Gorilla_Chin_Crunch": [
+      "/exercises/imported/Gorilla_Chin_Crunch/0.jpg",
+      "/exercises/imported/Gorilla_Chin_Crunch/1.jpg"
+    ],
+    "Groin_and_Back_Stretch": [
+      "/exercises/imported/Groin_and_Back_Stretch/0.jpg",
+      "/exercises/imported/Groin_and_Back_Stretch/1.jpg"
+    ],
+    "Groiners": [
+      "/exercises/imported/Groiners/0.jpg",
+      "/exercises/imported/Groiners/1.jpg"
+    ],
+    "Hack_Squat": [
+      "/exercises/imported/Hack_Squat/0.jpg",
+      "/exercises/imported/Hack_Squat/1.jpg"
+    ],
+    "Hammer_Curls": [
+      "/exercises/imported/Hammer_Curls/0.jpg",
+      "/exercises/imported/Hammer_Curls/1.jpg"
+    ],
+    "Hammer_Grip_Incline_DB_Bench_Press": [
+      "/exercises/imported/Hammer_Grip_Incline_DB_Bench_Press/0.jpg",
+      "/exercises/imported/Hammer_Grip_Incline_DB_Bench_Press/1.jpg"
+    ],
+    "Hamstring-SMR": [
+      "/exercises/imported/Hamstring-SMR/0.jpg",
+      "/exercises/imported/Hamstring-SMR/1.jpg"
+    ],
+    "Hamstring_Stretch": [
+      "/exercises/imported/Hamstring_Stretch/0.jpg",
+      "/exercises/imported/Hamstring_Stretch/1.jpg"
+    ],
+    "Handstand_Push-Ups": [
+      "/exercises/imported/Handstand_Push-Ups/0.jpg",
+      "/exercises/imported/Handstand_Push-Ups/1.jpg"
+    ],
+    "Hang_Clean": [
+      "/exercises/imported/Hang_Clean/0.jpg",
+      "/exercises/imported/Hang_Clean/1.jpg"
+    ],
+    "Hang_Clean_-_Below_the_Knees": [
+      "/exercises/imported/Hang_Clean_-_Below_the_Knees/0.jpg",
+      "/exercises/imported/Hang_Clean_-_Below_the_Knees/1.jpg"
+    ],
+    "Hang_Snatch": [
+      "/exercises/imported/Hang_Snatch/0.jpg",
+      "/exercises/imported/Hang_Snatch/1.jpg"
+    ],
+    "Hang_Snatch_-_Below_Knees": [
+      "/exercises/imported/Hang_Snatch_-_Below_Knees/0.jpg",
+      "/exercises/imported/Hang_Snatch_-_Below_Knees/1.jpg"
+    ],
+    "Hanging_Bar_Good_Morning": [
+      "/exercises/imported/Hanging_Bar_Good_Morning/0.jpg",
+      "/exercises/imported/Hanging_Bar_Good_Morning/1.jpg"
+    ],
+    "Hanging_Leg_Raise": [
+      "/exercises/imported/Hanging_Leg_Raise/0.jpg",
+      "/exercises/imported/Hanging_Leg_Raise/1.jpg"
+    ],
+    "Hanging_Pike": [
+      "/exercises/imported/Hanging_Pike/0.jpg",
+      "/exercises/imported/Hanging_Pike/1.jpg"
+    ],
+    "Heaving_Snatch_Balance": [
+      "/exercises/imported/Heaving_Snatch_Balance/0.jpg",
+      "/exercises/imported/Heaving_Snatch_Balance/1.jpg"
+    ],
+    "Heavy_Bag_Thrust": [
+      "/exercises/imported/Heavy_Bag_Thrust/0.jpg",
+      "/exercises/imported/Heavy_Bag_Thrust/1.jpg"
+    ],
+    "High_Cable_Curls": [
+      "/exercises/imported/High_Cable_Curls/0.jpg",
+      "/exercises/imported/High_Cable_Curls/1.jpg"
+    ],
+    "Hip_Circles_prone": [
+      "/exercises/imported/Hip_Circles_prone/0.jpg",
+      "/exercises/imported/Hip_Circles_prone/1.jpg"
+    ],
+    "Hip_Extension_with_Bands": [
+      "/exercises/imported/Hip_Extension_with_Bands/0.jpg",
+      "/exercises/imported/Hip_Extension_with_Bands/1.jpg"
+    ],
+    "Hip_Flexion_with_Band": [
+      "/exercises/imported/Hip_Flexion_with_Band/0.jpg",
+      "/exercises/imported/Hip_Flexion_with_Band/1.jpg"
+    ],
+    "Hip_Lift_with_Band": [
+      "/exercises/imported/Hip_Lift_with_Band/0.jpg",
+      "/exercises/imported/Hip_Lift_with_Band/1.jpg"
+    ],
+    "Hug_A_Ball": [
+      "/exercises/imported/Hug_A_Ball/0.jpg",
+      "/exercises/imported/Hug_A_Ball/1.jpg"
+    ],
+    "Hug_Knees_To_Chest": [
+      "/exercises/imported/Hug_Knees_To_Chest/0.jpg",
+      "/exercises/imported/Hug_Knees_To_Chest/1.jpg"
+    ],
+    "Hurdle_Hops": [
+      "/exercises/imported/Hurdle_Hops/0.jpg",
+      "/exercises/imported/Hurdle_Hops/1.jpg"
+    ],
+    "Hyperextensions_Back_Extensions": [
+      "/exercises/imported/Hyperextensions_Back_Extensions/0.jpg",
+      "/exercises/imported/Hyperextensions_Back_Extensions/1.jpg"
+    ],
+    "Hyperextensions_With_No_Hyperextension_Bench": [
+      "/exercises/imported/Hyperextensions_With_No_Hyperextension_Bench/0.jpg",
+      "/exercises/imported/Hyperextensions_With_No_Hyperextension_Bench/1.jpg"
+    ],
+    "IT_Band_and_Glute_Stretch": [
+      "/exercises/imported/IT_Band_and_Glute_Stretch/0.jpg",
+      "/exercises/imported/IT_Band_and_Glute_Stretch/1.jpg"
+    ],
+    "Iliotibial_Tract-SMR": [
+      "/exercises/imported/Iliotibial_Tract-SMR/0.jpg",
+      "/exercises/imported/Iliotibial_Tract-SMR/1.jpg"
+    ],
+    "Inchworm": [
+      "/exercises/imported/Inchworm/0.jpg",
+      "/exercises/imported/Inchworm/1.jpg"
+    ],
+    "Incline_Barbell_Triceps_Extension": [
+      "/exercises/imported/Incline_Barbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Incline_Barbell_Triceps_Extension/1.jpg"
+    ],
+    "Incline_Bench_Pull": [
+      "/exercises/imported/Incline_Bench_Pull/0.jpg",
+      "/exercises/imported/Incline_Bench_Pull/1.jpg"
+    ],
+    "Incline_Cable_Chest_Press": [
+      "/exercises/imported/Incline_Cable_Chest_Press/0.jpg",
+      "/exercises/imported/Incline_Cable_Chest_Press/1.jpg"
+    ],
+    "Incline_Cable_Flye": [
+      "/exercises/imported/Incline_Cable_Flye/0.jpg",
+      "/exercises/imported/Incline_Cable_Flye/1.jpg"
+    ],
+    "Incline_Dumbbell_Bench_With_Palms_Facing_In": [
+      "/exercises/imported/Incline_Dumbbell_Bench_With_Palms_Facing_In/0.jpg",
+      "/exercises/imported/Incline_Dumbbell_Bench_With_Palms_Facing_In/1.jpg"
+    ],
+    "Incline_Dumbbell_Curl": [
+      "/exercises/imported/Incline_Dumbbell_Curl/0.jpg",
+      "/exercises/imported/Incline_Dumbbell_Curl/1.jpg"
+    ],
+    "Incline_Dumbbell_Flyes": [
+      "/exercises/imported/Incline_Dumbbell_Flyes/0.jpg",
+      "/exercises/imported/Incline_Dumbbell_Flyes/1.jpg"
+    ],
+    "Incline_Dumbbell_Flyes_-_With_A_Twist": [
+      "/exercises/imported/Incline_Dumbbell_Flyes_-_With_A_Twist/0.jpg",
+      "/exercises/imported/Incline_Dumbbell_Flyes_-_With_A_Twist/1.jpg"
+    ],
+    "Incline_Dumbbell_Press": [
+      "/exercises/imported/Incline_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Incline_Dumbbell_Press/1.jpg"
+    ],
+    "Incline_Hammer_Curls": [
+      "/exercises/imported/Incline_Hammer_Curls/0.jpg",
+      "/exercises/imported/Incline_Hammer_Curls/1.jpg"
+    ],
+    "Incline_Inner_Biceps_Curl": [
+      "/exercises/imported/Incline_Inner_Biceps_Curl/0.jpg",
+      "/exercises/imported/Incline_Inner_Biceps_Curl/1.jpg"
+    ],
+    "Incline_Push-Up": [
+      "/exercises/imported/Incline_Push-Up/0.jpg",
+      "/exercises/imported/Incline_Push-Up/1.jpg"
+    ],
+    "Incline_Push-Up_Close-Grip": [
+      "/exercises/imported/Incline_Push-Up_Close-Grip/0.jpg",
+      "/exercises/imported/Incline_Push-Up_Close-Grip/1.jpg"
+    ],
+    "Incline_Push-Up_Depth_Jump": [
+      "/exercises/imported/Incline_Push-Up_Depth_Jump/0.jpg",
+      "/exercises/imported/Incline_Push-Up_Depth_Jump/1.jpg"
+    ],
+    "Incline_Push-Up_Medium": [
+      "/exercises/imported/Incline_Push-Up_Medium/0.jpg",
+      "/exercises/imported/Incline_Push-Up_Medium/1.jpg"
+    ],
+    "Incline_Push-Up_Reverse_Grip": [
+      "/exercises/imported/Incline_Push-Up_Reverse_Grip/0.jpg",
+      "/exercises/imported/Incline_Push-Up_Reverse_Grip/1.jpg"
+    ],
+    "Incline_Push-Up_Wide": [
+      "/exercises/imported/Incline_Push-Up_Wide/0.jpg",
+      "/exercises/imported/Incline_Push-Up_Wide/1.jpg"
+    ],
+    "Intermediate_Groin_Stretch": [
+      "/exercises/imported/Intermediate_Groin_Stretch/0.jpg",
+      "/exercises/imported/Intermediate_Groin_Stretch/1.jpg"
+    ],
+    "Intermediate_Hip_Flexor_and_Quad_Stretch": [
+      "/exercises/imported/Intermediate_Hip_Flexor_and_Quad_Stretch/0.jpg",
+      "/exercises/imported/Intermediate_Hip_Flexor_and_Quad_Stretch/1.jpg"
+    ],
+    "Internal_Rotation_with_Band": [
+      "/exercises/imported/Internal_Rotation_with_Band/0.jpg",
+      "/exercises/imported/Internal_Rotation_with_Band/1.jpg"
+    ],
+    "Inverted_Row": [
+      "/exercises/imported/Inverted_Row/0.jpg",
+      "/exercises/imported/Inverted_Row/1.jpg"
+    ],
+    "Inverted_Row_with_Straps": [
+      "/exercises/imported/Inverted_Row_with_Straps/0.jpg",
+      "/exercises/imported/Inverted_Row_with_Straps/1.jpg"
+    ],
+    "Iron_Cross": [
+      "/exercises/imported/Iron_Cross/0.jpg",
+      "/exercises/imported/Iron_Cross/1.jpg"
+    ],
+    "Iron_Crosses_stretch": [
+      "/exercises/imported/Iron_Crosses_stretch/0.jpg",
+      "/exercises/imported/Iron_Crosses_stretch/1.jpg"
+    ],
+    "Isometric_Chest_Squeezes": [
+      "/exercises/imported/Isometric_Chest_Squeezes/0.jpg",
+      "/exercises/imported/Isometric_Chest_Squeezes/1.jpg"
+    ],
+    "Isometric_Neck_Exercise_-_Front_And_Back": [
+      "/exercises/imported/Isometric_Neck_Exercise_-_Front_And_Back/0.jpg",
+      "/exercises/imported/Isometric_Neck_Exercise_-_Front_And_Back/1.jpg"
+    ],
+    "Isometric_Neck_Exercise_-_Sides": [
+      "/exercises/imported/Isometric_Neck_Exercise_-_Sides/0.jpg",
+      "/exercises/imported/Isometric_Neck_Exercise_-_Sides/1.jpg"
+    ],
+    "Isometric_Wipers": [
+      "/exercises/imported/Isometric_Wipers/0.jpg",
+      "/exercises/imported/Isometric_Wipers/1.jpg"
+    ],
+    "JM_Press": [
+      "/exercises/imported/JM_Press/0.jpg",
+      "/exercises/imported/JM_Press/1.jpg"
+    ],
+    "Jackknife_Sit-Up": [
+      "/exercises/imported/Jackknife_Sit-Up/0.jpg",
+      "/exercises/imported/Jackknife_Sit-Up/1.jpg"
+    ],
+    "Janda_Sit-Up": [
+      "/exercises/imported/Janda_Sit-Up/0.jpg",
+      "/exercises/imported/Janda_Sit-Up/1.jpg"
+    ],
+    "Jefferson_Squats": [
+      "/exercises/imported/Jefferson_Squats/0.jpg",
+      "/exercises/imported/Jefferson_Squats/1.jpg"
+    ],
+    "Jerk_Balance": [
+      "/exercises/imported/Jerk_Balance/0.jpg",
+      "/exercises/imported/Jerk_Balance/1.jpg"
+    ],
+    "Jerk_Dip_Squat": [
+      "/exercises/imported/Jerk_Dip_Squat/0.jpg",
+      "/exercises/imported/Jerk_Dip_Squat/1.jpg"
+    ],
+    "Jogging_Treadmill": [
+      "/exercises/imported/Jogging_Treadmill/0.jpg",
+      "/exercises/imported/Jogging_Treadmill/1.jpg"
+    ],
+    "Jumping_Jacks": [],
+    "Keg_Load": [
+      "/exercises/imported/Keg_Load/0.jpg",
+      "/exercises/imported/Keg_Load/1.jpg"
+    ],
+    "Kettlebell_Arnold_Press": [
+      "/exercises/imported/Kettlebell_Arnold_Press/0.jpg",
+      "/exercises/imported/Kettlebell_Arnold_Press/1.jpg"
+    ],
+    "Kettlebell_Dead_Clean": [
+      "/exercises/imported/Kettlebell_Dead_Clean/0.jpg",
+      "/exercises/imported/Kettlebell_Dead_Clean/1.jpg"
+    ],
+    "Kettlebell_Figure_8": [
+      "/exercises/imported/Kettlebell_Figure_8/0.jpg",
+      "/exercises/imported/Kettlebell_Figure_8/1.jpg"
+    ],
+    "Kettlebell_Halo": [],
+    "Kettlebell_Halo_With_Overhead_Extension": [],
+    "Kettlebell_Hang_Clean": [
+      "/exercises/imported/Kettlebell_Hang_Clean/0.jpg",
+      "/exercises/imported/Kettlebell_Hang_Clean/1.jpg"
+    ],
+    "Kettlebell_One-Legged_Deadlift": [
+      "/exercises/imported/Kettlebell_One-Legged_Deadlift/0.jpg",
+      "/exercises/imported/Kettlebell_One-Legged_Deadlift/1.jpg"
+    ],
+    "Kettlebell_Overhead_Triceps_Extension": [],
+    "Kettlebell_Pass_Between_The_Legs": [
+      "/exercises/imported/Kettlebell_Pass_Between_The_Legs/0.jpg",
+      "/exercises/imported/Kettlebell_Pass_Between_The_Legs/1.jpg"
+    ],
+    "Kettlebell_Pirate_Ships": [
+      "/exercises/imported/Kettlebell_Pirate_Ships/0.jpg",
+      "/exercises/imported/Kettlebell_Pirate_Ships/1.jpg"
+    ],
+    "Kettlebell_Pistol_Squat": [
+      "/exercises/imported/Kettlebell_Pistol_Squat/0.jpg",
+      "/exercises/imported/Kettlebell_Pistol_Squat/1.jpg"
+    ],
+    "Kettlebell_Seated_Press": [
+      "/exercises/imported/Kettlebell_Seated_Press/0.jpg",
+      "/exercises/imported/Kettlebell_Seated_Press/1.jpg"
+    ],
+    "Kettlebell_Seesaw_Press": [
+      "/exercises/imported/Kettlebell_Seesaw_Press/0.jpg",
+      "/exercises/imported/Kettlebell_Seesaw_Press/1.jpg"
+    ],
+    "Kettlebell_Sumo_High_Pull": [
+      "/exercises/imported/Kettlebell_Sumo_High_Pull/0.jpg",
+      "/exercises/imported/Kettlebell_Sumo_High_Pull/1.jpg"
+    ],
+    "Kettlebell_Thruster": [
+      "/exercises/imported/Kettlebell_Thruster/0.jpg",
+      "/exercises/imported/Kettlebell_Thruster/1.jpg"
+    ],
+    "Kettlebell_Turkish_Get-Up_Lunge_style": [
+      "/exercises/imported/Kettlebell_Turkish_Get-Up_Lunge_style/0.jpg",
+      "/exercises/imported/Kettlebell_Turkish_Get-Up_Lunge_style/1.jpg"
+    ],
+    "Kettlebell_Turkish_Get-Up_Squat_style": [
+      "/exercises/imported/Kettlebell_Turkish_Get-Up_Squat_style/0.jpg",
+      "/exercises/imported/Kettlebell_Turkish_Get-Up_Squat_style/1.jpg"
+    ],
+    "Kettlebell_Windmill": [
+      "/exercises/imported/Kettlebell_Windmill/0.jpg",
+      "/exercises/imported/Kettlebell_Windmill/1.jpg"
+    ],
+    "Kipping_Muscle_Up": [
+      "/exercises/imported/Kipping_Muscle_Up/0.jpg",
+      "/exercises/imported/Kipping_Muscle_Up/1.jpg"
+    ],
+    "Knee_Across_The_Body": [
+      "/exercises/imported/Knee_Across_The_Body/0.jpg",
+      "/exercises/imported/Knee_Across_The_Body/1.jpg"
+    ],
+    "Knee_Circles": [
+      "/exercises/imported/Knee_Circles/0.jpg",
+      "/exercises/imported/Knee_Circles/1.jpg"
+    ],
+    "Knee_Hip_Raise_On_Parallel_Bars": [
+      "/exercises/imported/Knee_Hip_Raise_On_Parallel_Bars/0.jpg",
+      "/exercises/imported/Knee_Hip_Raise_On_Parallel_Bars/1.jpg"
+    ],
+    "Knee_Tuck_Jump": [
+      "/exercises/imported/Knee_Tuck_Jump/0.jpg",
+      "/exercises/imported/Knee_Tuck_Jump/1.jpg"
+    ],
+    "Kneeling_Arm_Drill": [
+      "/exercises/imported/Kneeling_Arm_Drill/0.jpg",
+      "/exercises/imported/Kneeling_Arm_Drill/1.jpg"
+    ],
+    "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists": [
+      "/exercises/imported/Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/0.jpg",
+      "/exercises/imported/Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/1.jpg"
+    ],
+    "Kneeling_Cable_Triceps_Extension": [
+      "/exercises/imported/Kneeling_Cable_Triceps_Extension/0.jpg",
+      "/exercises/imported/Kneeling_Cable_Triceps_Extension/1.jpg"
+    ],
+    "Kneeling_Forearm_Stretch": [
+      "/exercises/imported/Kneeling_Forearm_Stretch/0.jpg",
+      "/exercises/imported/Kneeling_Forearm_Stretch/1.jpg"
+    ],
+    "Kneeling_High_Pulley_Row": [
+      "/exercises/imported/Kneeling_High_Pulley_Row/0.jpg",
+      "/exercises/imported/Kneeling_High_Pulley_Row/1.jpg"
+    ],
+    "Kneeling_Hip_Flexor": [
+      "/exercises/imported/Kneeling_Hip_Flexor/0.jpg",
+      "/exercises/imported/Kneeling_Hip_Flexor/1.jpg"
+    ],
+    "Kneeling_Jump_Squat": [
+      "/exercises/imported/Kneeling_Jump_Squat/0.jpg",
+      "/exercises/imported/Kneeling_Jump_Squat/1.jpg"
+    ],
+    "Kneeling_Single-Arm_High_Pulley_Row": [
+      "/exercises/imported/Kneeling_Single-Arm_High_Pulley_Row/0.jpg",
+      "/exercises/imported/Kneeling_Single-Arm_High_Pulley_Row/1.jpg"
+    ],
+    "Kneeling_Squat": [
+      "/exercises/imported/Kneeling_Squat/0.jpg",
+      "/exercises/imported/Kneeling_Squat/1.jpg"
+    ],
+    "Landmine_180s": [
+      "/exercises/imported/Landmine_180s/0.jpg",
+      "/exercises/imported/Landmine_180s/1.jpg"
+    ],
+    "Landmine_Linear_Jammer": [
+      "/exercises/imported/Landmine_Linear_Jammer/0.jpg",
+      "/exercises/imported/Landmine_Linear_Jammer/1.jpg"
+    ],
+    "Lateral_Bound": [
+      "/exercises/imported/Lateral_Bound/0.jpg",
+      "/exercises/imported/Lateral_Bound/1.jpg"
+    ],
+    "Lateral_Box_Jump": [
+      "/exercises/imported/Lateral_Box_Jump/0.jpg",
+      "/exercises/imported/Lateral_Box_Jump/1.jpg"
+    ],
+    "Lateral_Cone_Hops": [
+      "/exercises/imported/Lateral_Cone_Hops/0.jpg",
+      "/exercises/imported/Lateral_Cone_Hops/1.jpg"
+    ],
+    "Lateral_Raise_-_With_Bands": [
+      "/exercises/imported/Lateral_Raise_-_With_Bands/0.jpg",
+      "/exercises/imported/Lateral_Raise_-_With_Bands/1.jpg"
+    ],
+    "Latissimus_Dorsi-SMR": [
+      "/exercises/imported/Latissimus_Dorsi-SMR/0.jpg",
+      "/exercises/imported/Latissimus_Dorsi-SMR/1.jpg"
+    ],
+    "Leg-Over_Floor_Press": [
+      "/exercises/imported/Leg-Over_Floor_Press/0.jpg",
+      "/exercises/imported/Leg-Over_Floor_Press/1.jpg"
+    ],
+    "Leg-Up_Hamstring_Stretch": [
+      "/exercises/imported/Leg-Up_Hamstring_Stretch/0.jpg",
+      "/exercises/imported/Leg-Up_Hamstring_Stretch/1.jpg"
+    ],
+    "Leg_Extensions": [
+      "/exercises/imported/Leg_Extensions/0.jpg",
+      "/exercises/imported/Leg_Extensions/1.jpg"
+    ],
+    "Leg_Lift": [
+      "/exercises/imported/Leg_Lift/0.jpg",
+      "/exercises/imported/Leg_Lift/1.jpg"
+    ],
+    "Leg_Press": [
+      "/exercises/imported/Leg_Press/0.jpg",
+      "/exercises/imported/Leg_Press/1.jpg"
+    ],
+    "Leg_Pull-In": [
+      "/exercises/imported/Leg_Pull-In/0.jpg",
+      "/exercises/imported/Leg_Pull-In/1.jpg"
+    ],
+    "Leverage_Chest_Press": [
+      "/exercises/imported/Leverage_Chest_Press/0.jpg",
+      "/exercises/imported/Leverage_Chest_Press/1.jpg"
+    ],
+    "Leverage_Deadlift": [
+      "/exercises/imported/Leverage_Deadlift/0.jpg",
+      "/exercises/imported/Leverage_Deadlift/1.jpg"
+    ],
+    "Leverage_Decline_Chest_Press": [
+      "/exercises/imported/Leverage_Decline_Chest_Press/0.jpg",
+      "/exercises/imported/Leverage_Decline_Chest_Press/1.jpg"
+    ],
+    "Leverage_High_Row": [
+      "/exercises/imported/Leverage_High_Row/0.jpg",
+      "/exercises/imported/Leverage_High_Row/1.jpg"
+    ],
+    "Leverage_Incline_Chest_Press": [
+      "/exercises/imported/Leverage_Incline_Chest_Press/0.jpg",
+      "/exercises/imported/Leverage_Incline_Chest_Press/1.jpg"
+    ],
+    "Leverage_Iso_Row": [
+      "/exercises/imported/Leverage_Iso_Row/0.jpg",
+      "/exercises/imported/Leverage_Iso_Row/1.jpg"
+    ],
+    "Leverage_Shoulder_Press": [
+      "/exercises/imported/Leverage_Shoulder_Press/0.jpg",
+      "/exercises/imported/Leverage_Shoulder_Press/1.jpg"
+    ],
+    "Leverage_Shrug": [
+      "/exercises/imported/Leverage_Shrug/0.jpg",
+      "/exercises/imported/Leverage_Shrug/1.jpg"
+    ],
+    "Linear_3-Part_Start_Technique": [
+      "/exercises/imported/Linear_3-Part_Start_Technique/0.jpg",
+      "/exercises/imported/Linear_3-Part_Start_Technique/1.jpg"
+    ],
+    "Linear_Acceleration_Wall_Drill": [
+      "/exercises/imported/Linear_Acceleration_Wall_Drill/0.jpg",
+      "/exercises/imported/Linear_Acceleration_Wall_Drill/1.jpg"
+    ],
+    "Linear_Depth_Jump": [
+      "/exercises/imported/Linear_Depth_Jump/0.jpg",
+      "/exercises/imported/Linear_Depth_Jump/1.jpg"
+    ],
+    "Log_Lift": [
+      "/exercises/imported/Log_Lift/0.jpg",
+      "/exercises/imported/Log_Lift/1.jpg"
+    ],
+    "London_Bridges": [
+      "/exercises/imported/London_Bridges/0.jpg",
+      "/exercises/imported/London_Bridges/1.jpg"
+    ],
+    "Looking_At_Ceiling": [
+      "/exercises/imported/Looking_At_Ceiling/0.jpg",
+      "/exercises/imported/Looking_At_Ceiling/1.jpg"
+    ],
+    "Low_Cable_Crossover": [
+      "/exercises/imported/Low_Cable_Crossover/0.jpg",
+      "/exercises/imported/Low_Cable_Crossover/1.jpg"
+    ],
+    "Low_Cable_Triceps_Extension": [
+      "/exercises/imported/Low_Cable_Triceps_Extension/0.jpg",
+      "/exercises/imported/Low_Cable_Triceps_Extension/1.jpg"
+    ],
+    "Low_Pulley_Row_To_Neck": [
+      "/exercises/imported/Low_Pulley_Row_To_Neck/0.jpg",
+      "/exercises/imported/Low_Pulley_Row_To_Neck/1.jpg"
+    ],
+    "Lower_Back-SMR": [
+      "/exercises/imported/Lower_Back-SMR/0.jpg",
+      "/exercises/imported/Lower_Back-SMR/1.jpg"
+    ],
+    "Lower_Back_Curl": [
+      "/exercises/imported/Lower_Back_Curl/0.jpg",
+      "/exercises/imported/Lower_Back_Curl/1.jpg"
+    ],
+    "Lunge_Pass_Through": [
+      "/exercises/imported/Lunge_Pass_Through/0.jpg",
+      "/exercises/imported/Lunge_Pass_Through/1.jpg"
+    ],
+    "Lunge_Sprint": [
+      "/exercises/imported/Lunge_Sprint/0.jpg",
+      "/exercises/imported/Lunge_Sprint/1.jpg"
+    ],
+    "Lying_Bent_Leg_Groin": [
+      "/exercises/imported/Lying_Bent_Leg_Groin/0.jpg",
+      "/exercises/imported/Lying_Bent_Leg_Groin/1.jpg"
+    ],
+    "Lying_Cable_Curl": [
+      "/exercises/imported/Lying_Cable_Curl/0.jpg",
+      "/exercises/imported/Lying_Cable_Curl/1.jpg"
+    ],
+    "Lying_Cambered_Barbell_Row": [
+      "/exercises/imported/Lying_Cambered_Barbell_Row/0.jpg",
+      "/exercises/imported/Lying_Cambered_Barbell_Row/1.jpg"
+    ],
+    "Lying_Close-Grip_Bar_Curl_On_High_Pulley": [
+      "/exercises/imported/Lying_Close-Grip_Bar_Curl_On_High_Pulley/0.jpg",
+      "/exercises/imported/Lying_Close-Grip_Bar_Curl_On_High_Pulley/1.jpg"
+    ],
+    "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head": [
+      "/exercises/imported/Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head/0.jpg",
+      "/exercises/imported/Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head/1.jpg"
+    ],
+    "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin": [
+      "/exercises/imported/Lying_Close-Grip_Barbell_Triceps_Press_To_Chin/0.jpg",
+      "/exercises/imported/Lying_Close-Grip_Barbell_Triceps_Press_To_Chin/1.jpg"
+    ],
+    "Lying_Crossover": [
+      "/exercises/imported/Lying_Crossover/0.jpg",
+      "/exercises/imported/Lying_Crossover/1.jpg"
+    ],
+    "Lying_Dumbbell_Tricep_Extension": [
+      "/exercises/imported/Lying_Dumbbell_Tricep_Extension/0.jpg",
+      "/exercises/imported/Lying_Dumbbell_Tricep_Extension/1.jpg"
+    ],
+    "Lying_Face_Down_Plate_Neck_Resistance": [
+      "/exercises/imported/Lying_Face_Down_Plate_Neck_Resistance/0.jpg",
+      "/exercises/imported/Lying_Face_Down_Plate_Neck_Resistance/1.jpg"
+    ],
+    "Lying_Face_Up_Plate_Neck_Resistance": [
+      "/exercises/imported/Lying_Face_Up_Plate_Neck_Resistance/0.jpg",
+      "/exercises/imported/Lying_Face_Up_Plate_Neck_Resistance/1.jpg"
+    ],
+    "Lying_Glute": [
+      "/exercises/imported/Lying_Glute/0.jpg",
+      "/exercises/imported/Lying_Glute/1.jpg"
+    ],
+    "Lying_Hamstring": [
+      "/exercises/imported/Lying_Hamstring/0.jpg",
+      "/exercises/imported/Lying_Hamstring/1.jpg"
+    ],
+    "Lying_High_Bench_Barbell_Curl": [
+      "/exercises/imported/Lying_High_Bench_Barbell_Curl/0.jpg",
+      "/exercises/imported/Lying_High_Bench_Barbell_Curl/1.jpg"
+    ],
+    "Lying_Leg_Curls": [
+      "/exercises/imported/Lying_Leg_Curls/0.jpg",
+      "/exercises/imported/Lying_Leg_Curls/1.jpg"
+    ],
+    "Lying_Machine_Squat": [
+      "/exercises/imported/Lying_Machine_Squat/0.jpg",
+      "/exercises/imported/Lying_Machine_Squat/1.jpg"
+    ],
+    "Lying_One-Arm_Lateral_Raise": [
+      "/exercises/imported/Lying_One-Arm_Lateral_Raise/0.jpg",
+      "/exercises/imported/Lying_One-Arm_Lateral_Raise/1.jpg"
+    ],
+    "Lying_Prone_Quadriceps": [
+      "/exercises/imported/Lying_Prone_Quadriceps/0.jpg",
+      "/exercises/imported/Lying_Prone_Quadriceps/1.jpg"
+    ],
+    "Lying_Rear_Delt_Raise": [
+      "/exercises/imported/Lying_Rear_Delt_Raise/0.jpg",
+      "/exercises/imported/Lying_Rear_Delt_Raise/1.jpg"
+    ],
+    "Lying_Supine_Dumbbell_Curl": [
+      "/exercises/imported/Lying_Supine_Dumbbell_Curl/0.jpg",
+      "/exercises/imported/Lying_Supine_Dumbbell_Curl/1.jpg"
+    ],
+    "Lying_T-Bar_Row": [
+      "/exercises/imported/Lying_T-Bar_Row/0.jpg",
+      "/exercises/imported/Lying_T-Bar_Row/1.jpg"
+    ],
+    "Lying_Triceps_Press": [
+      "/exercises/imported/Lying_Triceps_Press/0.jpg",
+      "/exercises/imported/Lying_Triceps_Press/1.jpg"
+    ],
+    "Machine_Bench_Press": [
+      "/exercises/imported/Machine_Bench_Press/0.jpg",
+      "/exercises/imported/Machine_Bench_Press/1.jpg"
+    ],
+    "Machine_Bicep_Curl": [
+      "/exercises/imported/Machine_Bicep_Curl/0.jpg",
+      "/exercises/imported/Machine_Bicep_Curl/1.jpg"
+    ],
+    "Machine_Preacher_Curls": [
+      "/exercises/imported/Machine_Preacher_Curls/0.jpg",
+      "/exercises/imported/Machine_Preacher_Curls/1.jpg"
+    ],
+    "Machine_Shoulder_Military_Press": [
+      "/exercises/imported/Machine_Shoulder_Military_Press/0.jpg",
+      "/exercises/imported/Machine_Shoulder_Military_Press/1.jpg"
+    ],
+    "Machine_Triceps_Extension": [
+      "/exercises/imported/Machine_Triceps_Extension/0.jpg",
+      "/exercises/imported/Machine_Triceps_Extension/1.jpg"
+    ],
+    "Medicine_Ball_Chest_Pass": [
+      "/exercises/imported/Medicine_Ball_Chest_Pass/0.jpg",
+      "/exercises/imported/Medicine_Ball_Chest_Pass/1.jpg"
+    ],
+    "Medicine_Ball_Full_Twist": [
+      "/exercises/imported/Medicine_Ball_Full_Twist/0.jpg",
+      "/exercises/imported/Medicine_Ball_Full_Twist/1.jpg"
+    ],
+    "Medicine_Ball_Scoop_Throw": [
+      "/exercises/imported/Medicine_Ball_Scoop_Throw/0.jpg",
+      "/exercises/imported/Medicine_Ball_Scoop_Throw/1.jpg"
+    ],
+    "Middle_Back_Shrug": [
+      "/exercises/imported/Middle_Back_Shrug/0.jpg",
+      "/exercises/imported/Middle_Back_Shrug/1.jpg"
+    ],
+    "Middle_Back_Stretch": [
+      "/exercises/imported/Middle_Back_Stretch/0.jpg",
+      "/exercises/imported/Middle_Back_Stretch/1.jpg"
+    ],
+    "Mixed_Grip_Chin": [
+      "/exercises/imported/Mixed_Grip_Chin/0.jpg",
+      "/exercises/imported/Mixed_Grip_Chin/1.jpg"
+    ],
+    "Monster_Walk": [
+      "/exercises/imported/Monster_Walk/0.jpg",
+      "/exercises/imported/Monster_Walk/1.jpg"
+    ],
+    "Mountain_Climbers": [
+      "/exercises/imported/Mountain_Climbers/0.jpg",
+      "/exercises/imported/Mountain_Climbers/1.jpg"
+    ],
+    "Moving_Claw_Series": [
+      "/exercises/imported/Moving_Claw_Series/0.jpg",
+      "/exercises/imported/Moving_Claw_Series/1.jpg"
+    ],
+    "Muscle_Snatch": [
+      "/exercises/imported/Muscle_Snatch/0.jpg",
+      "/exercises/imported/Muscle_Snatch/1.jpg"
+    ],
+    "Muscle_Up": [
+      "/exercises/imported/Muscle_Up/0.jpg",
+      "/exercises/imported/Muscle_Up/1.jpg"
+    ],
+    "Narrow_Stance_Hack_Squats": [
+      "/exercises/imported/Narrow_Stance_Hack_Squats/0.jpg",
+      "/exercises/imported/Narrow_Stance_Hack_Squats/1.jpg"
+    ],
+    "Narrow_Stance_Leg_Press": [
+      "/exercises/imported/Narrow_Stance_Leg_Press/0.jpg",
+      "/exercises/imported/Narrow_Stance_Leg_Press/1.jpg"
+    ],
+    "Narrow_Stance_Squats": [
+      "/exercises/imported/Narrow_Stance_Squats/0.jpg",
+      "/exercises/imported/Narrow_Stance_Squats/1.jpg"
+    ],
+    "Natural_Glute_Ham_Raise": [
+      "/exercises/imported/Natural_Glute_Ham_Raise/0.jpg",
+      "/exercises/imported/Natural_Glute_Ham_Raise/1.jpg"
+    ],
+    "Neck-SMR": [
+      "/exercises/imported/Neck-SMR/0.jpg",
+      "/exercises/imported/Neck-SMR/1.jpg"
+    ],
+    "Neck_Press": [
+      "/exercises/imported/Neck_Press/0.jpg",
+      "/exercises/imported/Neck_Press/1.jpg"
+    ],
+    "Oblique_Crunches": [
+      "/exercises/imported/Oblique_Crunches/0.jpg",
+      "/exercises/imported/Oblique_Crunches/1.jpg"
+    ],
+    "Oblique_Crunches_-_On_The_Floor": [
+      "/exercises/imported/Oblique_Crunches_-_On_The_Floor/0.jpg",
+      "/exercises/imported/Oblique_Crunches_-_On_The_Floor/1.jpg"
+    ],
+    "Olympic_Squat": [
+      "/exercises/imported/Olympic_Squat/0.jpg",
+      "/exercises/imported/Olympic_Squat/1.jpg"
+    ],
+    "On-Your-Back_Quad_Stretch": [
+      "/exercises/imported/On-Your-Back_Quad_Stretch/0.jpg",
+      "/exercises/imported/On-Your-Back_Quad_Stretch/1.jpg"
+    ],
+    "On_Your_Side_Quad_Stretch": [
+      "/exercises/imported/On_Your_Side_Quad_Stretch/0.jpg",
+      "/exercises/imported/On_Your_Side_Quad_Stretch/1.jpg"
+    ],
+    "One-Arm_Dumbbell_Row": [
+      "/exercises/imported/One-Arm_Dumbbell_Row/0.jpg",
+      "/exercises/imported/One-Arm_Dumbbell_Row/1.jpg"
+    ],
+    "One-Arm_Flat_Bench_Dumbbell_Flye": [
+      "/exercises/imported/One-Arm_Flat_Bench_Dumbbell_Flye/0.jpg",
+      "/exercises/imported/One-Arm_Flat_Bench_Dumbbell_Flye/1.jpg"
+    ],
+    "One-Arm_High-Pulley_Cable_Side_Bends": [
+      "/exercises/imported/One-Arm_High-Pulley_Cable_Side_Bends/0.jpg",
+      "/exercises/imported/One-Arm_High-Pulley_Cable_Side_Bends/1.jpg"
+    ],
+    "One-Arm_Incline_Lateral_Raise": [
+      "/exercises/imported/One-Arm_Incline_Lateral_Raise/0.jpg",
+      "/exercises/imported/One-Arm_Incline_Lateral_Raise/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Clean": [
+      "/exercises/imported/One-Arm_Kettlebell_Clean/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Clean/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Clean_and_Jerk": [
+      "/exercises/imported/One-Arm_Kettlebell_Clean_and_Jerk/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Clean_and_Jerk/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Floor_Press": [
+      "/exercises/imported/One-Arm_Kettlebell_Floor_Press/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Floor_Press/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Jerk": [
+      "/exercises/imported/One-Arm_Kettlebell_Jerk/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Jerk/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Military_Press_To_The_Side": [
+      "/exercises/imported/One-Arm_Kettlebell_Military_Press_To_The_Side/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Military_Press_To_The_Side/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Para_Press": [
+      "/exercises/imported/One-Arm_Kettlebell_Para_Press/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Para_Press/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Push_Press": [
+      "/exercises/imported/One-Arm_Kettlebell_Push_Press/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Push_Press/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Row": [
+      "/exercises/imported/One-Arm_Kettlebell_Row/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Row/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Snatch": [
+      "/exercises/imported/One-Arm_Kettlebell_Snatch/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Snatch/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Split_Jerk": [
+      "/exercises/imported/One-Arm_Kettlebell_Split_Jerk/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Split_Jerk/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Split_Snatch": [
+      "/exercises/imported/One-Arm_Kettlebell_Split_Snatch/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Split_Snatch/1.jpg"
+    ],
+    "One-Arm_Kettlebell_Swings": [
+      "/exercises/imported/One-Arm_Kettlebell_Swings/0.jpg",
+      "/exercises/imported/One-Arm_Kettlebell_Swings/1.jpg"
+    ],
+    "One-Arm_Long_Bar_Row": [
+      "/exercises/imported/One-Arm_Long_Bar_Row/0.jpg",
+      "/exercises/imported/One-Arm_Long_Bar_Row/1.jpg"
+    ],
+    "One-Arm_Medicine_Ball_Slam": [
+      "/exercises/imported/One-Arm_Medicine_Ball_Slam/0.jpg",
+      "/exercises/imported/One-Arm_Medicine_Ball_Slam/1.jpg"
+    ],
+    "One-Arm_Open_Palm_Kettlebell_Clean": [
+      "/exercises/imported/One-Arm_Open_Palm_Kettlebell_Clean/0.jpg",
+      "/exercises/imported/One-Arm_Open_Palm_Kettlebell_Clean/1.jpg"
+    ],
+    "One-Arm_Overhead_Kettlebell_Squats": [
+      "/exercises/imported/One-Arm_Overhead_Kettlebell_Squats/0.jpg",
+      "/exercises/imported/One-Arm_Overhead_Kettlebell_Squats/1.jpg"
+    ],
+    "One-Arm_Side_Deadlift": [
+      "/exercises/imported/One-Arm_Side_Deadlift/0.jpg",
+      "/exercises/imported/One-Arm_Side_Deadlift/1.jpg"
+    ],
+    "One-Arm_Side_Laterals": [
+      "/exercises/imported/One-Arm_Side_Laterals/0.jpg",
+      "/exercises/imported/One-Arm_Side_Laterals/1.jpg"
+    ],
+    "One-Legged_Cable_Kickback": [
+      "/exercises/imported/One-Legged_Cable_Kickback/0.jpg",
+      "/exercises/imported/One-Legged_Cable_Kickback/1.jpg"
+    ],
+    "One_Arm_Against_Wall": [
+      "/exercises/imported/One_Arm_Against_Wall/0.jpg",
+      "/exercises/imported/One_Arm_Against_Wall/1.jpg"
+    ],
+    "One_Arm_Chin-Up": [
+      "/exercises/imported/One_Arm_Chin-Up/0.jpg",
+      "/exercises/imported/One_Arm_Chin-Up/1.jpg"
+    ],
+    "One_Arm_Dumbbell_Bench_Press": [
+      "/exercises/imported/One_Arm_Dumbbell_Bench_Press/0.jpg",
+      "/exercises/imported/One_Arm_Dumbbell_Bench_Press/1.jpg"
+    ],
+    "One_Arm_Dumbbell_Preacher_Curl": [
+      "/exercises/imported/One_Arm_Dumbbell_Preacher_Curl/0.jpg",
+      "/exercises/imported/One_Arm_Dumbbell_Preacher_Curl/1.jpg"
+    ],
+    "One_Arm_Floor_Press": [
+      "/exercises/imported/One_Arm_Floor_Press/0.jpg",
+      "/exercises/imported/One_Arm_Floor_Press/1.jpg"
+    ],
+    "One_Arm_Lat_Pulldown": [
+      "/exercises/imported/One_Arm_Lat_Pulldown/0.jpg",
+      "/exercises/imported/One_Arm_Lat_Pulldown/1.jpg"
+    ],
+    "One_Arm_Pronated_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/One_Arm_Pronated_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/One_Arm_Pronated_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "One_Arm_Supinated_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/One_Arm_Supinated_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/One_Arm_Supinated_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "One_Half_Locust": [
+      "/exercises/imported/One_Half_Locust/0.jpg",
+      "/exercises/imported/One_Half_Locust/1.jpg"
+    ],
+    "One_Handed_Hang": [
+      "/exercises/imported/One_Handed_Hang/0.jpg",
+      "/exercises/imported/One_Handed_Hang/1.jpg"
+    ],
+    "One_Knee_To_Chest": [
+      "/exercises/imported/One_Knee_To_Chest/0.jpg",
+      "/exercises/imported/One_Knee_To_Chest/1.jpg"
+    ],
+    "One_Leg_Barbell_Squat": [
+      "/exercises/imported/One_Leg_Barbell_Squat/0.jpg",
+      "/exercises/imported/One_Leg_Barbell_Squat/1.jpg"
+    ],
+    "Open_Palm_Kettlebell_Clean": [
+      "/exercises/imported/Open_Palm_Kettlebell_Clean/0.jpg",
+      "/exercises/imported/Open_Palm_Kettlebell_Clean/1.jpg"
+    ],
+    "Otis-Up": [
+      "/exercises/imported/Otis-Up/0.jpg",
+      "/exercises/imported/Otis-Up/1.jpg"
+    ],
+    "Overhead_Cable_Curl": [
+      "/exercises/imported/Overhead_Cable_Curl/0.jpg",
+      "/exercises/imported/Overhead_Cable_Curl/1.jpg"
+    ],
+    "Overhead_Lat": [
+      "/exercises/imported/Overhead_Lat/0.jpg",
+      "/exercises/imported/Overhead_Lat/1.jpg"
+    ],
+    "Overhead_Slam": [
+      "/exercises/imported/Overhead_Slam/0.jpg",
+      "/exercises/imported/Overhead_Slam/1.jpg"
+    ],
+    "Overhead_Squat": [
+      "/exercises/imported/Overhead_Squat/0.jpg",
+      "/exercises/imported/Overhead_Squat/1.jpg"
+    ],
+    "Overhead_Stretch": [
+      "/exercises/imported/Overhead_Stretch/0.jpg",
+      "/exercises/imported/Overhead_Stretch/1.jpg"
+    ],
+    "Overhead_Triceps": [
+      "/exercises/imported/Overhead_Triceps/0.jpg",
+      "/exercises/imported/Overhead_Triceps/1.jpg"
+    ],
+    "Pallof_Press": [
+      "/exercises/imported/Pallof_Press/0.jpg",
+      "/exercises/imported/Pallof_Press/1.jpg"
+    ],
+    "Pallof_Press_With_Rotation": [
+      "/exercises/imported/Pallof_Press_With_Rotation/0.jpg",
+      "/exercises/imported/Pallof_Press_With_Rotation/1.jpg"
+    ],
+    "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench": [
+      "/exercises/imported/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/0.jpg",
+      "/exercises/imported/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/1.jpg"
+    ],
+    "Palms-Down_Wrist_Curl_Over_A_Bench": [
+      "/exercises/imported/Palms-Down_Wrist_Curl_Over_A_Bench/0.jpg",
+      "/exercises/imported/Palms-Down_Wrist_Curl_Over_A_Bench/1.jpg"
+    ],
+    "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench": [
+      "/exercises/imported/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench/0.jpg",
+      "/exercises/imported/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench/1.jpg"
+    ],
+    "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench": [
+      "/exercises/imported/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/0.jpg",
+      "/exercises/imported/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/1.jpg"
+    ],
+    "Parallel_Bar_Dip": [
+      "/exercises/imported/Parallel_Bar_Dip/0.jpg",
+      "/exercises/imported/Parallel_Bar_Dip/1.jpg"
+    ],
+    "Pelvic_Tilt_Into_Bridge": [
+      "/exercises/imported/Pelvic_Tilt_Into_Bridge/0.jpg",
+      "/exercises/imported/Pelvic_Tilt_Into_Bridge/1.jpg"
+    ],
+    "Peroneals-SMR": [
+      "/exercises/imported/Peroneals-SMR/0.jpg",
+      "/exercises/imported/Peroneals-SMR/1.jpg"
+    ],
+    "Peroneals_Stretch": [
+      "/exercises/imported/Peroneals_Stretch/0.jpg",
+      "/exercises/imported/Peroneals_Stretch/1.jpg"
+    ],
+    "Physioball_Hip_Bridge": [
+      "/exercises/imported/Physioball_Hip_Bridge/0.jpg",
+      "/exercises/imported/Physioball_Hip_Bridge/1.jpg"
+    ],
+    "Pin_Presses": [
+      "/exercises/imported/Pin_Presses/0.jpg",
+      "/exercises/imported/Pin_Presses/1.jpg"
+    ],
+    "Piriformis-SMR": [
+      "/exercises/imported/Piriformis-SMR/0.jpg",
+      "/exercises/imported/Piriformis-SMR/1.jpg"
+    ],
+    "Plank": [
+      "/exercises/imported/Plank/0.jpg",
+      "/exercises/imported/Plank/1.jpg"
+    ],
+    "Plate_Pinch": [
+      "/exercises/imported/Plate_Pinch/0.jpg",
+      "/exercises/imported/Plate_Pinch/1.jpg"
+    ],
+    "Plate_Twist": [
+      "/exercises/imported/Plate_Twist/0.jpg",
+      "/exercises/imported/Plate_Twist/1.jpg"
+    ],
+    "Platform_Hamstring_Slides": [
+      "/exercises/imported/Platform_Hamstring_Slides/0.jpg",
+      "/exercises/imported/Platform_Hamstring_Slides/1.jpg"
+    ],
+    "Plie_Dumbbell_Squat": [
+      "/exercises/imported/Plie_Dumbbell_Squat/0.jpg",
+      "/exercises/imported/Plie_Dumbbell_Squat/1.jpg"
+    ],
+    "Plyo_Kettlebell_Pushups": [
+      "/exercises/imported/Plyo_Kettlebell_Pushups/0.jpg",
+      "/exercises/imported/Plyo_Kettlebell_Pushups/1.jpg"
+    ],
+    "Plyo_Push-up": [
+      "/exercises/imported/Plyo_Push-up/0.jpg",
+      "/exercises/imported/Plyo_Push-up/1.jpg"
+    ],
+    "Posterior_Tibialis_Stretch": [
+      "/exercises/imported/Posterior_Tibialis_Stretch/0.jpg",
+      "/exercises/imported/Posterior_Tibialis_Stretch/1.jpg"
+    ],
+    "Power_Clean": [
+      "/exercises/imported/Power_Clean/0.jpg",
+      "/exercises/imported/Power_Clean/1.jpg"
+    ],
+    "Power_Clean_from_Blocks": [
+      "/exercises/imported/Power_Clean_from_Blocks/0.jpg",
+      "/exercises/imported/Power_Clean_from_Blocks/1.jpg"
+    ],
+    "Power_Jerk": [
+      "/exercises/imported/Power_Jerk/0.jpg",
+      "/exercises/imported/Power_Jerk/1.jpg"
+    ],
+    "Power_Partials": [
+      "/exercises/imported/Power_Partials/0.jpg",
+      "/exercises/imported/Power_Partials/1.jpg"
+    ],
+    "Power_Snatch": [
+      "/exercises/imported/Power_Snatch/0.jpg",
+      "/exercises/imported/Power_Snatch/1.jpg"
+    ],
+    "Power_Snatch_from_Blocks": [
+      "/exercises/imported/Power_Snatch_from_Blocks/0.jpg",
+      "/exercises/imported/Power_Snatch_from_Blocks/1.jpg"
+    ],
+    "Power_Stairs": [
+      "/exercises/imported/Power_Stairs/0.jpg",
+      "/exercises/imported/Power_Stairs/1.jpg"
+    ],
+    "Preacher_Curl": [
+      "/exercises/imported/Preacher_Curl/0.jpg",
+      "/exercises/imported/Preacher_Curl/1.jpg"
+    ],
+    "Preacher_Hammer_Dumbbell_Curl": [
+      "/exercises/imported/Preacher_Hammer_Dumbbell_Curl/0.jpg",
+      "/exercises/imported/Preacher_Hammer_Dumbbell_Curl/1.jpg"
+    ],
+    "Press_Sit-Up": [
+      "/exercises/imported/Press_Sit-Up/0.jpg",
+      "/exercises/imported/Press_Sit-Up/1.jpg"
+    ],
+    "Prone_Manual_Hamstring": [
+      "/exercises/imported/Prone_Manual_Hamstring/0.jpg",
+      "/exercises/imported/Prone_Manual_Hamstring/1.jpg"
+    ],
+    "Prowler_Sprint": [
+      "/exercises/imported/Prowler_Sprint/0.jpg",
+      "/exercises/imported/Prowler_Sprint/1.jpg"
+    ],
+    "Pull_Through": [
+      "/exercises/imported/Pull_Through/0.jpg",
+      "/exercises/imported/Pull_Through/1.jpg"
+    ],
+    "Pullups": [
+      "/exercises/imported/Pullups/0.jpg",
+      "/exercises/imported/Pullups/1.jpg"
+    ],
+    "Push-Up_Wide": [
+      "/exercises/imported/Push-Up_Wide/0.jpg",
+      "/exercises/imported/Push-Up_Wide/1.jpg"
+    ],
+    "Push-Ups_-_Close_Triceps_Position": [
+      "/exercises/imported/Push-Ups_-_Close_Triceps_Position/0.jpg",
+      "/exercises/imported/Push-Ups_-_Close_Triceps_Position/1.jpg"
+    ],
+    "Push-Ups_With_Feet_Elevated": [
+      "/exercises/imported/Push-Ups_With_Feet_Elevated/0.jpg",
+      "/exercises/imported/Push-Ups_With_Feet_Elevated/1.jpg"
+    ],
+    "Push-Ups_With_Feet_On_An_Exercise_Ball": [
+      "/exercises/imported/Push-Ups_With_Feet_On_An_Exercise_Ball/0.jpg",
+      "/exercises/imported/Push-Ups_With_Feet_On_An_Exercise_Ball/1.jpg"
+    ],
+    "Push_Press": [
+      "/exercises/imported/Push_Press/0.jpg",
+      "/exercises/imported/Push_Press/1.jpg"
+    ],
+    "Push_Press_-_Behind_the_Neck": [
+      "/exercises/imported/Push_Press_-_Behind_the_Neck/0.jpg",
+      "/exercises/imported/Push_Press_-_Behind_the_Neck/1.jpg"
+    ],
+    "Push_Up_to_Side_Plank": [
+      "/exercises/imported/Push_Up_to_Side_Plank/0.jpg",
+      "/exercises/imported/Push_Up_to_Side_Plank/1.jpg"
+    ],
+    "Pushups": [
+      "/exercises/imported/Pushups/0.jpg",
+      "/exercises/imported/Pushups/1.jpg"
+    ],
+    "Pushups_Close_and_Wide_Hand_Positions": [
+      "/exercises/imported/Pushups_Close_and_Wide_Hand_Positions/0.jpg",
+      "/exercises/imported/Pushups_Close_and_Wide_Hand_Positions/1.jpg"
+    ],
+    "Pyramid": [
+      "/exercises/imported/Pyramid/0.jpg",
+      "/exercises/imported/Pyramid/1.jpg"
+    ],
+    "Quad_Stretch": [
+      "/exercises/imported/Quad_Stretch/0.jpg",
+      "/exercises/imported/Quad_Stretch/1.jpg"
+    ],
+    "Quadriceps-SMR": [
+      "/exercises/imported/Quadriceps-SMR/0.jpg",
+      "/exercises/imported/Quadriceps-SMR/1.jpg"
+    ],
+    "Quick_Leap": [
+      "/exercises/imported/Quick_Leap/0.jpg",
+      "/exercises/imported/Quick_Leap/1.jpg"
+    ],
+    "Rack_Delivery": [
+      "/exercises/imported/Rack_Delivery/0.jpg",
+      "/exercises/imported/Rack_Delivery/1.jpg"
+    ],
+    "Rack_Pull_with_Bands": [
+      "/exercises/imported/Rack_Pull_with_Bands/0.jpg",
+      "/exercises/imported/Rack_Pull_with_Bands/1.jpg"
+    ],
+    "Rack_Pulls": [
+      "/exercises/imported/Rack_Pulls/0.jpg",
+      "/exercises/imported/Rack_Pulls/1.jpg"
+    ],
+    "Rear_Leg_Raises": [
+      "/exercises/imported/Rear_Leg_Raises/0.jpg",
+      "/exercises/imported/Rear_Leg_Raises/1.jpg"
+    ],
+    "Recumbent_Bike": [
+      "/exercises/imported/Recumbent_Bike/0.jpg",
+      "/exercises/imported/Recumbent_Bike/1.jpg"
+    ],
+    "Return_Push_from_Stance": [
+      "/exercises/imported/Return_Push_from_Stance/0.jpg",
+      "/exercises/imported/Return_Push_from_Stance/1.jpg"
+    ],
+    "Reverse_Band_Bench_Press": [
+      "/exercises/imported/Reverse_Band_Bench_Press/0.jpg",
+      "/exercises/imported/Reverse_Band_Bench_Press/1.jpg"
+    ],
+    "Reverse_Band_Box_Squat": [
+      "/exercises/imported/Reverse_Band_Box_Squat/0.jpg",
+      "/exercises/imported/Reverse_Band_Box_Squat/1.jpg"
+    ],
+    "Reverse_Band_Deadlift": [
+      "/exercises/imported/Reverse_Band_Deadlift/0.jpg",
+      "/exercises/imported/Reverse_Band_Deadlift/1.jpg"
+    ],
+    "Reverse_Band_Power_Squat": [
+      "/exercises/imported/Reverse_Band_Power_Squat/0.jpg",
+      "/exercises/imported/Reverse_Band_Power_Squat/1.jpg"
+    ],
+    "Reverse_Band_Sumo_Deadlift": [
+      "/exercises/imported/Reverse_Band_Sumo_Deadlift/0.jpg",
+      "/exercises/imported/Reverse_Band_Sumo_Deadlift/1.jpg"
+    ],
+    "Reverse_Barbell_Curl": [
+      "/exercises/imported/Reverse_Barbell_Curl/0.jpg",
+      "/exercises/imported/Reverse_Barbell_Curl/1.jpg"
+    ],
+    "Reverse_Barbell_Preacher_Curls": [
+      "/exercises/imported/Reverse_Barbell_Preacher_Curls/0.jpg",
+      "/exercises/imported/Reverse_Barbell_Preacher_Curls/1.jpg"
+    ],
+    "Reverse_Cable_Curl": [
+      "/exercises/imported/Reverse_Cable_Curl/0.jpg",
+      "/exercises/imported/Reverse_Cable_Curl/1.jpg"
+    ],
+    "Reverse_Crunch": [
+      "/exercises/imported/Reverse_Crunch/0.jpg",
+      "/exercises/imported/Reverse_Crunch/1.jpg"
+    ],
+    "Reverse_Flyes": [
+      "/exercises/imported/Reverse_Flyes/0.jpg",
+      "/exercises/imported/Reverse_Flyes/1.jpg"
+    ],
+    "Reverse_Flyes_With_External_Rotation": [
+      "/exercises/imported/Reverse_Flyes_With_External_Rotation/0.jpg",
+      "/exercises/imported/Reverse_Flyes_With_External_Rotation/1.jpg"
+    ],
+    "Reverse_Grip_Bent-Over_Rows": [
+      "/exercises/imported/Reverse_Grip_Bent-Over_Rows/0.jpg",
+      "/exercises/imported/Reverse_Grip_Bent-Over_Rows/1.jpg"
+    ],
+    "Reverse_Grip_Triceps_Pushdown": [
+      "/exercises/imported/Reverse_Grip_Triceps_Pushdown/0.jpg",
+      "/exercises/imported/Reverse_Grip_Triceps_Pushdown/1.jpg"
+    ],
+    "Reverse_Hyperextension": [
+      "/exercises/imported/Reverse_Hyperextension/0.jpg",
+      "/exercises/imported/Reverse_Hyperextension/1.jpg"
+    ],
+    "Reverse_Machine_Flyes": [
+      "/exercises/imported/Reverse_Machine_Flyes/0.jpg",
+      "/exercises/imported/Reverse_Machine_Flyes/1.jpg"
+    ],
+    "Reverse_Plate_Curls": [
+      "/exercises/imported/Reverse_Plate_Curls/0.jpg",
+      "/exercises/imported/Reverse_Plate_Curls/1.jpg"
+    ],
+    "Reverse_Triceps_Bench_Press": [
+      "/exercises/imported/Reverse_Triceps_Bench_Press/0.jpg",
+      "/exercises/imported/Reverse_Triceps_Bench_Press/1.jpg"
+    ],
+    "Rhomboids-SMR": [
+      "/exercises/imported/Rhomboids-SMR/0.jpg",
+      "/exercises/imported/Rhomboids-SMR/1.jpg"
+    ],
+    "Rickshaw_Carry": [
+      "/exercises/imported/Rickshaw_Carry/0.jpg",
+      "/exercises/imported/Rickshaw_Carry/1.jpg"
+    ],
+    "Rickshaw_Deadlift": [
+      "/exercises/imported/Rickshaw_Deadlift/0.jpg",
+      "/exercises/imported/Rickshaw_Deadlift/1.jpg"
+    ],
+    "Ring_Dips": [
+      "/exercises/imported/Ring_Dips/0.jpg",
+      "/exercises/imported/Ring_Dips/1.jpg"
+    ],
+    "Rocket_Jump": [
+      "/exercises/imported/Rocket_Jump/0.jpg",
+      "/exercises/imported/Rocket_Jump/1.jpg"
+    ],
+    "Rocking_Standing_Calf_Raise": [
+      "/exercises/imported/Rocking_Standing_Calf_Raise/0.jpg",
+      "/exercises/imported/Rocking_Standing_Calf_Raise/1.jpg"
+    ],
+    "Rocky_Pull-Ups_Pulldowns": [
+      "/exercises/imported/Rocky_Pull-Ups_Pulldowns/0.jpg",
+      "/exercises/imported/Rocky_Pull-Ups_Pulldowns/1.jpg"
+    ],
+    "Romanian_Deadlift": [
+      "/exercises/imported/Romanian_Deadlift/0.jpg",
+      "/exercises/imported/Romanian_Deadlift/1.jpg"
+    ],
+    "Romanian_Deadlift_from_Deficit": [
+      "/exercises/imported/Romanian_Deadlift_from_Deficit/0.jpg",
+      "/exercises/imported/Romanian_Deadlift_from_Deficit/1.jpg"
+    ],
+    "Rope_Climb": [
+      "/exercises/imported/Rope_Climb/0.jpg",
+      "/exercises/imported/Rope_Climb/1.jpg"
+    ],
+    "Rope_Crunch": [
+      "/exercises/imported/Rope_Crunch/0.jpg",
+      "/exercises/imported/Rope_Crunch/1.jpg"
+    ],
+    "Rope_Jumping": [
+      "/exercises/imported/Rope_Jumping/0.jpg",
+      "/exercises/imported/Rope_Jumping/1.jpg"
+    ],
+    "Rope_Straight-Arm_Pulldown": [
+      "/exercises/imported/Rope_Straight-Arm_Pulldown/0.jpg",
+      "/exercises/imported/Rope_Straight-Arm_Pulldown/1.jpg"
+    ],
+    "Round_The_World_Shoulder_Stretch": [
+      "/exercises/imported/Round_The_World_Shoulder_Stretch/0.jpg",
+      "/exercises/imported/Round_The_World_Shoulder_Stretch/1.jpg"
+    ],
+    "Rowing_Stationary": [
+      "/exercises/imported/Rowing_Stationary/0.jpg",
+      "/exercises/imported/Rowing_Stationary/1.jpg"
+    ],
+    "Runners_Stretch": [
+      "/exercises/imported/Runners_Stretch/0.jpg",
+      "/exercises/imported/Runners_Stretch/1.jpg"
+    ],
+    "Running_Treadmill": [
+      "/exercises/imported/Running_Treadmill/0.jpg",
+      "/exercises/imported/Running_Treadmill/1.jpg"
+    ],
+    "Russian_Twist": [
+      "/exercises/imported/Russian_Twist/0.jpg",
+      "/exercises/imported/Russian_Twist/1.jpg"
+    ],
+    "Sandbag_Load": [
+      "/exercises/imported/Sandbag_Load/0.jpg",
+      "/exercises/imported/Sandbag_Load/1.jpg"
+    ],
+    "Scapular_Pull-Up": [
+      "/exercises/imported/Scapular_Pull-Up/0.jpg",
+      "/exercises/imported/Scapular_Pull-Up/1.jpg"
+    ],
+    "Scissor_Kick": [
+      "/exercises/imported/Scissor_Kick/0.jpg",
+      "/exercises/imported/Scissor_Kick/1.jpg"
+    ],
+    "Scissors_Jump": [
+      "/exercises/imported/Scissors_Jump/0.jpg",
+      "/exercises/imported/Scissors_Jump/1.jpg"
+    ],
+    "Seated_Band_Hamstring_Curl": [
+      "/exercises/imported/Seated_Band_Hamstring_Curl/0.jpg",
+      "/exercises/imported/Seated_Band_Hamstring_Curl/1.jpg"
+    ],
+    "Seated_Barbell_Military_Press": [
+      "/exercises/imported/Seated_Barbell_Military_Press/0.jpg",
+      "/exercises/imported/Seated_Barbell_Military_Press/1.jpg"
+    ],
+    "Seated_Barbell_Twist": [
+      "/exercises/imported/Seated_Barbell_Twist/0.jpg",
+      "/exercises/imported/Seated_Barbell_Twist/1.jpg"
+    ],
+    "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Seated_Bent-Over_Rear_Delt_Raise": [
+      "/exercises/imported/Seated_Bent-Over_Rear_Delt_Raise/0.jpg",
+      "/exercises/imported/Seated_Bent-Over_Rear_Delt_Raise/1.jpg"
+    ],
+    "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Seated_Biceps": [
+      "/exercises/imported/Seated_Biceps/0.jpg",
+      "/exercises/imported/Seated_Biceps/1.jpg"
+    ],
+    "Seated_Cable_Rows": [
+      "/exercises/imported/Seated_Cable_Rows/0.jpg",
+      "/exercises/imported/Seated_Cable_Rows/1.jpg"
+    ],
+    "Seated_Cable_Shoulder_Press": [
+      "/exercises/imported/Seated_Cable_Shoulder_Press/0.jpg",
+      "/exercises/imported/Seated_Cable_Shoulder_Press/1.jpg"
+    ],
+    "Seated_Calf_Raise": [
+      "/exercises/imported/Seated_Calf_Raise/0.jpg",
+      "/exercises/imported/Seated_Calf_Raise/1.jpg"
+    ],
+    "Seated_Calf_Stretch": [
+      "/exercises/imported/Seated_Calf_Stretch/0.jpg",
+      "/exercises/imported/Seated_Calf_Stretch/1.jpg"
+    ],
+    "Seated_Close-Grip_Concentration_Barbell_Curl": [
+      "/exercises/imported/Seated_Close-Grip_Concentration_Barbell_Curl/0.jpg",
+      "/exercises/imported/Seated_Close-Grip_Concentration_Barbell_Curl/1.jpg"
+    ],
+    "Seated_Dumbbell_Curl": [
+      "/exercises/imported/Seated_Dumbbell_Curl/0.jpg",
+      "/exercises/imported/Seated_Dumbbell_Curl/1.jpg"
+    ],
+    "Seated_Dumbbell_Inner_Biceps_Curl": [
+      "/exercises/imported/Seated_Dumbbell_Inner_Biceps_Curl/0.jpg",
+      "/exercises/imported/Seated_Dumbbell_Inner_Biceps_Curl/1.jpg"
+    ],
+    "Seated_Dumbbell_Palms-Down_Wrist_Curl": [
+      "/exercises/imported/Seated_Dumbbell_Palms-Down_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_Dumbbell_Palms-Down_Wrist_Curl/1.jpg"
+    ],
+    "Seated_Dumbbell_Palms-Up_Wrist_Curl": [
+      "/exercises/imported/Seated_Dumbbell_Palms-Up_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_Dumbbell_Palms-Up_Wrist_Curl/1.jpg"
+    ],
+    "Seated_Dumbbell_Press": [
+      "/exercises/imported/Seated_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Seated_Dumbbell_Press/1.jpg"
+    ],
+    "Seated_Flat_Bench_Leg_Pull-In": [
+      "/exercises/imported/Seated_Flat_Bench_Leg_Pull-In/0.jpg",
+      "/exercises/imported/Seated_Flat_Bench_Leg_Pull-In/1.jpg"
+    ],
+    "Seated_Floor_Hamstring_Stretch": [
+      "/exercises/imported/Seated_Floor_Hamstring_Stretch/0.jpg",
+      "/exercises/imported/Seated_Floor_Hamstring_Stretch/1.jpg"
+    ],
+    "Seated_Front_Deltoid": [
+      "/exercises/imported/Seated_Front_Deltoid/0.jpg",
+      "/exercises/imported/Seated_Front_Deltoid/1.jpg"
+    ],
+    "Seated_Glute": [
+      "/exercises/imported/Seated_Glute/0.jpg",
+      "/exercises/imported/Seated_Glute/1.jpg"
+    ],
+    "Seated_Good_Mornings": [
+      "/exercises/imported/Seated_Good_Mornings/0.jpg",
+      "/exercises/imported/Seated_Good_Mornings/1.jpg"
+    ],
+    "Seated_Hamstring": [
+      "/exercises/imported/Seated_Hamstring/0.jpg",
+      "/exercises/imported/Seated_Hamstring/1.jpg"
+    ],
+    "Seated_Hamstring_and_Calf_Stretch": [
+      "/exercises/imported/Seated_Hamstring_and_Calf_Stretch/0.jpg",
+      "/exercises/imported/Seated_Hamstring_and_Calf_Stretch/1.jpg"
+    ],
+    "Seated_Head_Harness_Neck_Resistance": [
+      "/exercises/imported/Seated_Head_Harness_Neck_Resistance/0.jpg",
+      "/exercises/imported/Seated_Head_Harness_Neck_Resistance/1.jpg"
+    ],
+    "Seated_Leg_Curl": [
+      "/exercises/imported/Seated_Leg_Curl/0.jpg",
+      "/exercises/imported/Seated_Leg_Curl/1.jpg"
+    ],
+    "Seated_Leg_Tucks": [
+      "/exercises/imported/Seated_Leg_Tucks/0.jpg",
+      "/exercises/imported/Seated_Leg_Tucks/1.jpg"
+    ],
+    "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl": [
+      "/exercises/imported/Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl/1.jpg"
+    ],
+    "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl": [
+      "/exercises/imported/Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl/1.jpg"
+    ],
+    "Seated_One-arm_Cable_Pulley_Rows": [
+      "/exercises/imported/Seated_One-arm_Cable_Pulley_Rows/0.jpg",
+      "/exercises/imported/Seated_One-arm_Cable_Pulley_Rows/1.jpg"
+    ],
+    "Seated_Overhead_Stretch": [
+      "/exercises/imported/Seated_Overhead_Stretch/0.jpg",
+      "/exercises/imported/Seated_Overhead_Stretch/1.jpg"
+    ],
+    "Seated_Palm-Up_Barbell_Wrist_Curl": [
+      "/exercises/imported/Seated_Palm-Up_Barbell_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_Palm-Up_Barbell_Wrist_Curl/1.jpg"
+    ],
+    "Seated_Palms-Down_Barbell_Wrist_Curl": [
+      "/exercises/imported/Seated_Palms-Down_Barbell_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_Palms-Down_Barbell_Wrist_Curl/1.jpg"
+    ],
+    "Seated_Side_Lateral_Raise": [
+      "/exercises/imported/Seated_Side_Lateral_Raise/0.jpg",
+      "/exercises/imported/Seated_Side_Lateral_Raise/1.jpg"
+    ],
+    "Seated_Triceps_Press": [
+      "/exercises/imported/Seated_Triceps_Press/0.jpg",
+      "/exercises/imported/Seated_Triceps_Press/1.jpg"
+    ],
+    "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl": [
+      "/exercises/imported/Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl/0.jpg",
+      "/exercises/imported/Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl/1.jpg"
+    ],
+    "See-Saw_Press_Alternating_Side_Press": [
+      "/exercises/imported/See-Saw_Press_Alternating_Side_Press/0.jpg",
+      "/exercises/imported/See-Saw_Press_Alternating_Side_Press/1.jpg"
+    ],
+    "Shadow_Boxing": [],
+    "Shotgun_Row": [
+      "/exercises/imported/Shotgun_Row/0.jpg",
+      "/exercises/imported/Shotgun_Row/1.jpg"
+    ],
+    "Shoulder_Circles": [
+      "/exercises/imported/Shoulder_Circles/0.jpg",
+      "/exercises/imported/Shoulder_Circles/1.jpg"
+    ],
+    "Shoulder_Press_-_With_Bands": [
+      "/exercises/imported/Shoulder_Press_-_With_Bands/0.jpg",
+      "/exercises/imported/Shoulder_Press_-_With_Bands/1.jpg"
+    ],
+    "Shoulder_Raise": [
+      "/exercises/imported/Shoulder_Raise/0.jpg",
+      "/exercises/imported/Shoulder_Raise/1.jpg"
+    ],
+    "Shoulder_Stretch": [
+      "/exercises/imported/Shoulder_Stretch/0.jpg",
+      "/exercises/imported/Shoulder_Stretch/1.jpg"
+    ],
+    "Side-Lying_Floor_Stretch": [
+      "/exercises/imported/Side-Lying_Floor_Stretch/0.jpg",
+      "/exercises/imported/Side-Lying_Floor_Stretch/1.jpg"
+    ],
+    "Side_Bridge": [
+      "/exercises/imported/Side_Bridge/0.jpg",
+      "/exercises/imported/Side_Bridge/1.jpg"
+    ],
+    "Side_Hop-Sprint": [
+      "/exercises/imported/Side_Hop-Sprint/0.jpg",
+      "/exercises/imported/Side_Hop-Sprint/1.jpg"
+    ],
+    "Side_Jackknife": [
+      "/exercises/imported/Side_Jackknife/0.jpg",
+      "/exercises/imported/Side_Jackknife/1.jpg"
+    ],
+    "Side_Lateral_Raise": [
+      "/exercises/imported/Side_Lateral_Raise/0.jpg",
+      "/exercises/imported/Side_Lateral_Raise/1.jpg"
+    ],
+    "Side_Laterals_to_Front_Raise": [
+      "/exercises/imported/Side_Laterals_to_Front_Raise/0.jpg",
+      "/exercises/imported/Side_Laterals_to_Front_Raise/1.jpg"
+    ],
+    "Side_Leg_Raises": [
+      "/exercises/imported/Side_Leg_Raises/0.jpg",
+      "/exercises/imported/Side_Leg_Raises/1.jpg"
+    ],
+    "Side_Lying_Groin_Stretch": [
+      "/exercises/imported/Side_Lying_Groin_Stretch/0.jpg",
+      "/exercises/imported/Side_Lying_Groin_Stretch/1.jpg"
+    ],
+    "Side_Neck_Stretch": [
+      "/exercises/imported/Side_Neck_Stretch/0.jpg",
+      "/exercises/imported/Side_Neck_Stretch/1.jpg"
+    ],
+    "Side_Standing_Long_Jump": [
+      "/exercises/imported/Side_Standing_Long_Jump/0.jpg",
+      "/exercises/imported/Side_Standing_Long_Jump/1.jpg"
+    ],
+    "Side_To_Side_Chins": [
+      "/exercises/imported/Side_To_Side_Chins/0.jpg",
+      "/exercises/imported/Side_To_Side_Chins/1.jpg"
+    ],
+    "Side_Wrist_Pull": [
+      "/exercises/imported/Side_Wrist_Pull/0.jpg",
+      "/exercises/imported/Side_Wrist_Pull/1.jpg"
+    ],
+    "Side_to_Side_Box_Shuffle": [
+      "/exercises/imported/Side_to_Side_Box_Shuffle/0.jpg",
+      "/exercises/imported/Side_to_Side_Box_Shuffle/1.jpg"
+    ],
+    "Single-Arm_Cable_Crossover": [
+      "/exercises/imported/Single-Arm_Cable_Crossover/0.jpg",
+      "/exercises/imported/Single-Arm_Cable_Crossover/1.jpg"
+    ],
+    "Single-Arm_Linear_Jammer": [
+      "/exercises/imported/Single-Arm_Linear_Jammer/0.jpg",
+      "/exercises/imported/Single-Arm_Linear_Jammer/1.jpg"
+    ],
+    "Single-Arm_Push-Up": [
+      "/exercises/imported/Single-Arm_Push-Up/0.jpg",
+      "/exercises/imported/Single-Arm_Push-Up/1.jpg"
+    ],
+    "Single-Cone_Sprint_Drill": [
+      "/exercises/imported/Single-Cone_Sprint_Drill/0.jpg",
+      "/exercises/imported/Single-Cone_Sprint_Drill/1.jpg"
+    ],
+    "Single-Leg_High_Box_Squat": [
+      "/exercises/imported/Single-Leg_High_Box_Squat/0.jpg",
+      "/exercises/imported/Single-Leg_High_Box_Squat/1.jpg"
+    ],
+    "Single-Leg_Hop_Progression": [
+      "/exercises/imported/Single-Leg_Hop_Progression/0.jpg",
+      "/exercises/imported/Single-Leg_Hop_Progression/1.jpg"
+    ],
+    "Single-Leg_Lateral_Hop": [
+      "/exercises/imported/Single-Leg_Lateral_Hop/0.jpg",
+      "/exercises/imported/Single-Leg_Lateral_Hop/1.jpg"
+    ],
+    "Single-Leg_Leg_Extension": [
+      "/exercises/imported/Single-Leg_Leg_Extension/0.jpg",
+      "/exercises/imported/Single-Leg_Leg_Extension/1.jpg"
+    ],
+    "Single-Leg_Stride_Jump": [
+      "/exercises/imported/Single-Leg_Stride_Jump/0.jpg",
+      "/exercises/imported/Single-Leg_Stride_Jump/1.jpg"
+    ],
+    "Single_Dumbbell_Raise": [
+      "/exercises/imported/Single_Dumbbell_Raise/0.jpg",
+      "/exercises/imported/Single_Dumbbell_Raise/1.jpg"
+    ],
+    "Single_Leg_Butt_Kick": [
+      "/exercises/imported/Single_Leg_Butt_Kick/0.jpg",
+      "/exercises/imported/Single_Leg_Butt_Kick/1.jpg"
+    ],
+    "Single_Leg_Glute_Bridge": [
+      "/exercises/imported/Single_Leg_Glute_Bridge/0.jpg",
+      "/exercises/imported/Single_Leg_Glute_Bridge/1.jpg"
+    ],
+    "Single_Leg_Push-off": [
+      "/exercises/imported/Single_Leg_Push-off/0.jpg",
+      "/exercises/imported/Single_Leg_Push-off/1.jpg"
+    ],
+    "Sit-Up": [
+      "/exercises/imported/Sit-Up/0.jpg",
+      "/exercises/imported/Sit-Up/1.jpg"
+    ],
+    "Sit_Squats": [
+      "/exercises/imported/Sit_Squats/0.jpg",
+      "/exercises/imported/Sit_Squats/1.jpg"
+    ],
+    "Skating": [
+      "/exercises/imported/Skating/0.jpg",
+      "/exercises/imported/Skating/1.jpg"
+    ],
+    "Sled_Drag_-_Harness": [
+      "/exercises/imported/Sled_Drag_-_Harness/0.jpg",
+      "/exercises/imported/Sled_Drag_-_Harness/1.jpg"
+    ],
+    "Sled_Overhead_Backward_Walk": [
+      "/exercises/imported/Sled_Overhead_Backward_Walk/0.jpg",
+      "/exercises/imported/Sled_Overhead_Backward_Walk/1.jpg"
+    ],
+    "Sled_Overhead_Triceps_Extension": [
+      "/exercises/imported/Sled_Overhead_Triceps_Extension/0.jpg",
+      "/exercises/imported/Sled_Overhead_Triceps_Extension/1.jpg"
+    ],
+    "Sled_Push": [
+      "/exercises/imported/Sled_Push/0.jpg",
+      "/exercises/imported/Sled_Push/1.jpg"
+    ],
+    "Sled_Reverse_Flye": [
+      "/exercises/imported/Sled_Reverse_Flye/0.jpg",
+      "/exercises/imported/Sled_Reverse_Flye/1.jpg"
+    ],
+    "Sled_Row": [
+      "/exercises/imported/Sled_Row/0.jpg",
+      "/exercises/imported/Sled_Row/1.jpg"
+    ],
+    "Sledgehammer_Swings": [
+      "/exercises/imported/Sledgehammer_Swings/0.jpg",
+      "/exercises/imported/Sledgehammer_Swings/1.jpg"
+    ],
+    "Smith_Incline_Shoulder_Raise": [
+      "/exercises/imported/Smith_Incline_Shoulder_Raise/0.jpg",
+      "/exercises/imported/Smith_Incline_Shoulder_Raise/1.jpg"
+    ],
+    "Smith_Machine_Behind_the_Back_Shrug": [
+      "/exercises/imported/Smith_Machine_Behind_the_Back_Shrug/0.jpg",
+      "/exercises/imported/Smith_Machine_Behind_the_Back_Shrug/1.jpg"
+    ],
+    "Smith_Machine_Bench_Press": [
+      "/exercises/imported/Smith_Machine_Bench_Press/0.jpg",
+      "/exercises/imported/Smith_Machine_Bench_Press/1.jpg"
+    ],
+    "Smith_Machine_Bent_Over_Row": [
+      "/exercises/imported/Smith_Machine_Bent_Over_Row/0.jpg",
+      "/exercises/imported/Smith_Machine_Bent_Over_Row/1.jpg"
+    ],
+    "Smith_Machine_Calf_Raise": [
+      "/exercises/imported/Smith_Machine_Calf_Raise/0.jpg",
+      "/exercises/imported/Smith_Machine_Calf_Raise/1.jpg"
+    ],
+    "Smith_Machine_Close-Grip_Bench_Press": [
+      "/exercises/imported/Smith_Machine_Close-Grip_Bench_Press/0.jpg",
+      "/exercises/imported/Smith_Machine_Close-Grip_Bench_Press/1.jpg"
+    ],
+    "Smith_Machine_Decline_Press": [
+      "/exercises/imported/Smith_Machine_Decline_Press/0.jpg",
+      "/exercises/imported/Smith_Machine_Decline_Press/1.jpg"
+    ],
+    "Smith_Machine_Hang_Power_Clean": [
+      "/exercises/imported/Smith_Machine_Hang_Power_Clean/0.jpg",
+      "/exercises/imported/Smith_Machine_Hang_Power_Clean/1.jpg"
+    ],
+    "Smith_Machine_Hip_Raise": [
+      "/exercises/imported/Smith_Machine_Hip_Raise/0.jpg",
+      "/exercises/imported/Smith_Machine_Hip_Raise/1.jpg"
+    ],
+    "Smith_Machine_Incline_Bench_Press": [
+      "/exercises/imported/Smith_Machine_Incline_Bench_Press/0.jpg",
+      "/exercises/imported/Smith_Machine_Incline_Bench_Press/1.jpg"
+    ],
+    "Smith_Machine_Leg_Press": [
+      "/exercises/imported/Smith_Machine_Leg_Press/0.jpg",
+      "/exercises/imported/Smith_Machine_Leg_Press/1.jpg"
+    ],
+    "Smith_Machine_One-Arm_Upright_Row": [
+      "/exercises/imported/Smith_Machine_One-Arm_Upright_Row/0.jpg",
+      "/exercises/imported/Smith_Machine_One-Arm_Upright_Row/1.jpg"
+    ],
+    "Smith_Machine_Overhead_Shoulder_Press": [
+      "/exercises/imported/Smith_Machine_Overhead_Shoulder_Press/0.jpg",
+      "/exercises/imported/Smith_Machine_Overhead_Shoulder_Press/1.jpg"
+    ],
+    "Smith_Machine_Pistol_Squat": [
+      "/exercises/imported/Smith_Machine_Pistol_Squat/0.jpg",
+      "/exercises/imported/Smith_Machine_Pistol_Squat/1.jpg"
+    ],
+    "Smith_Machine_Reverse_Calf_Raises": [
+      "/exercises/imported/Smith_Machine_Reverse_Calf_Raises/0.jpg",
+      "/exercises/imported/Smith_Machine_Reverse_Calf_Raises/1.jpg"
+    ],
+    "Smith_Machine_Squat": [
+      "/exercises/imported/Smith_Machine_Squat/0.jpg",
+      "/exercises/imported/Smith_Machine_Squat/1.jpg"
+    ],
+    "Smith_Machine_Stiff-Legged_Deadlift": [
+      "/exercises/imported/Smith_Machine_Stiff-Legged_Deadlift/0.jpg",
+      "/exercises/imported/Smith_Machine_Stiff-Legged_Deadlift/1.jpg"
+    ],
+    "Smith_Machine_Upright_Row": [
+      "/exercises/imported/Smith_Machine_Upright_Row/0.jpg",
+      "/exercises/imported/Smith_Machine_Upright_Row/1.jpg"
+    ],
+    "Smith_Single-Leg_Split_Squat": [
+      "/exercises/imported/Smith_Single-Leg_Split_Squat/0.jpg",
+      "/exercises/imported/Smith_Single-Leg_Split_Squat/1.jpg"
+    ],
+    "Snatch": [
+      "/exercises/imported/Snatch/0.jpg",
+      "/exercises/imported/Snatch/1.jpg"
+    ],
+    "Snatch_Balance": [
+      "/exercises/imported/Snatch_Balance/0.jpg",
+      "/exercises/imported/Snatch_Balance/1.jpg"
+    ],
+    "Snatch_Deadlift": [
+      "/exercises/imported/Snatch_Deadlift/0.jpg",
+      "/exercises/imported/Snatch_Deadlift/1.jpg"
+    ],
+    "Snatch_Pull": [
+      "/exercises/imported/Snatch_Pull/0.jpg",
+      "/exercises/imported/Snatch_Pull/1.jpg"
+    ],
+    "Snatch_Shrug": [
+      "/exercises/imported/Snatch_Shrug/0.jpg",
+      "/exercises/imported/Snatch_Shrug/1.jpg"
+    ],
+    "Snatch_from_Blocks": [
+      "/exercises/imported/Snatch_from_Blocks/0.jpg",
+      "/exercises/imported/Snatch_from_Blocks/1.jpg"
+    ],
+    "Speed_Band_Overhead_Triceps": [
+      "/exercises/imported/Speed_Band_Overhead_Triceps/0.jpg",
+      "/exercises/imported/Speed_Band_Overhead_Triceps/1.jpg"
+    ],
+    "Speed_Box_Squat": [
+      "/exercises/imported/Speed_Box_Squat/0.jpg",
+      "/exercises/imported/Speed_Box_Squat/1.jpg"
+    ],
+    "Speed_Squats": [
+      "/exercises/imported/Speed_Squats/0.jpg",
+      "/exercises/imported/Speed_Squats/1.jpg"
+    ],
+    "Spell_Caster": [
+      "/exercises/imported/Spell_Caster/0.jpg",
+      "/exercises/imported/Spell_Caster/1.jpg"
+    ],
+    "Spider_Crawl": [
+      "/exercises/imported/Spider_Crawl/0.jpg",
+      "/exercises/imported/Spider_Crawl/1.jpg"
+    ],
+    "Spider_Curl": [
+      "/exercises/imported/Spider_Curl/0.jpg",
+      "/exercises/imported/Spider_Curl/1.jpg"
+    ],
+    "Spinal_Stretch": [
+      "/exercises/imported/Spinal_Stretch/0.jpg",
+      "/exercises/imported/Spinal_Stretch/1.jpg"
+    ],
+    "Split_Clean": [
+      "/exercises/imported/Split_Clean/0.jpg",
+      "/exercises/imported/Split_Clean/1.jpg"
+    ],
+    "Split_Jerk": [
+      "/exercises/imported/Split_Jerk/0.jpg",
+      "/exercises/imported/Split_Jerk/1.jpg"
+    ],
+    "Split_Jump": [
+      "/exercises/imported/Split_Jump/0.jpg",
+      "/exercises/imported/Split_Jump/1.jpg"
+    ],
+    "Split_Snatch": [
+      "/exercises/imported/Split_Snatch/0.jpg",
+      "/exercises/imported/Split_Snatch/1.jpg"
+    ],
+    "Split_Squat_with_Dumbbells": [
+      "/exercises/imported/Split_Squat_with_Dumbbells/0.jpg",
+      "/exercises/imported/Split_Squat_with_Dumbbells/1.jpg"
+    ],
+    "Split_Squats": [
+      "/exercises/imported/Split_Squats/0.jpg",
+      "/exercises/imported/Split_Squats/1.jpg"
+    ],
+    "Squat_Jerk": [
+      "/exercises/imported/Squat_Jerk/0.jpg",
+      "/exercises/imported/Squat_Jerk/1.jpg"
+    ],
+    "Squat_with_Bands": [
+      "/exercises/imported/Squat_with_Bands/0.jpg",
+      "/exercises/imported/Squat_with_Bands/1.jpg"
+    ],
+    "Squat_with_Chains": [
+      "/exercises/imported/Squat_with_Chains/0.jpg",
+      "/exercises/imported/Squat_with_Chains/1.jpg"
+    ],
+    "Squat_with_Plate_Movers": [
+      "/exercises/imported/Squat_with_Plate_Movers/0.jpg",
+      "/exercises/imported/Squat_with_Plate_Movers/1.jpg"
+    ],
+    "Squats_-_With_Bands": [
+      "/exercises/imported/Squats_-_With_Bands/0.jpg",
+      "/exercises/imported/Squats_-_With_Bands/1.jpg"
+    ],
+    "Stairmaster": [
+      "/exercises/imported/Stairmaster/0.jpg",
+      "/exercises/imported/Stairmaster/1.jpg"
+    ],
+    "Standing_Alternating_Dumbbell_Press": [
+      "/exercises/imported/Standing_Alternating_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Standing_Alternating_Dumbbell_Press/1.jpg"
+    ],
+    "Standing_Barbell_Calf_Raise": [
+      "/exercises/imported/Standing_Barbell_Calf_Raise/0.jpg",
+      "/exercises/imported/Standing_Barbell_Calf_Raise/1.jpg"
+    ],
+    "Standing_Barbell_Press_Behind_Neck": [
+      "/exercises/imported/Standing_Barbell_Press_Behind_Neck/0.jpg",
+      "/exercises/imported/Standing_Barbell_Press_Behind_Neck/1.jpg"
+    ],
+    "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Biceps_Cable_Curl": [
+      "/exercises/imported/Standing_Biceps_Cable_Curl/0.jpg",
+      "/exercises/imported/Standing_Biceps_Cable_Curl/1.jpg"
+    ],
+    "Standing_Biceps_Stretch": [
+      "/exercises/imported/Standing_Biceps_Stretch/0.jpg",
+      "/exercises/imported/Standing_Biceps_Stretch/1.jpg"
+    ],
+    "Standing_Bradford_Press": [
+      "/exercises/imported/Standing_Bradford_Press/0.jpg",
+      "/exercises/imported/Standing_Bradford_Press/1.jpg"
+    ],
+    "Standing_Cable_Chest_Press": [
+      "/exercises/imported/Standing_Cable_Chest_Press/0.jpg",
+      "/exercises/imported/Standing_Cable_Chest_Press/1.jpg"
+    ],
+    "Standing_Cable_Lift": [
+      "/exercises/imported/Standing_Cable_Lift/0.jpg",
+      "/exercises/imported/Standing_Cable_Lift/1.jpg"
+    ],
+    "Standing_Cable_Wood_Chop": [
+      "/exercises/imported/Standing_Cable_Wood_Chop/0.jpg",
+      "/exercises/imported/Standing_Cable_Wood_Chop/1.jpg"
+    ],
+    "Standing_Calf_Raises": [
+      "/exercises/imported/Standing_Calf_Raises/0.jpg",
+      "/exercises/imported/Standing_Calf_Raises/1.jpg"
+    ],
+    "Standing_Concentration_Curl": [
+      "/exercises/imported/Standing_Concentration_Curl/0.jpg",
+      "/exercises/imported/Standing_Concentration_Curl/1.jpg"
+    ],
+    "Standing_Dumbbell_Calf_Raise": [
+      "/exercises/imported/Standing_Dumbbell_Calf_Raise/0.jpg",
+      "/exercises/imported/Standing_Dumbbell_Calf_Raise/1.jpg"
+    ],
+    "Standing_Dumbbell_Press": [
+      "/exercises/imported/Standing_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Standing_Dumbbell_Press/1.jpg"
+    ],
+    "Standing_Dumbbell_Reverse_Curl": [
+      "/exercises/imported/Standing_Dumbbell_Reverse_Curl/0.jpg",
+      "/exercises/imported/Standing_Dumbbell_Reverse_Curl/1.jpg"
+    ],
+    "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head": [
+      "/exercises/imported/Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/0.jpg",
+      "/exercises/imported/Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/1.jpg"
+    ],
+    "Standing_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Standing_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Dumbbell_Upright_Row": [
+      "/exercises/imported/Standing_Dumbbell_Upright_Row/0.jpg",
+      "/exercises/imported/Standing_Dumbbell_Upright_Row/1.jpg"
+    ],
+    "Standing_Elevated_Quad_Stretch": [
+      "/exercises/imported/Standing_Elevated_Quad_Stretch/0.jpg",
+      "/exercises/imported/Standing_Elevated_Quad_Stretch/1.jpg"
+    ],
+    "Standing_Front_Barbell_Raise_Over_Head": [
+      "/exercises/imported/Standing_Front_Barbell_Raise_Over_Head/0.jpg",
+      "/exercises/imported/Standing_Front_Barbell_Raise_Over_Head/1.jpg"
+    ],
+    "Standing_Gastrocnemius_Calf_Stretch": [
+      "/exercises/imported/Standing_Gastrocnemius_Calf_Stretch/0.jpg",
+      "/exercises/imported/Standing_Gastrocnemius_Calf_Stretch/1.jpg"
+    ],
+    "Standing_Hamstring_and_Calf_Stretch": [
+      "/exercises/imported/Standing_Hamstring_and_Calf_Stretch/0.jpg",
+      "/exercises/imported/Standing_Hamstring_and_Calf_Stretch/1.jpg"
+    ],
+    "Standing_Hip_Circles": [
+      "/exercises/imported/Standing_Hip_Circles/0.jpg",
+      "/exercises/imported/Standing_Hip_Circles/1.jpg"
+    ],
+    "Standing_Hip_Flexors": [
+      "/exercises/imported/Standing_Hip_Flexors/0.jpg",
+      "/exercises/imported/Standing_Hip_Flexors/1.jpg"
+    ],
+    "Standing_Inner-Biceps_Curl": [
+      "/exercises/imported/Standing_Inner-Biceps_Curl/0.jpg",
+      "/exercises/imported/Standing_Inner-Biceps_Curl/1.jpg"
+    ],
+    "Standing_Lateral_Stretch": [
+      "/exercises/imported/Standing_Lateral_Stretch/0.jpg",
+      "/exercises/imported/Standing_Lateral_Stretch/1.jpg"
+    ],
+    "Standing_Leg_Curl": [
+      "/exercises/imported/Standing_Leg_Curl/0.jpg",
+      "/exercises/imported/Standing_Leg_Curl/1.jpg"
+    ],
+    "Standing_Long_Jump": [
+      "/exercises/imported/Standing_Long_Jump/0.jpg",
+      "/exercises/imported/Standing_Long_Jump/1.jpg"
+    ],
+    "Standing_Low-Pulley_Deltoid_Raise": [
+      "/exercises/imported/Standing_Low-Pulley_Deltoid_Raise/0.jpg",
+      "/exercises/imported/Standing_Low-Pulley_Deltoid_Raise/1.jpg"
+    ],
+    "Standing_Low-Pulley_One-Arm_Triceps_Extension": [
+      "/exercises/imported/Standing_Low-Pulley_One-Arm_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_Low-Pulley_One-Arm_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Military_Press": [
+      "/exercises/imported/Standing_Military_Press/0.jpg",
+      "/exercises/imported/Standing_Military_Press/1.jpg"
+    ],
+    "Standing_Olympic_Plate_Hand_Squeeze": [
+      "/exercises/imported/Standing_Olympic_Plate_Hand_Squeeze/0.jpg",
+      "/exercises/imported/Standing_Olympic_Plate_Hand_Squeeze/1.jpg"
+    ],
+    "Standing_One-Arm_Cable_Curl": [
+      "/exercises/imported/Standing_One-Arm_Cable_Curl/0.jpg",
+      "/exercises/imported/Standing_One-Arm_Cable_Curl/1.jpg"
+    ],
+    "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench": [
+      "/exercises/imported/Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/0.jpg",
+      "/exercises/imported/Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/1.jpg"
+    ],
+    "Standing_One-Arm_Dumbbell_Triceps_Extension": [
+      "/exercises/imported/Standing_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Overhead_Barbell_Triceps_Extension": [
+      "/exercises/imported/Standing_Overhead_Barbell_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_Overhead_Barbell_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Palm-In_One-Arm_Dumbbell_Press": [
+      "/exercises/imported/Standing_Palm-In_One-Arm_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Standing_Palm-In_One-Arm_Dumbbell_Press/1.jpg"
+    ],
+    "Standing_Palms-In_Dumbbell_Press": [
+      "/exercises/imported/Standing_Palms-In_Dumbbell_Press/0.jpg",
+      "/exercises/imported/Standing_Palms-In_Dumbbell_Press/1.jpg"
+    ],
+    "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl": [
+      "/exercises/imported/Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/0.jpg",
+      "/exercises/imported/Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/1.jpg"
+    ],
+    "Standing_Pelvic_Tilt": [
+      "/exercises/imported/Standing_Pelvic_Tilt/0.jpg",
+      "/exercises/imported/Standing_Pelvic_Tilt/1.jpg"
+    ],
+    "Standing_Rope_Crunch": [
+      "/exercises/imported/Standing_Rope_Crunch/0.jpg",
+      "/exercises/imported/Standing_Rope_Crunch/1.jpg"
+    ],
+    "Standing_Soleus_And_Achilles_Stretch": [
+      "/exercises/imported/Standing_Soleus_And_Achilles_Stretch/0.jpg",
+      "/exercises/imported/Standing_Soleus_And_Achilles_Stretch/1.jpg"
+    ],
+    "Standing_Toe_Touches": [
+      "/exercises/imported/Standing_Toe_Touches/0.jpg",
+      "/exercises/imported/Standing_Toe_Touches/1.jpg"
+    ],
+    "Standing_Towel_Triceps_Extension": [
+      "/exercises/imported/Standing_Towel_Triceps_Extension/0.jpg",
+      "/exercises/imported/Standing_Towel_Triceps_Extension/1.jpg"
+    ],
+    "Standing_Two-Arm_Overhead_Throw": [
+      "/exercises/imported/Standing_Two-Arm_Overhead_Throw/0.jpg",
+      "/exercises/imported/Standing_Two-Arm_Overhead_Throw/1.jpg"
+    ],
+    "Star_Jump": [
+      "/exercises/imported/Star_Jump/0.jpg",
+      "/exercises/imported/Star_Jump/1.jpg"
+    ],
+    "Step-up_with_Knee_Raise": [
+      "/exercises/imported/Step-up_with_Knee_Raise/0.jpg",
+      "/exercises/imported/Step-up_with_Knee_Raise/1.jpg"
+    ],
+    "Step_Mill": [
+      "/exercises/imported/Step_Mill/0.jpg",
+      "/exercises/imported/Step_Mill/1.jpg"
+    ],
+    "Stiff-Legged_Barbell_Deadlift": [
+      "/exercises/imported/Stiff-Legged_Barbell_Deadlift/0.jpg",
+      "/exercises/imported/Stiff-Legged_Barbell_Deadlift/1.jpg"
+    ],
+    "Stiff-Legged_Dumbbell_Deadlift": [
+      "/exercises/imported/Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+      "/exercises/imported/Stiff-Legged_Dumbbell_Deadlift/1.jpg"
+    ],
+    "Stiff_Leg_Barbell_Good_Morning": [
+      "/exercises/imported/Stiff_Leg_Barbell_Good_Morning/0.jpg",
+      "/exercises/imported/Stiff_Leg_Barbell_Good_Morning/1.jpg"
+    ],
+    "Stomach_Vacuum": [
+      "/exercises/imported/Stomach_Vacuum/0.jpg",
+      "/exercises/imported/Stomach_Vacuum/1.jpg"
+    ],
+    "Straight-Arm_Dumbbell_Pullover": [
+      "/exercises/imported/Straight-Arm_Dumbbell_Pullover/0.jpg",
+      "/exercises/imported/Straight-Arm_Dumbbell_Pullover/1.jpg"
+    ],
+    "Straight-Arm_Pulldown": [
+      "/exercises/imported/Straight-Arm_Pulldown/0.jpg",
+      "/exercises/imported/Straight-Arm_Pulldown/1.jpg"
+    ],
+    "Straight_Bar_Bench_Mid_Rows": [
+      "/exercises/imported/Straight_Bar_Bench_Mid_Rows/0.jpg",
+      "/exercises/imported/Straight_Bar_Bench_Mid_Rows/1.jpg"
+    ],
+    "Straight_Raises_on_Incline_Bench": [
+      "/exercises/imported/Straight_Raises_on_Incline_Bench/0.jpg",
+      "/exercises/imported/Straight_Raises_on_Incline_Bench/1.jpg"
+    ],
+    "Stride_Jump_Crossover": [
+      "/exercises/imported/Stride_Jump_Crossover/0.jpg",
+      "/exercises/imported/Stride_Jump_Crossover/1.jpg"
+    ],
+    "Sumo_Deadlift": [
+      "/exercises/imported/Sumo_Deadlift/0.jpg",
+      "/exercises/imported/Sumo_Deadlift/1.jpg"
+    ],
+    "Sumo_Deadlift_with_Bands": [
+      "/exercises/imported/Sumo_Deadlift_with_Bands/0.jpg",
+      "/exercises/imported/Sumo_Deadlift_with_Bands/1.jpg"
+    ],
+    "Sumo_Deadlift_with_Chains": [
+      "/exercises/imported/Sumo_Deadlift_with_Chains/0.jpg",
+      "/exercises/imported/Sumo_Deadlift_with_Chains/1.jpg"
+    ],
+    "Superman": [
+      "/exercises/imported/Superman/0.jpg",
+      "/exercises/imported/Superman/1.jpg"
+    ],
+    "Supine_Chest_Throw": [
+      "/exercises/imported/Supine_Chest_Throw/0.jpg",
+      "/exercises/imported/Supine_Chest_Throw/1.jpg"
+    ],
+    "Supine_One-Arm_Overhead_Throw": [
+      "/exercises/imported/Supine_One-Arm_Overhead_Throw/0.jpg",
+      "/exercises/imported/Supine_One-Arm_Overhead_Throw/1.jpg"
+    ],
+    "Supine_Two-Arm_Overhead_Throw": [
+      "/exercises/imported/Supine_Two-Arm_Overhead_Throw/0.jpg",
+      "/exercises/imported/Supine_Two-Arm_Overhead_Throw/1.jpg"
+    ],
+    "Suspended_Fallout": [
+      "/exercises/imported/Suspended_Fallout/0.jpg",
+      "/exercises/imported/Suspended_Fallout/1.jpg"
+    ],
+    "Suspended_Push-Up": [
+      "/exercises/imported/Suspended_Push-Up/0.jpg",
+      "/exercises/imported/Suspended_Push-Up/1.jpg"
+    ],
+    "Suspended_Reverse_Crunch": [
+      "/exercises/imported/Suspended_Reverse_Crunch/0.jpg",
+      "/exercises/imported/Suspended_Reverse_Crunch/1.jpg"
+    ],
+    "Suspended_Row": [
+      "/exercises/imported/Suspended_Row/0.jpg",
+      "/exercises/imported/Suspended_Row/1.jpg"
+    ],
+    "Suspended_Split_Squat": [
+      "/exercises/imported/Suspended_Split_Squat/0.jpg",
+      "/exercises/imported/Suspended_Split_Squat/1.jpg"
+    ],
+    "Svend_Press": [
+      "/exercises/imported/Svend_Press/0.jpg",
+      "/exercises/imported/Svend_Press/1.jpg"
+    ],
+    "T-Bar_Row_with_Handle": [
+      "/exercises/imported/T-Bar_Row_with_Handle/0.jpg",
+      "/exercises/imported/T-Bar_Row_with_Handle/1.jpg"
+    ],
+    "Tate_Press": [
+      "/exercises/imported/Tate_Press/0.jpg",
+      "/exercises/imported/Tate_Press/1.jpg"
+    ],
+    "The_Straddle": [
+      "/exercises/imported/The_Straddle/0.jpg",
+      "/exercises/imported/The_Straddle/1.jpg"
+    ],
+    "Thigh_Abductor": [
+      "/exercises/imported/Thigh_Abductor/0.jpg",
+      "/exercises/imported/Thigh_Abductor/1.jpg"
+    ],
+    "Thigh_Adductor": [
+      "/exercises/imported/Thigh_Adductor/0.jpg",
+      "/exercises/imported/Thigh_Adductor/1.jpg"
+    ],
+    "Tire_Flip": [
+      "/exercises/imported/Tire_Flip/0.jpg",
+      "/exercises/imported/Tire_Flip/1.jpg"
+    ],
+    "Toe_Touchers": [
+      "/exercises/imported/Toe_Touchers/0.jpg",
+      "/exercises/imported/Toe_Touchers/1.jpg"
+    ],
+    "Torso_Rotation": [
+      "/exercises/imported/Torso_Rotation/0.jpg",
+      "/exercises/imported/Torso_Rotation/1.jpg"
+    ],
+    "Trail_Running_Walking": [
+      "/exercises/imported/Trail_Running_Walking/0.jpg",
+      "/exercises/imported/Trail_Running_Walking/1.jpg"
+    ],
+    "Trap_Bar_Deadlift": [
+      "/exercises/imported/Trap_Bar_Deadlift/0.jpg",
+      "/exercises/imported/Trap_Bar_Deadlift/1.jpg"
+    ],
+    "Tricep_Dumbbell_Kickback": [
+      "/exercises/imported/Tricep_Dumbbell_Kickback/0.jpg",
+      "/exercises/imported/Tricep_Dumbbell_Kickback/1.jpg"
+    ],
+    "Tricep_Side_Stretch": [
+      "/exercises/imported/Tricep_Side_Stretch/0.jpg",
+      "/exercises/imported/Tricep_Side_Stretch/1.jpg"
+    ],
+    "Triceps_Overhead_Extension_with_Rope": [
+      "/exercises/imported/Triceps_Overhead_Extension_with_Rope/0.jpg",
+      "/exercises/imported/Triceps_Overhead_Extension_with_Rope/1.jpg"
+    ],
+    "Triceps_Pushdown": [
+      "/exercises/imported/Triceps_Pushdown/0.jpg",
+      "/exercises/imported/Triceps_Pushdown/1.jpg"
+    ],
+    "Triceps_Pushdown_-_Rope_Attachment": [
+      "/exercises/imported/Triceps_Pushdown_-_Rope_Attachment/0.jpg",
+      "/exercises/imported/Triceps_Pushdown_-_Rope_Attachment/1.jpg"
+    ],
+    "Triceps_Pushdown_-_V-Bar_Attachment": [
+      "/exercises/imported/Triceps_Pushdown_-_V-Bar_Attachment/0.jpg",
+      "/exercises/imported/Triceps_Pushdown_-_V-Bar_Attachment/1.jpg"
+    ],
+    "Triceps_Stretch": [
+      "/exercises/imported/Triceps_Stretch/0.jpg",
+      "/exercises/imported/Triceps_Stretch/1.jpg"
+    ],
+    "Tuck_Crunch": [
+      "/exercises/imported/Tuck_Crunch/0.jpg",
+      "/exercises/imported/Tuck_Crunch/1.jpg"
+    ],
+    "Two-Arm_Dumbbell_Preacher_Curl": [
+      "/exercises/imported/Two-Arm_Dumbbell_Preacher_Curl/0.jpg",
+      "/exercises/imported/Two-Arm_Dumbbell_Preacher_Curl/1.jpg"
+    ],
+    "Two-Arm_Kettlebell_Clean": [
+      "/exercises/imported/Two-Arm_Kettlebell_Clean/0.jpg",
+      "/exercises/imported/Two-Arm_Kettlebell_Clean/1.jpg"
+    ],
+    "Two-Arm_Kettlebell_Jerk": [
+      "/exercises/imported/Two-Arm_Kettlebell_Jerk/0.jpg",
+      "/exercises/imported/Two-Arm_Kettlebell_Jerk/1.jpg"
+    ],
+    "Two-Arm_Kettlebell_Military_Press": [
+      "/exercises/imported/Two-Arm_Kettlebell_Military_Press/0.jpg",
+      "/exercises/imported/Two-Arm_Kettlebell_Military_Press/1.jpg"
+    ],
+    "Two-Arm_Kettlebell_Row": [
+      "/exercises/imported/Two-Arm_Kettlebell_Row/0.jpg",
+      "/exercises/imported/Two-Arm_Kettlebell_Row/1.jpg"
+    ],
+    "Underhand_Cable_Pulldowns": [
+      "/exercises/imported/Underhand_Cable_Pulldowns/0.jpg",
+      "/exercises/imported/Underhand_Cable_Pulldowns/1.jpg"
+    ],
+    "Upper_Back-Leg_Grab": [
+      "/exercises/imported/Upper_Back-Leg_Grab/0.jpg",
+      "/exercises/imported/Upper_Back-Leg_Grab/1.jpg"
+    ],
+    "Upper_Back_Stretch": [
+      "/exercises/imported/Upper_Back_Stretch/0.jpg",
+      "/exercises/imported/Upper_Back_Stretch/1.jpg"
+    ],
+    "Upright_Barbell_Row": [
+      "/exercises/imported/Upright_Barbell_Row/0.jpg",
+      "/exercises/imported/Upright_Barbell_Row/1.jpg"
+    ],
+    "Upright_Cable_Row": [
+      "/exercises/imported/Upright_Cable_Row/0.jpg",
+      "/exercises/imported/Upright_Cable_Row/1.jpg"
+    ],
+    "Upright_Row_-_With_Bands": [
+      "/exercises/imported/Upright_Row_-_With_Bands/0.jpg",
+      "/exercises/imported/Upright_Row_-_With_Bands/1.jpg"
+    ],
+    "Upward_Stretch": [
+      "/exercises/imported/Upward_Stretch/0.jpg",
+      "/exercises/imported/Upward_Stretch/1.jpg"
+    ],
+    "V-Bar_Pulldown": [
+      "/exercises/imported/V-Bar_Pulldown/0.jpg",
+      "/exercises/imported/V-Bar_Pulldown/1.jpg"
+    ],
+    "V-Bar_Pullup": [
+      "/exercises/imported/V-Bar_Pullup/0.jpg",
+      "/exercises/imported/V-Bar_Pullup/1.jpg"
+    ],
+    "Vertical_Swing": [
+      "/exercises/imported/Vertical_Swing/0.jpg",
+      "/exercises/imported/Vertical_Swing/1.jpg"
+    ],
+    "Walking_Treadmill": [
+      "/exercises/imported/Walking_Treadmill/0.jpg",
+      "/exercises/imported/Walking_Treadmill/1.jpg"
+    ],
+    "Weighted_Ball_Hyperextension": [
+      "/exercises/imported/Weighted_Ball_Hyperextension/0.jpg",
+      "/exercises/imported/Weighted_Ball_Hyperextension/1.jpg"
+    ],
+    "Weighted_Ball_Side_Bend": [
+      "/exercises/imported/Weighted_Ball_Side_Bend/0.jpg",
+      "/exercises/imported/Weighted_Ball_Side_Bend/1.jpg"
+    ],
+    "Weighted_Bench_Dip": [
+      "/exercises/imported/Weighted_Bench_Dip/0.jpg",
+      "/exercises/imported/Weighted_Bench_Dip/1.jpg"
+    ],
+    "Weighted_Crunches": [
+      "/exercises/imported/Weighted_Crunches/0.jpg",
+      "/exercises/imported/Weighted_Crunches/1.jpg"
+    ],
+    "Weighted_Jump_Squat": [
+      "/exercises/imported/Weighted_Jump_Squat/0.jpg",
+      "/exercises/imported/Weighted_Jump_Squat/1.jpg"
+    ],
+    "Weighted_Pull_Ups": [
+      "/exercises/imported/Weighted_Pull_Ups/0.jpg",
+      "/exercises/imported/Weighted_Pull_Ups/1.jpg"
+    ],
+    "Weighted_Sissy_Squat": [
+      "/exercises/imported/Weighted_Sissy_Squat/0.jpg",
+      "/exercises/imported/Weighted_Sissy_Squat/1.jpg"
+    ],
+    "Weighted_Sit-Ups_-_With_Bands": [
+      "/exercises/imported/Weighted_Sit-Ups_-_With_Bands/0.jpg",
+      "/exercises/imported/Weighted_Sit-Ups_-_With_Bands/1.jpg"
+    ],
+    "Weighted_Squat": [
+      "/exercises/imported/Weighted_Squat/0.jpg",
+      "/exercises/imported/Weighted_Squat/1.jpg"
+    ],
+    "Wide-Grip_Barbell_Bench_Press": [
+      "/exercises/imported/Wide-Grip_Barbell_Bench_Press/0.jpg",
+      "/exercises/imported/Wide-Grip_Barbell_Bench_Press/1.jpg"
+    ],
+    "Wide-Grip_Decline_Barbell_Bench_Press": [
+      "/exercises/imported/Wide-Grip_Decline_Barbell_Bench_Press/0.jpg",
+      "/exercises/imported/Wide-Grip_Decline_Barbell_Bench_Press/1.jpg"
+    ],
+    "Wide-Grip_Decline_Barbell_Pullover": [
+      "/exercises/imported/Wide-Grip_Decline_Barbell_Pullover/0.jpg",
+      "/exercises/imported/Wide-Grip_Decline_Barbell_Pullover/1.jpg"
+    ],
+    "Wide-Grip_Lat_Pulldown": [
+      "/exercises/imported/Wide-Grip_Lat_Pulldown/0.jpg",
+      "/exercises/imported/Wide-Grip_Lat_Pulldown/1.jpg"
+    ],
+    "Wide-Grip_Pulldown_Behind_The_Neck": [
+      "/exercises/imported/Wide-Grip_Pulldown_Behind_The_Neck/0.jpg",
+      "/exercises/imported/Wide-Grip_Pulldown_Behind_The_Neck/1.jpg"
+    ],
+    "Wide-Grip_Rear_Pull-Up": [
+      "/exercises/imported/Wide-Grip_Rear_Pull-Up/0.jpg",
+      "/exercises/imported/Wide-Grip_Rear_Pull-Up/1.jpg"
+    ],
+    "Wide-Grip_Standing_Barbell_Curl": [
+      "/exercises/imported/Wide-Grip_Standing_Barbell_Curl/0.jpg",
+      "/exercises/imported/Wide-Grip_Standing_Barbell_Curl/1.jpg"
+    ],
+    "Wide_Stance_Barbell_Squat": [
+      "/exercises/imported/Wide_Stance_Barbell_Squat/0.jpg",
+      "/exercises/imported/Wide_Stance_Barbell_Squat/1.jpg"
+    ],
+    "Wide_Stance_Stiff_Legs": [
+      "/exercises/imported/Wide_Stance_Stiff_Legs/0.jpg",
+      "/exercises/imported/Wide_Stance_Stiff_Legs/1.jpg"
+    ],
+    "Wind_Sprints": [
+      "/exercises/imported/Wind_Sprints/0.jpg",
+      "/exercises/imported/Wind_Sprints/1.jpg"
+    ],
+    "Windmills": [
+      "/exercises/imported/Windmills/0.jpg",
+      "/exercises/imported/Windmills/1.jpg"
+    ],
+    "Worlds_Greatest_Stretch": [
+      "/exercises/imported/Worlds_Greatest_Stretch/0.jpg",
+      "/exercises/imported/Worlds_Greatest_Stretch/1.jpg"
+    ],
+    "Wrist_Circles": [
+      "/exercises/imported/Wrist_Circles/0.jpg",
+      "/exercises/imported/Wrist_Circles/1.jpg"
+    ],
+    "Wrist_Roller": [
+      "/exercises/imported/Wrist_Roller/0.jpg",
+      "/exercises/imported/Wrist_Roller/1.jpg"
+    ],
+    "Wrist_Rotations_with_Straight_Bar": [
+      "/exercises/imported/Wrist_Rotations_with_Straight_Bar/0.jpg",
+      "/exercises/imported/Wrist_Rotations_with_Straight_Bar/1.jpg"
+    ],
+    "Yoke_Walk": [
+      "/exercises/imported/Yoke_Walk/0.jpg",
+      "/exercises/imported/Yoke_Walk/1.jpg"
+    ],
+    "Zercher_Squats": [
+      "/exercises/imported/Zercher_Squats/0.jpg",
+      "/exercises/imported/Zercher_Squats/1.jpg"
+    ],
+    "Zottman_Curl": [
+      "/exercises/imported/Zottman_Curl/0.jpg",
+      "/exercises/imported/Zottman_Curl/1.jpg"
+    ],
+    "Zottman_Preacher_Curl": [
+      "/exercises/imported/Zottman_Preacher_Curl/0.jpg",
+      "/exercises/imported/Zottman_Preacher_Curl/1.jpg"
+    ]
+  },
+  "curatedIds": {
+    "Barbell Hip Thrust": "Barbell_Hip_Thrust",
+    "Bodyweight Squat": "Bodyweight_Squat",
+    "Burpees": "Burpees",
+    "Dead Bug": "Dead_Bug",
+    "Hack Squat": "Hack_Squat",
+    "Incline Dumbbell Press": "Incline_Dumbbell_Press",
+    "Incline Push-Up": "Incline_Push-Up",
+    "Inverted Row": "Inverted_Row",
+    "Leg Press": "Leg_Press",
+    "Mountain Climbers": "Mountain_Climbers",
+    "Plank": "Plank",
+    "Standing Calf Raises": "Standing_Calf_Raises"
+  },
+  "curatedInstructions": {
+    "Barbell Hip Thrust": [
+      "Begin seated on the ground with a bench directly behind you. Have a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise.",
+      "Roll the bar so that it is directly above your hips, and lean back against the bench so that your shoulder blades are near the top of it.",
+      "Begin the movement by driving through your feet, extending your hips vertically through the bar. Your weight should be supported by your shoulder blades and your feet. Extend as far as possible, then reverse the motion to return to the starting position."
+    ],
+    "Bodyweight Squat": [
+      "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
+      "Begin the movement by flexing your knees and hips, sitting back with your hips.",
+      "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+    ],
+    "Burpees": [
+      "Start standing, then squat down and place your hands on the floor in front of you. Kick your feet back into a plank position and perform a push-up.",
+      "Jump your feet back up toward your hands, then explosively jump straight up with your arms overhead, landing softly to reset for the next rep.",
+      "Burpees combine a squat, plank, push-up, and jump into one continuous full-body movement. A 150 lb person will burn around 400 calories doing burpees for 30 minutes."
+    ],
+    "Dead Bug": [
+      "Begin lying on your back with your hands extended above you toward the ceiling.",
+      "Bring your feet, knees, and hips up to 90 degrees.",
+      "Exhale hard to bring your ribcage down and flatten your back onto the floor, rotating your pelvis up and squeezing your glutes. Hold this position throughout the movement. This will be your starting position.",
+      "Initiate the exercise by extending one leg, straightening the knee and hip to bring the leg just above the ground.",
+      "Maintain the position of your lumbar and pelvis as you perform the movement, as your back is going to want to arch.",
+      "Stay tight and return the working leg to the starting position.",
+      "Repeat on the opposite side, alternating until the set is complete."
+    ],
+    "Hack Squat": [
+      "Place the back of your torso against the back pad of the machine and hook your shoulders under the shoulder pads provided.",
+      "Position your legs in the platform using a shoulder width medium stance with the toes slightly pointed out. Tip: Keep your head up at all times and also maintain the back on the pad at all times.",
+      "Place your arms on the side handles of the machine and disengage the safety bars (which on most designs is done by moving the side handles from a facing front position to a diagonal position).",
+      "Now straighten your legs without locking the knees. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+      "Begin to slowly lower the unit by bending the knees as you maintain a straight posture with the head up (back on the pad at all times). Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+      "Begin to raise the unit as you exhale by pushing the floor with mainly with the heel of your foot as you straighten the legs again and go back to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "Incline Dumbbell Press": [
+      "Lie back on an incline bench with a dumbbell in each hand atop your thighs. The palms of your hands will be facing each other.",
+      "Then, using your thighs to help push the dumbbells up, lift the dumbbells one at a time so that you can hold them at shoulder width.",
+      "Once you have the dumbbells raised to shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
+      "Be sure to keep full control of the dumbbells at all times. Then breathe out and push the dumbbells up with your chest.",
+      "Lock your arms at the top, hold for a second, and then start slowly lowering the weight. Tip Ideally, lowering the weights should take about twice as long as raising them.",
+      "Repeat the movement for the prescribed amount of repetitions.",
+      "When you are done, place the dumbbells back on your thighs and then on the floor. This is the safest manner to release the dumbbells."
+    ],
+    "Incline Push-Up": [
+      "Stand facing bench or sturdy elevated platform. Place hands on edge of bench or platform, slightly wider than shoulder width.",
+      "Position forefoot back from bench or platform with arms and body straight. Arms should be perpendicular to body. Keeping body straight, lower chest to edge of box or platform by bending arms.",
+      "Push body up until arms are extended. Repeat."
+    ],
+    "Inverted Row": [
+      "Position a bar in a rack to about waist height. You can also use a smith machine.",
+      "Take a wider than shoulder width grip on the bar and position yourself hanging underneath the bar. Your body should be straight with your heels on the ground with your arms fully extended. This will be your starting position.",
+      "Begin by flexing the elbow, pulling your chest towards the bar. Retract your shoulder blades as you perform the movement.",
+      "Pause at the top of the motion, and return yourself to the start position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "Leg Press": [
+      "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+      "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.",
+      "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
+      "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
+      "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+    ],
+    "Mountain Climbers": [
+      "Begin in a pushup position, with your weight supported by your hands and toes. Flexing the knee and hip, bring one leg until the knee is approximately under the hip. This will be your starting position.",
+      "Explosively reverse the positions of your legs, extending the bent leg until the leg is straight and supported by the toe, and bringing the other foot up with the hip and knee flexed. Repeat in an alternating fashion for 20-30 seconds."
+    ],
+    "Plank": [
+      "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
+      "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+    ],
+    "Standing Calf Raises": [
+      "Adjust the padded lever of the calf raise machine to fit your height.",
+      "Place your shoulders under the pads provided and position your toes facing forward (or using any of the two other positions described at the beginning of the chapter). The balls of your feet should be secured on top of the calf block with the heels extending off it. Push the lever up by extending your hips and knees until your torso is standing erect. The knees should be kept with a slight bend; never locked. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
+      "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+      "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+      "Repeat for the recommended amount of repetitions."
+    ]
+  }
+}

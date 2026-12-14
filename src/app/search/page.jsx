@@ -24,7 +24,7 @@ function SearchContent({ initialQuery }) {
 
   return (
     <div className="mx-auto max-w-6xl px-6 py-10 md:px-10">
-      <PageHeader eyebrow="Learn / Movement library" title="Feel confident with every move" description={`Explore ${exerciseCatalog.length} movements by muscle, equipment, difficulty, or goal. New catalog artwork is being added in batches; every entry has written steps.`} />
+      <PageHeader eyebrow="Learn / Movement library" title="Feel confident with every move" description={`Explore ${exerciseCatalog.length} photographed movements by muscle, equipment, difficulty, or goal. Open a tutorial for both pictures and written steps where available.`} />
       <div className="glass mb-6 p-4 md:p-5">
         <label className="relative block">
           <span className="sr-only">Search exercises</span>

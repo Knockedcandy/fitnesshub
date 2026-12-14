@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowUp, Dumbbell, LoaderCircle, RefreshCcw, Sparkles, UserRound } from 'lucide-react';
 import { loadPlannerData } from '@/local/database';
+import { generatePlan, needsPhotoPlanRefresh } from '@/utils/workoutGenerator';
 import { events, trackEvent } from '@/utils/analytics';
 
 const prompts = [
@@ -57,7 +58,10 @@ export default function CoachChat() {
 
   async function getContext() {
     const saved = await loadPlannerData();
-    return { today: new Date().toLocaleDateString('en-US', { weekday: 'long' }), profile: saved.profile || {}, plan: saved.plan || {}, nutrition: saved.nutrition || {} };
+    const plan = needsPhotoPlanRefresh(saved.plan)
+      ? saved.profile ? generatePlan(saved.profile) : {}
+      : saved.plan;
+    return { today: new Date().toLocaleDateString('en-US', { weekday: 'long' }), profile: saved.profile || {}, plan: plan || {}, nutrition: saved.nutrition || {} };
   }
 
   async function send(rawText = input) {

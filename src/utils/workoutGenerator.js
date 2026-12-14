@@ -1,4 +1,3 @@
-import { exercises } from '@/data/exercises';
 import { exerciseCatalog } from '@/data/exerciseCatalog';
 
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -18,8 +17,17 @@ const SPLIT_NAMES = {
 };
 
 const DIFFICULTY_ORDER = { beginner: 0, intermediate: 1, advanced: 2 };
-export const WORKOUT_GENERATOR_VERSION = 8;
+export const WORKOUT_GENERATOR_VERSION = 9;
 export const MUSCLE_GROUPS = ['chest', 'back', 'shoulders', 'triceps', 'biceps', 'quads', 'hamstrings', 'glutes', 'calves', 'core'];
+const automaticPlanExercises = exerciseCatalog.filter((exercise) => exercise.instructions?.length);
+const photographedNames = new Set(exerciseCatalog.map((exercise) => exercise.name));
+
+export function needsPhotoPlanRefresh(plan) {
+  return !plan?.weekly || plan.weekly.length !== 7 || !plan.splitName
+    || plan.generatorVersion !== WORKOUT_GENERATOR_VERSION
+    || plan.weekly.some((day) => !Array.isArray(day.exercises)
+      || day.exercises.some((exercise) => !photographedNames.has(exercise.name)));
+}
 
 function baseSplit(label) {
   return label.replace(/\s+[ABC]$/, '');
@@ -247,7 +255,7 @@ function exerciseCount(profile) {
 function chooseExercises(label, profile, usedNames) {
   const split = baseSplit(label);
   const count = exerciseCount(profile);
-  const allowed = exercises
+  const allowed = automaticPlanExercises
     .filter((exercise) => supportsEquipment(exercise, profile.equipment))
     .filter((exercise) => supportsExperience(exercise, profile.experience))
     .filter((exercise) => supportsLimitations(exercise, profile.limitations))

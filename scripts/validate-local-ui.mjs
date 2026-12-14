@@ -58,8 +58,18 @@ try {
   fireEvent.submit(screen.getByRole('button', { name: 'Generate My Plan' }).closest('form'));
   await screen.findByText('Simulated storage full');IDBObjectStore.prototype.put = originalPut;
   assert.equal((await app.loadPlannerData()).profile.days, 4);assert.equal(globalThis.__testRouter.paths.length, 1);
+  const outdatedPlan = structuredClone((await app.loadPlannerData()).plan);
+  outdatedPlan.generatorVersion = 8;
+  outdatedPlan.weekly[0].exercises[0].name = 'Bench Press';
+  await app.saveWorkoutPlan(outdatedPlan);
   cleanup();app.closeDatabase();
   mount(app.Results);await screen.findByRole('button', { name: 'Show next workout' });
+  await waitFor(() => assert.ok(screen.getAllByRole('button', { name: /^Log weight for / }).every((button) => !button.disabled),
+    'Every new photo-only exercise should finish loading its weight tracker.'));
+  const refreshedPlan = (await app.loadPlannerData()).plan;
+  assert.equal(refreshedPlan.generatorVersion, 9, 'Saved plans should refresh to the photo-only version.');
+  assert.ok(refreshedPlan.weekly.flatMap((day) => day.exercises).every((item) => item.name !== 'Bench Press'),
+    'Refreshed plans must not keep a removed exercise.');
   assert.ok(screen.getAllByText(/Upper A/).length);
   assert.ok(screen.getAllByRole('button', { name: /^Log weight for / }).length, 'Workout plan exercises must expose weight logging.');
   const focused = screen.getByRole('region', { name: 'Focused training session' });
@@ -72,6 +82,8 @@ try {
 
   const exercise = { name: 'Goblet Squat', muscle: 'Legs', equipment: 'Dumbbell', difficulty: 'Beginner', description: 'Squat with a dumbbell.', alternatives: [] };
   mount(() => React.createElement(app.ExerciseCard, { exercise }));await enabled('Log weight for Goblet Squat');
+  assert.equal(screen.getByText('Written movement guide').closest('article').querySelectorAll('img').length, 0,
+    'An exercise without a real photo must not show a generated illustration.');
   fireEvent.click(screen.getByRole('button', { name: 'Log weight for Goblet Squat' }));
   fireEvent.change(screen.getByLabelText('Weight used (lb)'), { target: { value: '25' } });
   fireEvent.change(screen.getByLabelText('Sets', { exact: true }), { target: { value: '3' } });
@@ -83,6 +95,24 @@ try {
   await screen.findByText(/Last: 25 lb/);
   cleanup();app.closeDatabase();
   mount(() => React.createElement(app.ExerciseCard, { exercise }));await screen.findByText(/Last: 25 lb/);cleanup();
+
+  const imported = JSON.parse(fs.readFileSync(path.join(root, 'src/data/uploadedExercises.json'), 'utf8'));
+  mount(() => React.createElement(app.ExerciseCard, { exercise: imported.find((item) => item.name === 'Air Bike') }));
+  fireEvent.click(screen.getByRole('button', { name: 'Tutorial' }));
+  const airBikeDialog = await screen.findByRole('dialog');
+  const airBikeSteps = [...airBikeDialog.querySelectorAll('ol > li')];
+  assert.deepEqual([...airBikeDialog.querySelectorAll('img')].map((image) => image.getAttribute('src')),
+    ['/exercises/imported/Air_Bike/0.jpg', '/exercises/imported/Air_Bike/1.jpg'],
+    'The tutorial must show both photos in their source order.');
+  assert.ok(airBikeSteps[1].querySelector('img[src$="/0.jpg"]'), 'Photo 1 must sit with the starting-position instruction.');
+  assert.ok(airBikeSteps[2].querySelector('img[src$="/1.jpg"]'), 'Photo 2 must sit with the movement instruction.');
+  cleanup();
+  mount(() => React.createElement(app.ExerciseCard, { exercise: imported.find((item) => item.name === 'Side Bridge') }));
+  fireEvent.click(screen.getByRole('button', { name: 'Tutorial' }));
+  const missingStepsDialog = await screen.findByRole('dialog');
+  assert.match(missingStepsDialog.textContent, /no written instructions/i);
+  assert.equal(missingStepsDialog.querySelectorAll('img').length, 2, 'The pair remains visible when the archive has no steps.');
+  cleanup();
 
   mount(app.Nutrition);await enabled('Add Food');
   fireEvent.change(screen.getByPlaceholderText('Meal / food name'), { target: { value: 'Rice' } });
@@ -119,7 +149,7 @@ try {
   await screen.findByText(/Type RESTORE/);assert.equal(screen.getByRole('button', { name: 'Restore Backup' }).disabled, true);
   fireEvent.change(screen.getByLabelText('Type RESTORE to replace local data'), { target: { value: 'RESTORE' } });
   assert.equal(screen.getByRole('button', { name: 'Restore Backup' }).disabled, false);
-  console.log('Validated component interactions with jsdom and IndexedDB: plan generation/reopen, failed-save rollback, exercise weight logging and trend, results, food add/reload/delete, body weight/PR saves, photo reload, backup download and restore/delete confirmations.');
+  console.log('Validated component interactions with jsdom and IndexedDB: plan generation/reopen, failed-save rollback, exercise weight logging and trend, ordered tutorial photo placement, results, food add/reload/delete, body weight/PR saves, photo reload, backup download and restore/delete confirmations.');
 } finally {
   cleanup?.();app?.closeDatabase();globalThis.setTimeout = originalSetTimeout;
   fs.rmSync(output, { force: true });dom.window.close();delete globalThis.__testRouter;

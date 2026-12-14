@@ -6,12 +6,16 @@ import { createPortal } from 'react-dom';
 import { BookOpen } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { exerciseVisualAlt, getExerciseVisual } from '@/data/exerciseVisuals';
+import { getExerciseGuide } from '@/data/exerciseMedia';
+import ExercisePhotoCredit from './ExercisePhotoCredit';
 
 export default function ExerciseTutorialModal({ exercise, onClose }) {
   const titleId = useId();
   const closeRef = useRef(null);
   const dialogRef = useRef(null);
   const visual = getExerciseVisual(exercise);
+  const guide = getExerciseGuide(exercise);
+  const hasUploadedPhotos = guide.photos.length > 0;
   const targetMuscles = Array.isArray(exercise.muscles) && exercise.muscles.length
     ? exercise.muscles
     : [exercise.muscle].filter(Boolean);
@@ -66,14 +70,18 @@ export default function ExerciseTutorialModal({ exercise, onClose }) {
           </div>
           <button ref={closeRef} type="button" className="btn-secondary" onClick={onClose}>Close</button>
         </div>
-        {visual.src ? <figure className="mt-6 overflow-hidden rounded-3xl border border-white/10 bg-slate-950/70">
+        {hasUploadedPhotos ? <div className="mt-6 flex flex-wrap items-center gap-2 rounded-2xl border border-white/10 bg-white/5 p-4">
+          <span className="text-xs font-bold uppercase tracking-[.16em] text-cyan-300">Target muscles</span>
+          {targetMuscles.map((muscle) => <span key={muscle} className="rounded-full bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100">{muscle}</span>)}
+          <span className="ml-auto text-xs text-slate-400">{guide.photos.length} ordered exercise photos in the guide below</span>
+        </div> : visual.src ? <figure className="mt-6 overflow-hidden rounded-3xl border border-white/10 bg-slate-950/70">
           <Image
             src={visual.src}
             alt={exerciseVisualAlt(exercise)}
             width={1536}
             height={1024}
             sizes="(min-width: 768px) 820px, 92vw"
-            className="h-auto w-full object-cover"
+            className="aspect-[3/2] h-auto w-full object-contain"
             priority
           />
           <figcaption className="border-t border-white/10 p-4">
@@ -81,13 +89,29 @@ export default function ExerciseTutorialModal({ exercise, onClose }) {
               <span className="text-xs font-bold uppercase tracking-[.16em] text-cyan-300">Target muscles</span>
               {targetMuscles.map((muscle) => <span key={muscle} className="rounded-full bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100">{muscle}</span>)}
             </div>
-            <p className="mt-2 text-xs leading-5 text-slate-400">The panels show two stages of the movement. Coral shows the target muscles. Follow the written steps for setup and control, and have a qualified coach review your technique when needed.</p>
+            <ExercisePhotoCredit photo={visual.photo} className="mt-3 text-slate-400" />
           </figcaption>
-        </figure> : <div className="mt-6 rounded-3xl border border-cyan-300/15 bg-gradient-to-br from-violet-400/10 to-cyan-400/10 p-6"><BookOpen className="text-cyan-200" size={28} /><p className="mt-3 text-sm text-slate-300">Text-only exercise reference. Use the steps below to review setup and movement; no image is provided for this entry.</p><div className="mt-4 flex flex-wrap gap-2">{targetMuscles.map((muscle) => <span key={muscle} className="rounded-full bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100">{muscle}</span>)}</div></div>}
+        </figure> : <div className="mt-6 rounded-3xl border border-cyan-300/15 bg-gradient-to-br from-violet-400/10 to-cyan-400/10 p-6"><BookOpen className="text-cyan-200" size={28} /><p className="mt-3 text-sm text-slate-300">No exercise photo is available for this entry. {guide.instructions.length ? 'Use the written steps below to review the movement.' : 'This entry also has no written steps; ask a qualified coach for instruction.'}</p><div className="mt-4 flex flex-wrap gap-2">{targetMuscles.map((muscle) => <span key={muscle} className="rounded-full bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100">{muscle}</span>)}</div></div>}
         <div className="mt-6 grid gap-5 md:grid-cols-2">
-          <section>
+          <section className={hasUploadedPhotos ? 'md:col-span-2' : undefined}>
             <h3 className="font-bold">How to do it</h3>
-            <ol className="mt-2 list-decimal space-y-2 pl-5 text-slate-300">{(exercise.instructions || []).map((item) => <li key={item}>{item}</li>)}</ol>
+            {guide.instructions.length ? <ol className={hasUploadedPhotos ? 'mt-3 space-y-3' : 'mt-2 list-decimal space-y-2 pl-5 text-slate-300'}>
+              {guide.instructions.map((item, stepIndex) => <li key={stepIndex} className={hasUploadedPhotos ? 'rounded-2xl border border-white/10 bg-white/5 p-4' : undefined}>
+                {hasUploadedPhotos ? <div className="flex items-start gap-3"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-cyan-300/15 text-xs font-bold text-cyan-200">{stepIndex + 1}</span><p className="pt-0.5 leading-relaxed text-slate-200">{item}</p></div> : item}
+                {hasUploadedPhotos && guide.photoSteps.includes(stepIndex) && <div className={`mt-4 grid gap-3 ${guide.photoSteps.filter((index) => index === stepIndex).length > 1 ? 'sm:grid-cols-2' : ''}`}>
+                  {guide.photos.map((src, index) => guide.photoSteps[index] === stepIndex && <figure key={src} className="max-w-xl overflow-hidden rounded-xl border border-white/10 bg-slate-950/80">
+                    <Image src={src} alt={`${exercise.name}, demonstration photo ${index + 1} of ${guide.photos.length}`} width={850} height={567} sizes="(min-width: 768px) 640px, 85vw" className="aspect-[3/2] h-auto w-full object-contain" />
+                    <figcaption className="border-t border-white/10 px-3 py-2 text-xs text-slate-400">Photo {index + 1} of {guide.photos.length}</figcaption>
+                  </figure>)}
+                </div>}
+              </li>)}
+            </ol> : <p className="mt-2 text-sm text-slate-300">This archive entry has no written instructions. Review both demonstration photos below and seek qualified instruction before trying a new movement.</p>}
+            {hasUploadedPhotos && !guide.instructions.length && <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {guide.photos.map((src, index) => <figure key={src} className="overflow-hidden rounded-xl border border-white/10 bg-slate-950/80">
+                <Image src={src} alt={`${exercise.name}, demonstration photo ${index + 1} of ${guide.photos.length}`} width={850} height={567} sizes="(min-width: 768px) 380px, 85vw" className="aspect-[3/2] h-auto w-full object-contain" />
+                <figcaption className="border-t border-white/10 px-3 py-2 text-xs text-slate-400">Photo {index + 1} of {guide.photos.length}</figcaption>
+              </figure>)}
+            </div>}
           </section>
           {!!exercise.mistakes?.length && <section>
             <h3 className="font-bold">Common mistakes</h3>

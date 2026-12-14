@@ -6,6 +6,7 @@ import { ArrowRight, BookOpen, ChartNoAxesCombined, Check, ClipboardList, Dumbbe
 import { getExerciseLoads, getWorkoutLogs, loadPlannerData } from '@/local/database';
 import { useStorageState } from '@/local/StorageProvider';
 import { todayISO } from '@/utils/localStore';
+import { generatePlan, needsPhotoPlanRefresh } from '@/utils/workoutGenerator';
 import TrackedLink from './TrackedLink';
 import BrandLogo from './BrandLogo';
 import { events } from '@/utils/analytics';
@@ -34,7 +35,10 @@ export default function Hero() {
     if (loading || error) return undefined;
     let active = true;
     Promise.all([loadPlannerData(), getWorkoutLogs(), getExerciseLoads()]).then(([planner, workouts, loads]) => {
-      if (active) setSnapshot({ plan: planner.plan, workouts, loads });
+      const plan = needsPhotoPlanRefresh(planner.plan)
+        ? planner.profile ? generatePlan(planner.profile) : null
+        : planner.plan;
+      if (active) setSnapshot({ plan, workouts, loads });
     }, () => { if (active) setSnapshot({ plan: null, workouts: [], loads: [] }); });
     return () => { active = false; };
   }, [loading, error]);

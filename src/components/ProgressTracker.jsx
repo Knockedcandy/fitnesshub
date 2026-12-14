@@ -23,6 +23,7 @@ import {
 import { saveProgressPhoto, loadProgressPhoto, deleteProgressPhoto } from '@/local/database';
 import { events, trackEvent } from '@/utils/analytics';
 import { todayISO } from '@/utils/localStore';
+import { generatePlan, needsPhotoPlanRefresh } from '@/utils/workoutGenerator';
 
 const dayHeaders = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
@@ -85,7 +86,10 @@ async function readProgressData(includePhotos = true) {
     try { return { ...photo, imageUrl: await loadProgressPhoto(photo.storagePath), revokeUrl: true }; }
     catch { return { ...photo, imageUrl: '', loadError: true }; }
   })) : null;
-  return { weight, prs, loads, workouts, photos, plan: planner.plan, warning: '' };
+  const plan = needsPhotoPlanRefresh(planner.plan)
+    ? planner.profile ? generatePlan(planner.profile) : null
+    : planner.plan;
+  return { weight, prs, loads, workouts, photos, plan, warning: '' };
 }
 
 export default function ProgressTracker() {

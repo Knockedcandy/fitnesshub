@@ -7,17 +7,22 @@ deploys new commits automatically.
 
 ## 1. Put the project in your GitHub repository
 
-Unzip the bundle. Add the **contents** of `myfitlifehub-local/` to your
+Unzip the bundle. Add the **contents** of `myfitlifehub-cloudflare/` to your
 repository, keeping `package.json`, `package-lock.json`, `.nvmrc`,
 `cloudflare.config.ts`, `vite.config.ts`, `src/`, and `public/` together in the
 project root. If you put the whole folder in the repository instead, set the
-Cloudflare root directory to `myfitlifehub-local`. Commit and push to the
-production branch, usually `main`.
+Cloudflare root directory to `myfitlifehub-cloudflare`. If you already have a
+repository, replace its project files with this bundle's contents, then commit
+and push to the production branch, usually `main`. Avoid leaving old exercise
+images or data files in the repository when updating it.
 
 The included `.gitignore` excludes `.env.local`, `.dev.vars`, `node_modules`,
 and generated build output. Do not upload any API key or local environment
-file. Keep `public/exercises/` in the repository: the included artwork is used
-by the app.
+file. This localhost bundle includes user-supplied photographs without
+verified publishing rights; review those rights before committing the photos
+to a public repository or deploying them. A private repository also does not
+establish permission to publish the photos. The generated illustrations are
+not part of this bundle.
 
 ## 2. Connect GitHub to a Worker
 
@@ -94,8 +99,10 @@ npm ci
 npm run check:cloudflare
 ```
 
-This runs the project tests and lint checks, builds the Worker, and validates
-the prebuilt Cloudflare output without publishing it. To check your chosen
+This runs the project tests and lint checks, builds the Worker, and checks the
+local output for its Worker entrypoint, image assets, and the Workers Free
+static-asset count and file-size limits. It does not upload anything or prove
+that Cloudflare will accept a deployment. To check your chosen
 production values locally, set the non-secret values in your shell and run
 `npm run check:deploy`.
 

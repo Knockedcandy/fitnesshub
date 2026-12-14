@@ -1,41 +1,28 @@
-import openExerciseArt from './openExerciseArt.json';
-
-const illustratedOpenExercises = new Set(openExerciseArt);
-
-const fallbackVisual = Object.freeze({
-  src: '/exercises/fitlifehub-muscle-map.webp',
-  label: 'Movement guide',
-  focus: ['Primary working muscles']
-});
-
-export function exerciseAssetSlug(name = '') {
-  return name
-    .toLowerCase()
-    .normalize('NFKD')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
+import wgerPhotos from './wgerPhotos.json';
+import { getUploadedExercisePhotos } from './exerciseMedia';
 
 function exerciseFocus(exercise) {
   if (Array.isArray(exercise?.muscles) && exercise.muscles.length) return exercise.muscles;
-  return exercise?.muscle ? [exercise.muscle] : fallbackVisual.focus;
+  return exercise?.muscle ? [exercise.muscle] : ['Primary working muscles'];
 }
 
 export function getExerciseVisual(exercise) {
-  if (exercise?.source === 'free-exercise-db' && !illustratedOpenExercises.has(exercise.name)) {
-    return { src: null, label: 'Text guide', focus: exerciseFocus(exercise) };
+  const uploadedPhotos = getUploadedExercisePhotos(exercise);
+  if (uploadedPhotos.length) {
+    return { src: uploadedPhotos[0], label: `${uploadedPhotos.length} exercise ${uploadedPhotos.length === 1 ? 'photo' : 'photos'}`,
+      focus: exerciseFocus(exercise), uploadedPhotos };
   }
-  const slug = exerciseAssetSlug(exercise?.name);
-  if (!slug) return fallbackVisual;
-
-  return {
-    src: `/exercises/movements-v2/${slug}.webp`,
-    label: 'Movement guide',
-    focus: exerciseFocus(exercise)
-  };
+  const photo = wgerPhotos.photos?.[exercise?.name];
+  if (photo && photo.equipment?.toLowerCase() === exercise?.equipment?.toLowerCase() &&
+      /^\/exercises\/wger\/wger-\d+\.(?:jpg|png|webp)$/.test(photo.src)) {
+    return { src: photo.src, label: 'Exercise photo', focus: exerciseFocus(exercise), photo };
+  }
+  return { src: null, label: 'Text guide', focus: exerciseFocus(exercise) };
 }
 
 export function exerciseVisualAlt(exercise) {
-  const targets = exerciseFocus(exercise).join(', ');
-  return `Two-panel FitLifeHub illustration showing two stages of ${exercise?.name || 'this exercise'}, with ${targets} highlighted.`;
+  const uploadedPhotos = getUploadedExercisePhotos(exercise);
+  if (uploadedPhotos.length) return `Demonstration photo 1 of ${uploadedPhotos.length} for ${exercise?.name || 'this exercise'}.`;
+  if (getExerciseVisual(exercise).photo) return `Photo showing ${exercise?.name || 'this exercise'}.`;
+  return `Written movement guide for ${exercise?.name || 'this exercise'}.`;
 }

@@ -1,10 +1,7 @@
 """Build the static FitLifeHub starter PDF included in public/downloads."""
 
 from pathlib import Path
-import re
-from PIL import Image
 from reportlab.lib.colors import HexColor
-from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -58,30 +55,6 @@ def base(c, page):
     text(c, 537, 31, f'{page:02d} / 04', 7.4, CYAN, True)
 
 
-def cover_image(c, filename, x, y, w, h):
-    image_path = ROOT / 'public/exercises/movements-v2' / filename
-    with Image.open(image_path) as source:
-        source = source.convert('RGB')
-        sw, sh = source.size
-        desired = w / h
-        actual = sw / sh
-        if actual > desired:
-            crop = (sw - int(sh * desired)) // 2
-            source = source.crop((crop, 0, sw - crop, sh))
-        else:
-            crop = (sh - int(sw / desired)) // 2
-            source = source.crop((0, crop, sw, sh - crop))
-        source.thumbnail((int(w * 3), int(h * 3)), Image.Resampling.LANCZOS)
-        shape = c.beginPath()
-        shape.roundRect(x, y, w, h, 16)
-        c.saveState()
-        c.clipPath(shape, stroke=0)
-        c.drawImage(ImageReader(source), x, y, width=w, height=h, mask='auto')
-        c.restoreState()
-    c.setStrokeColor(BORDER)
-    c.roundRect(x, y, w, h, 16, fill=0, stroke=1)
-
-
 def section_label(c, x, y, title):
     text(c, x, y, title, 8, CYAN, True)
 
@@ -97,11 +70,13 @@ def day_card(c, x, y, number, title, detail, tone):
 
 def workout_row(c, y, number, name, goal, dose, cue):
     panel(c, 40, y, 532, 76, CARD, 11)
-    slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
-    cover_image(c, f'{slug}.webp', 48, y + 6, 99, 64)
-    text(c, 159, y + 53, name, 10.5, WHITE, True)
-    text(c, 159, y + 34, goal, 8.1, CYAN)
-    text(c, 159, y + 17, cue.capitalize(), 7.9, MUTED)
+    c.setFillColor(CARD_LIGHT)
+    c.setStrokeColor(BORDER)
+    c.roundRect(52, y + 17, 42, 42, 12, fill=1, stroke=1)
+    text(c, 62, y + 32, f'{number:02d}', 11, CYAN, True)
+    text(c, 108, y + 53, name, 10.5, WHITE, True)
+    text(c, 108, y + 34, goal, 8.1, CYAN)
+    text(c, 108, y + 17, cue.capitalize(), 7.9, MUTED)
     c.setFillColor(CARD_LIGHT)
     c.roundRect(490, y + 26, 68, 24, 8, fill=1, stroke=0)
     text(c, 500, y + 34, dose, 8.1, CYAN, True)
@@ -183,19 +158,19 @@ def main():
 
     workout_page(c, 2, 1, 'Full body A', 'Practice a squat, a press, a pull, and a short core hold.',
         [
-            ('Goblet Squats', 'Legs + glutes', '2 × 10', 'sit between your hips'),
-            ('Machine Chest Press', 'Chest + triceps', '2 × 10', 'press without bouncing'),
-            ('Lat Pulldown', 'Back + biceps', '2 × 10', 'pull elbows toward ribs'),
+            ('Goblet Squat', 'Legs + glutes', '2 × 10', 'sit between your hips'),
+            ('Machine Bench Press', 'Chest + triceps', '2 × 10', 'press without bouncing'),
+            ('Wide-Grip Lat Pulldown', 'Back + biceps', '2 × 10', 'pull elbows toward ribs'),
             ('Standing Calf Raises', 'Calves', '2 × 12', 'pause at the top'),
             ('Plank', 'Core', '2 × 20s', 'breathe; keep hips level'),
         ], 2, 'Easy recovery', 'Walk 15-20 minutes. Wipe equipment and re-rack weights after use.')
 
     workout_page(c, 3, 3, 'Full body B', 'Control the movement. A lighter weight is a smart start.',
         [
-            ('Glute Bridge', 'Glutes + hamstrings', '2 × 10', 'pause with hips lifted'),
-            ('Seated Cable Row', 'Back + biceps', '2 × 10', 'keep your chest tall'),
-            ('Seated Dumbbell Shoulder Press', 'Shoulders + triceps', '2 × 10', 'use a pain-free range'),
-            ('Leg Curl', 'Hamstrings', '2 × 12', 'lower slowly'),
+            ('Butt Lift (Bridge)', 'Glutes + hamstrings', '2 × 10', 'pause with hips lifted'),
+            ('Seated Cable Rows', 'Back + biceps', '2 × 10', 'keep your chest tall'),
+            ('Dumbbell Shoulder Press', 'Shoulders + triceps', '2 × 10', 'use a pain-free range'),
+            ('Seated Leg Curl', 'Hamstrings', '2 × 12', 'lower slowly'),
             ('Dead Bug', 'Core', '2 × 10', 'alternate sides, slow'),
         ], 4, 'Rest and refuel', 'Take a rest day. Aim for regular meals, water, and a full night of sleep.')
 
@@ -203,9 +178,9 @@ def main():
         [
             ('Leg Press', 'Quads + glutes', '2 × 10', 'lower under control'),
             ('Incline Dumbbell Press', 'Upper chest + triceps', '2 × 10', 'steady shoulders'),
-            ('Chest Supported Row', 'Back + biceps', '2 × 10', 'lead with elbows'),
-            ('Dumbbell Lateral Raises', 'Side shoulders', '2 × 12', 'raise light weights'),
-            ('Reverse Lunge', 'Quads + glutes', '2 × 8', 'each leg; hold a rail if needed'),
+            ('Incline Bench Pull', 'Back + biceps', '2 × 10', 'lead with elbows'),
+            ('Side Lateral Raise', 'Side shoulders', '2 × 12', 'raise light weights'),
+            ('Dumbbell Rear Lunge', 'Quads + glutes', '2 × 8', 'each leg; hold a rail if needed'),
         ], 6, 'Light movement', 'Walk 20 minutes or stretch gently. Enjoy the extra recovery.', last=True)
     c.save()
     print(OUTPUT)

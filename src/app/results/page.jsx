@@ -7,7 +7,7 @@ import PageHeader from '@/components/PageHeader';
 import WorkoutCard from '@/components/WorkoutCard';
 import SessionFocus from '@/components/SessionFocus';
 import GlassCard from '@/components/GlassCard';
-import { generatePlan, searchReplacementExercises, replacePlanExercise, MUSCLE_GROUPS, WORKOUT_GENERATOR_VERSION } from '@/utils/workoutGenerator';
+import { generatePlan, searchReplacementExercises, replacePlanExercise, MUSCLE_GROUPS, needsPhotoPlanRefresh } from '@/utils/workoutGenerator';
 import { useStorageState } from '@/local/StorageProvider';
 import { addWorkoutLog, getWorkoutLogs, loadPlannerData, saveWorkoutPlan } from '@/local/database';
 import { todayISO } from '@/utils/localStore';
@@ -33,10 +33,11 @@ export default function Results() {
       try {
         const [saved, logs] = await Promise.all([loadPlannerData(), getWorkoutLogs()]);
         let savedPlan = saved.plan;
-        if (hasProfile(saved.profile) && (!savedPlan?.weekly || savedPlan.weekly.length !== 7 || !savedPlan.splitName || savedPlan.generatorVersion !== WORKOUT_GENERATOR_VERSION)) {
+        if (hasProfile(saved.profile) && needsPhotoPlanRefresh(savedPlan)) {
           savedPlan = generatePlan(saved.profile);
           await saveWorkoutPlan(savedPlan);
         }
+        if (!hasProfile(saved.profile) && savedPlan && needsPhotoPlanRefresh(savedPlan)) savedPlan = null;
         if (active) {
           setPlan(savedPlan);
           setProfile(hasProfile(saved.profile) ? saved.profile : null);

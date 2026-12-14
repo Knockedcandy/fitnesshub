@@ -10,7 +10,7 @@ const resources = [
   [Dumbbell, 'Workout planner', 'Generate a complete 3–6 day schedule from your equipment and goals.', '/planner'],
   [Apple, 'Nutrition calculator', 'Estimate calories and macros, then log real meals by date.', '/nutrition'],
   [TrendingUp, 'Progress dashboard', 'Track workouts, weight, PRs, streaks, and private progress photos.', '/progress'],
-  [CalendarCheck2, '7-day starter plan', 'Download the illustrated first-week PDF without entering an email address.', '/downloads/fitlifehub-7-day-gym-starter.pdf']
+  [CalendarCheck2, '7-day starter plan', 'Download the first-week PDF without entering an email address.', '/downloads/fitlifehub-7-day-gym-starter.pdf']
 ];
 
 export default function DigitalProducts() {

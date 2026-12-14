@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { ArrowLeft, ArrowRight, BookOpen, Check, Clock3 } from 'lucide-react';
 import ExerciseLoadTracker from './ExerciseLoadTracker';
 import ExerciseTutorialModal from './ExerciseTutorialModal';
+import ExercisePhotoCredit from './ExercisePhotoCredit';
 import { getExerciseLoads } from '@/local/database';
 import { exerciseVisualAlt, getExerciseVisual } from '@/data/exerciseVisuals';
 
@@ -40,7 +41,8 @@ export default function SessionFocus({ workout, completed, onComplete, saving })
     <div className="session-step-track" aria-label={`Exercise ${index + 1} of ${exercises.length}`}>{exercises.map((item, step) => <span key={`${item.name}-${step}`} className={step <= index ? 'is-current' : ''} />)}</div>
     <div className="session-focus-body grid gap-6 p-5 md:p-7 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,.8fr)] xl:items-center">
       <div className="session-focus-visual relative overflow-hidden">
-        {visual.src ? <Image src={visual.src} alt={exerciseVisualAlt(exercise)} width={1536} height={1024} sizes="(min-width:1280px) 34vw, 90vw" className="aspect-[3/2] h-auto w-full object-cover" /> : <div className="grid aspect-[3/2] place-items-center text-[#527d65]"><BookOpen size={48} /><span className="sr-only">Written movement guide available</span></div>}
+        {visual.src ? <Image src={visual.src} alt={exerciseVisualAlt(exercise)} width={1536} height={1024} sizes="(min-width:1280px) 34vw, 90vw" className="aspect-[3/2] h-auto w-full object-contain" /> : <div className="grid aspect-[3/2] place-items-center text-[#527d65]"><BookOpen size={48} /><span className="sr-only">Written movement guide available</span></div>}
+        {visual.photo && <ExercisePhotoCredit photo={visual.photo} className="px-3 py-2 text-[#596b60]" />}
       </div>
       <div>
         <p className="text-xs font-bold uppercase tracking-[.14em] text-[#527d65]">Current exercise</p>
